@@ -1,0 +1,58 @@
+[
+  {
+    "type": "∀ (R : Type u) [inst : CommRing R] {m : ℕ} (W : AWZ.Geometry.ConfigurationPolarization m), SetLike.GradedMonoid (AWZ.Geometry.sliceSection R W)",
+    "name": "AWZ.Geometry.sliceSectionGraded",
+    "kind": "theorem",
+    "end_line": 547,
+    "begin_line": 534
+  },
+  {
+    "type": "∀ (R : Type u) [inst : CommRing R] {n : ℕ} (i : Fin n),\n  CategoryTheory.CategoryStruct.comp (AWZ.Geometry.configurationProjection R i) (AWZ.Geometry.configurationLineOver R).hom = (AWZ.Geometry.configurationAmbientOver R n).hom",
+    "name": "AWZ.Geometry.configurationProjection_over",
+    "kind": "theorem",
+    "end_line": 693,
+    "begin_line": 690
+  },
+  {
+    "type": "∀ (K : Type u) [inst : Field K] (n : ℕ), AlgebraicGeometry.Smooth (AWZ.Geometry.projectiveSpaceOver K n).hom",
+    "name": "AWZ.Geometry.projective_smooth",
+    "kind": "theorem",
+    "end_line": 255,
+    "begin_line": 253
+  },
+  {
+    "type": "∀ (R : Type u) [inst : CommRing R] {n : ℕ} (w : Fin n → ℕ), SetLike.GradedMonoid (AWZ.Geometry.configurationSection R w)",
+    "name": "AWZ.Geometry.configurationSectionGraded",
+    "kind": "theorem",
+    "end_line": 473,
+    "begin_line": 457
+  },
+  {
+    "type": "∀ (R : Type u) [inst : CommRing R] {n : ℕ} (w : Fin n → ℕ), AddSubgroupClass (Submodule R (AWZ.Geometry.ConfigurationSectionRing R w)) (AWZ.Geometry.ConfigurationSectionRing R w)",
+    "name": "AWZ.Geometry.configurationSubmoduleAddSubgroup",
+    "kind": "theorem",
+    "end_line": 481,
+    "begin_line": 478
+  },
+  {
+    "type": "∀ (R : Type u) [inst : CommRing R] {m : ℕ} (W : AWZ.Geometry.ConfigurationPolarization m),\n  AddSubgroupClass (Submodule R (AWZ.Geometry.SliceSectionRing R W)) (AWZ.Geometry.SliceSectionRing R W)",
+    "name": "AWZ.Geometry.sliceSubmoduleAddSubgroup",
+    "kind": "theorem",
+    "end_line": 553,
+    "begin_line": 551
+  },
+  {
+    "type": "∀ (R : Type u) [inst : CommRing R] {n : ℕ} (i j : Fin n), AlgebraicGeometry.IsClosedImmersion (AWZ.Geometry.configurationCollisionMap R i j)",
+    "name": "AWZ.Geometry.configurationCollisionMap_closed",
+    "kind": "theorem",
+    "end_line": 706,
+    "begin_line": 700
+  },
+  {
+    "type": "∀ (K : Type u) [inst : Field K] {r : ℕ} (m : Fin r → ℕ), AlgebraicGeometry.Smooth (AWZ.Geometry.multiprojectiveOver K m).hom",
+    "name": "AWZ.Geometry.multiprojective_smooth",
+    "kind": "theorem",
+    "end_line": 193,
+    "begin_line": 182
+  }
+]

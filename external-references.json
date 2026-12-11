@@ -1,0 +1,415 @@
+{
+  "scope": "54 explicit, unproved literature hypotheses for conditional Main Theorems A/B; no admitted proof terms",
+  "references": [
+    {
+      "declaration": "AWZ.Geometry.External.canonicalLiftingData_exists",
+      "source": "Zdanowicz, Liftability of singularities and their Frobenius morphism modulo p^2, IMRN 2018, Theorem 3.6; Achinger–Witaszek–Zdanowicz II, Theorems 2.4 and 2.7",
+      "url": "https://arxiv.org/abs/2102.02788",
+      "scope": "Object and compatible-morphism construction of canonical flat W2 liftings; comparison to the underlying flat lifting of any Frobenius lifting. No functor laws are asserted by this interface.",
+      "perfect_field_explicit": true,
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.canonicalLiftingData_exists",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.splitting_of_frobenius_lift",
+      "source": "Achinger–Witaszek–Zdanowicz II, Proposition 2.2(b)",
+      "url": "https://arxiv.org/abs/2102.02788",
+      "scope": "A smooth scheme with a global Frobenius lifting has a Frobenius splitting.",
+      "perfect_field_explicit": true,
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.splitting_of_frobenius_lift",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.hartogs_sections",
+      "source": "Stacks Project, Tags 0AY6 and 0E9I, algebraic Hartogs",
+      "url": "https://stacks.math.columbia.edu/tag/0E9I",
+      "scope": "For a smooth finite-type scheme, an open immersion whose complement has codimension at least two induces an isomorphism of structure-sheaf sections on every open. No characteristic or perfectness hypothesis is needed.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.hartogs_sections",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.frobenius_extension_given_target",
+      "source": "Achinger–Witaszek–Zdanowicz II, Theorem 2.10(a.iii)",
+      "url": "https://arxiv.org/abs/2102.02788",
+      "scope": "Extension across codimension at least two GIVEN a flat target lifting and a lifting of the open immersion. Smoothness supplies the S2 hypothesis. Does not assert existence of that flat target or lifted immersion.",
+      "perfect_field_explicit": true,
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.frobenius_extension_given_target",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.projective_euler_exists",
+      "source": "Stacks Project, Lemma 50.11.1, Tag 0FMH; Hartshorne II.8.13, Euler sequence tensored by O(a)",
+      "url": "https://stacks.math.columbia.edu/tag/0FMH",
+      "scope": "Euler short exact sequence on an arbitrary projective space and with an arbitrary integer twist. No hypersurface calculation is assumed.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.projective_euler_exists",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.projective_hodge",
+      "source": "Stacks Project, Lemma 50.11.2(1),(2), Tag 0FUK",
+      "url": "https://stacks.math.columbia.edu/tag/0FUK",
+      "scope": "Untwisted Hodge cohomology of a single projective space, over any field.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.projective_hodge",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.projective_positive_twist",
+      "source": "Stacks Project, Lemma 50.11.2(3), Tag 0FUK",
+      "url": "https://stacks.math.columbia.edu/tag/0FUK",
+      "scope": "Higher cohomology vanishing for arbitrary positively twisted differential forms on a single projective space.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.projective_positive_twist",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.hodge_kunneth_multi",
+      "source": "Stacks Project, Lemma 50.8.1, Tag 0FMA, and Lemma 33.29.1, Section Tag 0BEC, in standard finite-factor form",
+      "url": "https://stacks.math.columbia.edu/tag/0BEC",
+      "scope": "Generic finite-factor Hodge Kunneth dimension formula with arbitrary projective dimensions, multidegrees, exterior degrees and cohomological degrees. The manuscript's vanishings, finite degree-allocation counts, and hypersurface dimensions are proved from this formula in separate internal files.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.hodge_kunneth_multi",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.multiTwist_ample",
+      "source": "Stacks Project, Lemma 28.27.15, Tag 0DNK, with the standard ampleness of positive projective twists",
+      "url": "https://stacks.math.columbia.edu/tag/0DNK",
+      "scope": "Ampleness of an arbitrary positive external twist on an ambient product of projective spaces, before restriction to a hypersurface.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.multiTwist_ample",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.projective_line_nonnegative",
+      "source": "Stacks Project, Lemma 30.8.1, Tag 01XT; Hartshorne III.5.1",
+      "url": "https://stacks.math.columbia.edu/tag/01XT",
+      "scope": "Generic line-bundle cohomology for arbitrary nonnegative twist and projective dimension.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.projective_line_nonnegative",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.projective_line_negative",
+      "source": "Stacks Project, Lemma 30.8.1, Tag 01XT; Hartshorne III.5.1",
+      "url": "https://stacks.math.columbia.edu/tag/01XT",
+      "scope": "Generic line-bundle cohomology for arbitrary negative twist and projective dimension.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.projective_line_negative",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.hodge_kunneth_binary",
+      "source": "Stacks Project, Tags 0FMA and 0BEC; same Hodge Kunneth formula as hodge_kunneth_multi, in two-factor notation",
+      "url": "https://stacks.math.columbia.edu/tag/0BEC",
+      "scope": "Two-factor degreewise Hodge Kunneth for arbitrary dimensions, twists and degrees, before any manuscript calculation.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.hodge_kunneth_binary",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.projective_tangent_euler_exists",
+      "source": "Hartshorne II.8.13, dual Euler sequence with arbitrary twist",
+      "url": "https://doi.org/10.1007/978-1-4757-3849-0",
+      "scope": "Generic dual Euler sequence on projective space.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.projective_tangent_euler_exists",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.tangent_kunneth_binary",
+      "source": "Tangent sheaf of a product; T(P1)=O(2); Stacks Tag 0BEC, coherent Kunneth",
+      "url": "https://stacks.math.columbia.edu/tag/0BEC",
+      "scope": "Generic product formula in arbitrary twists and cohomological degree; no manuscript-specific evaluation.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.tangent_kunneth_binary",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.tangent_normal_exists",
+      "source": "Hartshorne II.8.17, dual locally split conormal sequence",
+      "url": "https://doi.org/10.1007/978-1-4757-3849-0",
+      "scope": "Actual tangent-normal short exact sequence for any smooth effective Cartier hypersurface, with arbitrary twist.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.tangent_normal_exists",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.adjunction_exterior_tangent",
+      "source": "Hartshorne II.8.20 and III.7.2; adjunction and perfect exterior pairing",
+      "url": "https://doi.org/10.1007/978-1-4757-3849-0",
+      "scope": "Generic adjunction/exterior-tangent identity, before choosing manuscript twists.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.adjunction_exterior_tangent",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.bott_vanishing_iso",
+      "source": "Hartshorne II.8 and III.2, functoriality under scheme isomorphisms",
+      "url": "https://doi.org/10.1007/978-1-4757-3849-0",
+      "scope": "Generic invariance under actual isomorphisms over the base field.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.bott_vanishing_iso",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.binary_hypersurface_presentation",
+      "source": "Hartshorne II.3 and II.6, permutation of a finite product and Cartier divisor transport",
+      "url": "https://doi.org/10.1007/978-1-4757-3849-0",
+      "scope": "Only identifies an arbitrary two-factor hypersurface with the factors reordered. Makes no Bott or toric assertion.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.binary_hypersurface_presentation",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.ordinary_hypersurface_not_bott",
+      "source": "Kawakami--Totaro, Endomorphisms of varieties and Bott vanishing, Proposition 3.2",
+      "url": "https://arxiv.org/abs/2302.11921",
+      "scope": "Existing non-Bott theorem for nonlinear smooth ordinary projective hypersurfaces of dimension at least three.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.ordinary_hypersurface_not_bott",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.toric_bott",
+      "source": "Fujino, Multiplication maps and vanishing theorems for toric varieties, Theorem 1.1",
+      "url": "https://arxiv.org/abs/math/0610165",
+      "scope": "Bott vanishing for smooth proper toric varieties in arbitrary characteristic.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.toric_bott",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.toric_frobenius_liftable",
+      "source": "Achinger--Witaszek--Zdanowicz I, Example 3.1.2",
+      "url": "https://arxiv.org/abs/1708.03777",
+      "scope": "Standard toric Frobenius lifting over W2 of a perfect field.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.toric_frobenius_liftable",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.frobenius_liftable_bott",
+      "source": "Buch--Thomsen--Lauritzen--Mehta, The Frobenius morphism on a toric variety, Theorem 3",
+      "url": "https://arxiv.org/abs/alg-geom/9508009",
+      "scope": "Existing Bott-vanishing consequence for a smooth proper Frobenius liftable variety.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.frobenius_liftable_bott",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.p1_line_atlas",
+      "source": "Hartshorne II.2 and II.5: standard affine cover and frames of O(a).",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.p1_line_atlas",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.bidegree_one_linear_presentation",
+      "source": "Hartshorne II.6 and II.7: an effective relative hyperplane is Proj(Sym(coker of the dual row)). No basepoint-freeness or toricity is included.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.bidegree_one_linear_presentation",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.bundle_row_epi_iff",
+      "source": "Stalkwise epimorphism criterion, Nakayama and Hilbert Nullstellensatz; Hartshorne II.5 and I.1. Applies to actual coefficient polynomials computed from the bundle map.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.bundle_row_epi_iff",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.smooth_linear_family_raw_jacobian",
+      "source": "Hartshorne I.5: generic Jacobian criterion on affine projective charts. Raw partial derivatives only; their evaluation and the nonvanishing deduction are internal proofs.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.smooth_linear_family_raw_jacobian",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.linear_quotient_locally_free",
+      "source": "Hartshorne II.5: kernels of locally split surjections of vector bundles, and their duals, are locally free.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.linear_quotient_locally_free",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.linear_quotient_rank",
+      "source": "Additivity of vector-bundle rank in a locally split short exact sequence; Hartshorne II.5.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.linear_quotient_rank",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.p1_vector_bundle_splits",
+      "source": "Birkhoff-Grothendieck theorem, algebraic form: every vector bundle on P1 over a field splits into line bundles.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.p1_vector_bundle_splits",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.split_p1_projective_bundle_toric",
+      "source": "Cox-Little-Schenck, Toric Varieties, Section 7.3: projectivizations of sums of toric line bundles.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.split_p1_projective_bundle_toric",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.toric_iso",
+      "source": "Isomorphism invariance of actual torus actions and equivariant dense open embeddings; Cox-Little-Schenck, Section 3.1.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.toric_iso",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.ordinary_hyperplane_toric",
+      "source": "A linear hyperplane is projective space; Hartshorne I.2; projective space is toric, Cox-Little-Schenck Section 3.1.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.ordinary_hyperplane_toric",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.ordinary_hyperplane_model",
+      "source": "Hartshorne I.2: the actual projective-space model of a linear hyperplane.",
+      "scope": "Generic external background; no manuscript classification or internal nonvanishing conclusion is admitted.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.ordinary_hyperplane_model",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_point_blowup_smooth",
+      "source": "Hartshorne II.7: blowup of a smooth variety at disjoint rational points is smooth of the same dimension.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_point_blowup_smooth",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_point_blowup_proper",
+      "source": "Hartshorne II.7: projectivity of the blowup and properness of projective space.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_point_blowup_proper",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_point_blowup_nonempty",
+      "source": "Hartshorne II.7: the blowup is an isomorphism off its centers.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_point_blowup_nonempty",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_exceptional_cartier",
+      "source": "Hartshorne II.7: exceptional divisor is effective Cartier.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_exceptional_cartier",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_exceptional_smooth",
+      "source": "Hartshorne II.7: exceptional divisor of a point blowup is projective space.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_exceptional_smooth",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_exceptional_disjoint",
+      "source": "Hartshorne II.7: exceptional divisors over distinct points are disjoint.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_exceptional_disjoint",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_exceptional_negative",
+      "source": "Hartshorne II.7 and III.5.1: normal line is O(-1), with no sections of positive tensor powers.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_exceptional_negative",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_point_blowup_canonical",
+      "source": "Hartshorne II.8 and III.7.2: K of a smooth point blowup.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_point_blowup_canonical",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+      "source": "Hartshorne II.5 and II.7: sections with arbitrary degree and prescribed point multiplicities.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_blowup_polynomial_sections",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.projective_frame_blowup_model",
+      "source": "Classical projective-frame transitivity and functoriality of blowups, Hartshorne II.7.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.projective_frame_blowup_model",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.negative_divisors_compatible_section",
+      "source": "AWZ II, arXiv:2102.02788, Lemmas 3.3 and 3.1: compatibility with negative-normal divisors and induced splitting section.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.negative_divisors_compatible_section",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.standard_blowup_lift_baseChange",
+      "source": "AWZ II Section 5, base change of a Frobenius lifting along a perfect field extension; Hartshorne II.7, flat base change of blowups.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.standard_blowup_lift_baseChange",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.point_blowup_trace_splitting",
+      "source": "Brion-Kumar, Frobenius Splitting Methods in Geometry and Representation Theory, Proposition 1.3.7, Theorem 1.3.8 and Lemma 1.1.7(ii), together with the canonical section correspondence for point blowups. Uniform criterion for arbitrary polynomials, no constructed arrangement or existence assumed.",
+      "scope": "External geometric background. The arrangement, coefficient, multiplicity estimates, rational-curve contradiction and final point-blowup theorem have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.point_blowup_trace_splitting",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.configuration_quotient_smooth",
+      "source": "Ricci Proposition 3.4 and Theorem 1.2(5), together with the standard MFK invariant-section quotient construction; arbitrary algebraically closed fields.",
+      "url": "https://arxiv.org/html/2606.22012v1#S3.Thmtheorem4",
+      "scope": "Cited field geometry only. No splitting, lifting, toricity or final classification conclusion is admitted. The separate integral proof remains incomplete.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.configuration_quotient_smooth",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.configuration_quotient_proper",
+      "source": "Projectivity of ample GIT quotients: Seshadri 1977, Theorem 2, and MFK Appendix G.2; also the identification with projective small Hassett spaces in Ricci Proposition 3.4.",
+      "url": "https://arxiv.org/html/2606.22012v1#S3.Thmtheorem4",
+      "scope": "Cited field geometry only. No splitting, lifting, toricity or final classification conclusion is admitted. The separate integral proof remains incomplete.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.configuration_quotient_proper",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.ricci_light_common_open",
+      "source": "FIELD corollary of Ricci Proposition 3.4, Proposition 4.5(6), Example 2.7 and Section 4.2, especially Lemma 4.11. Does not certify the manuscript integral chart proof.",
+      "url": "https://arxiv.org/html/2606.22012v1#S4.Thmtheorem5",
+      "scope": "Cited field geometry only. No splitting, lifting, toricity or final classification conclusion is admitted. The separate integral proof remains incomplete.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.ricci_light_common_open",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+      "source": "Character decomposition for representations of a split torus; Cox-Little-Schenck, Toric Varieties, Sections 1.1 and 3.1. Generic polynomial weight/character equivalence, tested functorially over coefficient algebras.",
+      "scope": "Generic external background. The two-point character calculation, restriction uniqueness, Pluecker inverse, graded-ring isomorphism, actual Proj isomorphism over K and chamber classification have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.polynomial_multigraded_iff_torus_character",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.sl2_invariant_gl2_character",
+      "source": "GL2/SL2 = Gm via determinant; the determinant character of an even-degree SL2 invariant. Standard relative invariant theory, Mumford-Fogarty-Kirwan, GIT Chapter 2. No slice isomorphism or chamber conclusion included.",
+      "scope": "Generic external background. The two-point character calculation, restriction uniqueness, Pluecker inverse, graded-ring isomorphism, actual Proj isomorphism over K and chamber classification have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.sl2_invariant_gl2_character",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.monomial_slice_proj_toric",
+      "source": "Proj of the saturated monoid of nonnegative exponent vectors with given degree margins is toric; Fulton, Introduction to Toric Varieties, Sections 1.2 and 3.4, and Cox-Little-Schenck Chapters 1-2. Positivity and balance are explicit premises proved internally. No identification with the configuration quotient included.",
+      "scope": "Generic external background. The two-point character calculation, restriction uniqueness, Pluecker inverse, graded-ring isomorphism, actual Proj isomorphism over K and chamber classification have internal proofs.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.monomial_slice_proj_toric",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.collision_stratum_height",
+      "source": "Hartshorne I.1 and II.8: a nonempty partial diagonal of (P1)^n is smooth integral of codimension |I|-1. Its points have at least that ambient height and its generic point has exactly that height.",
+      "scope": "Unweighted partial-diagonal dimension only. Weighted unstable-locus codimension bounds and the heavy-pair equivalence are proved internally.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.collision_stratum_height",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    },
+    {
+      "declaration": "AWZ.Geometry.External.collision_stratum_generic_height",
+      "source": "Hartshorne I.1 and II.8: a nonempty partial diagonal of (P1)^n is smooth integral of codimension |I|-1. Its points have at least that ambient height and its generic point has exactly that height.",
+      "scope": "Unweighted partial-diagonal dimension only. Weighted unstable-locus codimension bounds and the heavy-pair equivalence are proved internally.",
+      "hypothesis": "AWZ.Geometry.LiteratureHypotheses.collision_stratum_generic_height",
+      "formal_status": "explicit hypothesis; not proved or asserted inhabited here"
+    }
+  ],
+  "paper_internal_admissions_allowed": false,
+  "main_theorems_formalized": true,
+  "full_paper_formalized": false,
+  "publication_scope": "Main Theorems A and B only"
+}

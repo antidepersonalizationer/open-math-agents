@@ -1,0 +1,76 @@
+{"status": "pass",
+ "standard_axioms": ["propext", "Quot.sound", "Classical.choice"],
+ "results":
+ [{"universe_parameters": ["u"],
+   "type":
+   "∀ (R : Type u) [inst : CommRing.{u} R] {m : ℕ} (W : AWZ.Geometry.ConfigurationPolarization m),\n  SetLike.GradedMonoid.{0, u, u} (AWZ.Geometry.sliceSection.{u} R W)",
+   "name": "AWZ.Geometry.sliceSectionGraded",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ {K : Type u} [inst : Field.{u} K] [IsAlgClosed.{u} K] [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} {m d : Fin r → ℕ}\n  (H : AWZ.Geometry.MultiprojectiveHypersurface.{u} K m d),\n  LE.le.{0} 1 r →\n    (∀ (i : Fin r), LE.le.{0} 1 (m i)) →\n      (∀ (i : Fin r), LE.le.{0} 1 (d i)) →\n        LE.le.{0} 4 (∑ i, m i) →\n          (AWZ.Geometry.BottVanishing.{u} (AWZ.Geometry.MultiprojectiveHypersurface.structureMap.{u} K H) ↔\n              AWZ.Geometry.IsToric.{u} (AWZ.Geometry.MultiprojectiveHypersurface.structureMap.{u} K H)) ∧\n            (AWZ.Geometry.IsToric.{u} (AWZ.Geometry.MultiprojectiveHypersurface.structureMap.{u} K H) ↔ AWZ.Geometry.ToricMultidegree m d)",
+   "name":
+   "AWZ.Geometry.MultiprojectiveHypersurface.hypersurface_classification",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ {K : Type u} [inst : Field.{u} K] [IsAlgClosed.{u} K] {m d : Fin 2 → ℕ} (H : AWZ.Geometry.MultiprojectiveHypersurface.{u} K m d)\n  [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}],\n  Eq.{1} (m 0) 1 →\n    Eq.{1} (d 1) 1 →\n      LE.le.{0} 1 (m 1) →\n        ∃ c e,\n          Eq.{u + 1}\n            (CategoryTheory.CategoryStruct.comp.{u, u + 1} (CategoryTheory.Iso.hom.{u, u + 1} e)\n              (CategoryTheory.CategoryStruct.comp.{u, u + 1}\n                (AlgebraicGeometry.Scheme.projectiveBundleToBase.{u} (AWZ.Geometry.projectiveSpace.{u} K 1)\n                  (CategoryTheory.Functor.obj.{u, u, u + 1, u + 1}\n                    (TauCeti.AlgebraicGeometry.FiniteLocallyFreeSheaf.toQuasicoherent.{u} (AWZ.Geometry.projectiveSpace.{u} K 1))\n                    (AWZ.Geometry.p1SplitBundle.{u} K (m 1) c)))\n                (CategoryTheory.Over.hom.{u, u + 1} (AWZ.Geometry.projectiveSpaceOver.{u} K 1))))\n            (AWZ.Geometry.MultiprojectiveHypersurface.structureMap.{u} K H)",
+   "name": "AWZ.Geometry.MultiprojectiveHypersurface.bidegree_one_split_scroll",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ {K : Type u} [inst : Field.{u} K] [IsAlgClosed.{u} K] [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (p : ℕ) [inst_2 : Fact (Nat.Prime p)]\n  [inst_3 : CharP.{u} K p] {r : ℕ} {m d : Fin r → ℕ} (H : AWZ.Geometry.MultiprojectiveHypersurface.{u} K m d),\n  LE.le.{0} 1 r →\n    (∀ (i : Fin r), LE.le.{0} 1 (m i)) →\n      (∀ (i : Fin r), LE.le.{0} 1 (d i)) →\n        LE.le.{0} 4 (∑ i, m i) →\n          (AWZ.Geometry.GloballyFLiftable.{u} p K (AWZ.Geometry.MultiprojectiveHypersurface.scheme.{u} K H)\n                (AWZ.Geometry.MultiprojectiveHypersurface.structureMap.{u} K H) ↔\n              AWZ.Geometry.IsToric.{u} (AWZ.Geometry.MultiprojectiveHypersurface.structureMap.{u} K H)) ∧\n            (AWZ.Geometry.GloballyFLiftable.{u} p K (AWZ.Geometry.MultiprojectiveHypersurface.scheme.{u} K H)\n                (AWZ.Geometry.MultiprojectiveHypersurface.structureMap.{u} K H) ↔\n              AWZ.Geometry.ToricMultidegree m d)",
+   "name":
+   "AWZ.Geometry.MultiprojectiveHypersurface.hypersurface_frobenius_classification",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (R : Type u) [inst : CommRing.{u} R] {n : ℕ} (i : Fin n),\n  Eq.{u + 1}\n    (CategoryTheory.CategoryStruct.comp.{u, u + 1} (AWZ.Geometry.configurationProjection.{u} R i)\n      (CategoryTheory.Over.hom.{u, u + 1} (AWZ.Geometry.configurationLineOver.{u} R)))\n    (CategoryTheory.Over.hom.{u, u + 1} (AWZ.Geometry.configurationAmbientOver.{u} R n))",
+   "name": "AWZ.Geometry.configurationProjection_over",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (p : ℕ) (K : Type u) [inst : Field.{u} K] [IsAlgClosed.{u} K] [inst_2 : Fact (Nat.Prime p)] [inst_3 : CharP.{u} K p]\n  [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {m : ℕ} (W : AWZ.Geometry.ConfigurationPolarization m),\n  Nonempty.{u + 1} (AWZ.Geometry.FrobeniusSplitting.{u} p (AWZ.Geometry.configurationQuotient.{u} K W.weight)) ∧\n    (AWZ.Geometry.GloballyFLiftable.{u} p K (AWZ.Geometry.configurationQuotient.{u} K W.weight)\n          (AWZ.Geometry.configurationQuotientStructureMap.{u} K W.weight) ↔\n        AWZ.Geometry.IsToric.{u} (AWZ.Geometry.configurationQuotientStructureMap.{u} K W.weight)) ∧\n      (AWZ.Geometry.IsToric.{u} (AWZ.Geometry.configurationQuotientStructureMap.{u} K W.weight) ↔ W.HeavyPair) ∧\n        (W.HeavyPair ↔\n          AWZ.Geometry.ComplementHasCodimensionOne.{u} (AlgebraicGeometry.Scheme.Opens.ι.{u} (AWZ.Geometry.configurationStableOpen.{u} K W.weight)))",
+   "name": "AWZ.Geometry.configuration_full_classification",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (K : Type u) [inst : Field.{u} K] (n : ℕ), AlgebraicGeometry.Smooth.{u} (CategoryTheory.Over.hom.{u, u + 1} (AWZ.Geometry.projectiveSpaceOver.{u} K n))",
+   "name": "AWZ.Geometry.projective_smooth",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (p : ℕ) (K : Type u) [inst : Field.{u} K] [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u} K p] [PerfectRing.{u} K p]\n  [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (d : ℕ),\n  LE.le.{0} 2 d →\n    ∀ (Q : Fin (HAdd.hAdd.{0, 0, 0} d 2) → Fin (HAdd.hAdd.{0, 0, 0} d 1) → K),\n      AWZ.Geometry.InGeneralLinearPosition.{u} K d Q →\n        Nonempty.{u + 1} (AWZ.Geometry.FrobeniusSplitting.{u} p (AWZ.Geometry.pointBlowup.{u, 0} K d Q)) ∧\n          ¬AWZ.Geometry.GloballyFLiftable.{u} p K (AWZ.Geometry.pointBlowup.{u, 0} K d Q) (AWZ.Geometry.pointBlowupStructureMap.{u, 0} K d Q) ∧\n            ¬AWZ.Geometry.IsToric.{u} (AWZ.Geometry.pointBlowupStructureMap.{u, 0} K d Q)",
+   "name": "AWZ.Geometry.point_blowup_theorem",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (R : Type u) [inst : CommRing.{u} R] {n : ℕ} (w : Fin n → ℕ), SetLike.GradedMonoid.{0, u, u} (AWZ.Geometry.configurationSection.{u} R w)",
+   "name": "AWZ.Geometry.configurationSectionGraded",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": [],
+   "type": "∀ (W : AWZ.Geometry.ConfigurationPolarization 0), W.HeavyPair",
+   "name": "AWZ.Geometry.four_label_heavy",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (R : Type u) [inst : CommRing.{u} R] {n : ℕ} (w : Fin n → ℕ),\n  AddSubgroupClass.{u, u} (Submodule.{u, u} R (AWZ.Geometry.ConfigurationSectionRing.{u} R w)) (AWZ.Geometry.ConfigurationSectionRing.{u} R w)",
+   "name": "AWZ.Geometry.configurationSubmoduleAddSubgroup",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (R : Type u) [inst : CommRing.{u} R] {m : ℕ} (W : AWZ.Geometry.ConfigurationPolarization m),\n  AddSubgroupClass.{u, u} (Submodule.{u, u} R (AWZ.Geometry.SliceSectionRing.{u} R W)) (AWZ.Geometry.SliceSectionRing.{u} R W)",
+   "name": "AWZ.Geometry.sliceSubmoduleAddSubgroup",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (R : Type u) [inst : CommRing.{u} R] {n : ℕ} (i j : Fin n), AlgebraicGeometry.IsClosedImmersion.{u} (AWZ.Geometry.configurationCollisionMap.{u} R i j)",
+   "name": "AWZ.Geometry.configurationCollisionMap_closed",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]},
+  {"universe_parameters": ["u"],
+   "type":
+   "∀ (K : Type u) [inst : Field.{u} K] {r : ℕ} (m : Fin r → ℕ),\n  AlgebraicGeometry.Smooth.{u} (CategoryTheory.Over.hom.{u, u + 1} (AWZ.Geometry.multiprojectiveOver.{u} K m))",
+   "name": "AWZ.Geometry.multiprojective_smooth",
+   "axioms": ["propext", "Classical.choice", "Quot.sound"]}],
+ "local_declarations_checked": 1797,
+ "external_hypotheses": 54}
