@@ -63,7 +63,14 @@ Apache-2.0; see [NOTICE](NOTICE) and [third-party/](third-party/). No private
 DeepMind proving service is involved. Mathlib and Tau Ceti supply external
 formal-library infrastructure.
 
-Manuscript source SHA-256:
+Mathematical source SHA-256 before disclosure-only updates:
 `a115539f962190a501f4b1e06cd9fa3821ad8c80baabae4bc65fad1259cec0a4`.
-This upload contains neither the paper PDF nor an AI-provenance attachment.
-It is supplementary code, not a verified entry in this repository's open-problem catalogue.
+The mathematical statements and proofs are unchanged by the 12 December
+research-purpose/AI-disclosure revision. The paper PDF is not included here.
+The updated [AI provenance attachment](ai-provenance/AWZ-AI-provenance.txt)
+records the exact current manuscript and signed-PDF fingerprints, the
+main-theorem formalization scope, AI contributions, responsibility for
+corrections, and availability of detailed source records on request.
+No complete raw conversation histories are included.
+This is supplementary code and research data, not a verified entry in this
+repository's open-problem catalogue.
