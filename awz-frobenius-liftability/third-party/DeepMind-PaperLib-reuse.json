@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/google-deepmind/formal-papers",
+  "commit": "7308d778fb017668cbed66cd6ebb2cd693f6d181",
+  "original_file": "PaperLib/AlgebraicGeometry/Blowup/UniversalProperty.lean",
+  "license": "Apache-2.0",
+  "local_module": "PaperLibBlowup.lean",
+  "adaptation": "Sections 1-2 through eq_isoBlowup_hom; imports and packaging adjusted to the pinned Tau Ceti toolchain. All theorem bodies retained.",
+  "check": "Compiled with Lean 4.37.0-rc1 on 2026-12-11; not an assertion that the full manuscript is formalized.",
+  "other_downloaded_sources": "HilbertMumford.lean and BihomogeneousForm.lean were inspected and saved as local reference sources only; they are not imported into the checked proof.",
+  "model_access": "No claim of access to a private DeepMind proving model; reuse is of public source code.",
+  "additional_checked_module": {
+    "local_module": "PaperLibProjectiveBundle.lean",
+    "original_file": "PaperLib/AlgebraicGeometry/Morphisms/ProjectiveBundle.lean",
+    "original_source_lines": 610,
+    "adaptation": "Full module retained; source-attribution header added. All dependencies are pinned Mathlib/Tau Ceti.",
+    "check": "Compiled successfully with Lean 4.37.0-rc1 on 2026-12-11. No sorry or axiom marker in the reused source."
+  }
+}

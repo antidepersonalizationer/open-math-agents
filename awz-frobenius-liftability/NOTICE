@@ -1,0 +1,8 @@
+This companion code is released under Apache-2.0.
+
+PaperLibBlowup.lean and PaperLibProjectiveBundle.lean adapt public source
+from Google DeepMind's formal-papers repository, commit
+7308d778fb017668cbed66cd6ebb2cd693f6d181, under Apache-2.0.
+Original attributions are retained in those files and third-party/.
+Mathlib and Tau Ceti are pinned external formal-library dependencies;
+their source and licensing remain with their respective projects.

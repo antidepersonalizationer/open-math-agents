@@ -1,0 +1,17 @@
+name = "awzmain"
+version = "0.3.0"
+defaultTargets = ["AWZMain"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "a802e1ff5d104bc19cc1fa2dd99cf19f3d89fc03"
+
+[[lean_lib]]
+name = "AWZMain"
+roots = ["WittBase", "GeometryFoundations", "GeometryBott", "MultiprojectiveGeometry", "ExteriorSquareExtension", "SheafExteriorSquare", "HypersurfaceConormal", "CohomologyFiniteness", "ProductGeometry", "ExternalProjectiveCohomology", "ProjectiveCohomology", "MultiTwist", "ExternalProductCohomology", "MultiprojectiveCohomology", "DegreeAllocationCounts", "LinearAlgebra", "CohomologyExactBounds", "DivisorRestriction", "HypersurfaceCohomology", "AmbientTwoForms", "AmbientVanishing", "ExternalAmpleness", "HypersurfaceTwists", "ExternalTangentGeometry", "CohomologyRanks", "HypersurfaceTangent", "ExternalProjectiveLineCohomology", "ProjectiveLineDimensions", "BidegreeAmbient", "TangentCohomology", "BinaryLineCohomology", "BidegreeTangentAmbient", "BidegreeTangentBridge", "Arithmetic", "BidegreeLowCase", "BidegreeHighCase", "BidegreeSteepCase", "BidegreeObstruction", "ExteriorSquareObstruction", "ToricGeometry", "ExternalGeometricToolkit", "HypersurfaceNecessity", "PaperLibProjectiveBundle", "LinearFamilyGeometry", "LinearFamilyJacobian", "LinearFamilyPolynomial", "ExternalLinearGeometry", "LinearFamilyScroll", "HypersurfaceClassification", "ConfigurationQuotient", "Weights", "ConfigurationWeights", "Coordinates", "ConfigurationPlucker", "TwoPointSliceAlgebra", "ConfigurationScaling", "TwoPointRestrictionInjective", "ExternalInvariantCharacters", "ConfigurationCharacters", "TwoPointCharacters", "TwoPointSectionMaps", "SliceSectionRing", "TwoPointGradedEquiv", "ExternalToricMonomial", "WittThickening", "SchemeFrobenius", "OpenLiftRestriction", "SchemeSplittingExtension", "GeometryTransport", "ExternalCanonicalLifting", "AsymmetricExtension", "OpenSplittingRestriction", "CommonOpenSplitting", "CommonOpenComparison", "PaperLibBlowup", "PointBlowups", "ExternalConfigurationGeometry", "ConfigurationHeavyChamber", "BlowupCanonicalArithmetic", "BlowupSectionClasses", "GenericPoint", "PolynomialBudget", "CurvePullback", "ExternalPointBlowupGeometry", "SchemeIsoLiftability", "PointBlowupNonliftability", "PointBlowupSplittingPolynomial", "ExternalBlowupTrace", "SchemeIsoSplitting", "PointBlowupSplitting", "PointBlowupTheorem", "ConfigurationLightChamber", "ConfigurationStability", "ClosedResidueFactorization", "ConfigurationLoci", "ExternalCollisionCodimension", "ConfigurationCodimension", "ConfigurationClassification", "MainTheorems", "MainTheoremsAudit"]
