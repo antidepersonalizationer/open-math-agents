@@ -88,11 +88,16 @@ release. No claim is made to have closed their formalization obligations.
 - `lake-manifest.json` pins all transitive Git dependencies.
 - Build: `lake build`.
 - A: `lake comparator --config comparator.json` with `formalization.yaml`.
-- B: `lake comparator --config comparator-b.json` with `formalization-b.yaml`.
+- B: `lake comparator --config comparator-b.json` with `metadata-b/formalization.yaml`.
 - Both Comparator configurations permit only `propext`, `Quot.sound`, `Classical.choice`.
 - The Palomar workflow is pinned to
   `e54accd4d2753bddebc7a485cad6f6ca73ec6df5` and runs the full mechanical
   preflight, including the independent kernel checks required by that pipeline.
+
+The first scoped A preflight uses commit `8550570399b7070c419eab79fbe43a6f4ce93a87`
+and [run 48907912101](https://github.com/antidepersonalizationer/open-math-agents/actions/runs/48907912101).
+The subsequent B metadata-path correction leaves every Lean source unchanged.
+The current workflow checks B on push and both families on manual dispatch.
 
 The proof sources, the local compilation report and the transitive axiom
 census are included in this snapshot. A local check is not a Palomar

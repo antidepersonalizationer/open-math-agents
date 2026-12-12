@@ -6,6 +6,7 @@ permissions:
   contents: read
 jobs:
   palomar-a:
+    if: github.event_name == 'workflow_dispatch'
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: ${{ github.repository }}
@@ -24,4 +25,4 @@ jobs:
       request_id: awzscope000b
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"comparator_config_path":"comparator-b.json","formalization_metadata_path":"formalization-b.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"comparator_config_path":"comparator-b.json","formalization_metadata_path":"metadata-b/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
