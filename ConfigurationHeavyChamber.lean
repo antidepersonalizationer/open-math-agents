@@ -791,13 +791,13 @@ namespace AWZ.Geometry
 universe u
 variable (K : Type u) [Field K] [IsAlgClosed K]
 
-theorem configuration_heavy_toric [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {m : ℕ} (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
+theorem configuration_heavy_toric [lit_toric_iso : Fact (AWZ.Geometry.LiteratureInput.toric_iso.{u})] [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] [lit_monomial_slice_proj_toric : Fact (AWZ.Geometry.LiteratureInput.monomial_slice_proj_toric.{u})] {m : ℕ} (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     IsToric (configurationQuotientStructureMap K W.weight) := by
   have hslice := External.monomial_slice_proj_toric K W (sliceDegree_positive W) (sliceDegree_balance W)
   exact (External.toric_iso K _ _ (twoPointQuotientIso K W hheavy)
     (twoPointQuotientIso_over K W hheavy)).mpr hslice
 
-theorem configuration_heavy_chamber [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (p : ℕ) [Fact p.Prime] [CharP K p]
+theorem configuration_heavy_chamber [lit_splitting_of_frobenius_lift : Fact (AWZ.Geometry.LiteratureInput.splitting_of_frobenius_lift.{u})] [lit_toric_frobenius_liftable : Fact (AWZ.Geometry.LiteratureInput.toric_frobenius_liftable.{u})] [lit_toric_iso : Fact (AWZ.Geometry.LiteratureInput.toric_iso.{u})] [lit_configuration_quotient_smooth : Fact (AWZ.Geometry.LiteratureInput.configuration_quotient_smooth.{u})] [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] [lit_monomial_slice_proj_toric : Fact (AWZ.Geometry.LiteratureInput.monomial_slice_proj_toric.{u})] (p : ℕ) [Fact p.Prime] [CharP K p]
     {m : ℕ} (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     IsToric (configurationQuotientStructureMap K W.weight) ∧
       GloballyFLiftable p K (configurationQuotient K W.weight)

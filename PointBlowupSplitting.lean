@@ -1114,13 +1114,13 @@ namespace AWZ.Geometry
 universe u
 variable (p : ℕ) (K : Type u) [Field K] [Fact p.Prime] [CharP K p] [PerfectRing K p]
 
-theorem standard_point_blowup_split [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (d : ℕ) (hd : 2 ≤ d) :
+theorem standard_point_blowup_split [lit_point_blowup_trace_splitting : Fact (AWZ.Geometry.LiteratureInput.point_blowup_trace_splitting.{u})] (d : ℕ) (hd : 2 ≤ d) :
     Nonempty (FrobeniusSplitting p (standardPointBlowup K d)) := by
   obtain ⟨G, hG, hvertices, hdiagonal, htrace⟩ :=
     AWZ.point_blowup_splitting_polynomial (K := K) d (p - 1)
   exact External.point_blowup_trace_splitting p K d hd G hG hvertices hdiagonal htrace
 
-theorem point_blowup_split [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (d : ℕ) (hd : 2 ≤ d)
+theorem point_blowup_split [lit_projective_frame_blowup_model : Fact (AWZ.Geometry.LiteratureInput.projective_frame_blowup_model.{u})] [lit_point_blowup_trace_splitting : Fact (AWZ.Geometry.LiteratureInput.point_blowup_trace_splitting.{u})] (d : ℕ) (hd : 2 ≤ d)
     (Q : Fin (d + 2) → Fin (d + 1) → K) (hQ : InGeneralLinearPosition K d Q) :
     Nonempty (FrobeniusSplitting p (pointBlowup K d Q)) := by
   obtain ⟨e, _⟩ := External.projective_frame_blowup_model K d hd Q hQ

@@ -1,0 +1,1290 @@
+{
+  "method": "Transitive original declaration type/value dependencies, stopping at the 54 literature inputs.",
+  "declarations": [
+    {
+      "module": "ProjectiveCohomology",
+      "declaration": "projective_hodge_zero_twist",
+      "inputs": [
+        "AWZ.Geometry.External.projective_hodge"
+      ]
+    },
+    {
+      "module": "ProjectiveCohomology",
+      "declaration": "negative_cotangent_cohomology_below_dim",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists"
+      ]
+    },
+    {
+      "module": "ProjectiveCohomology",
+      "declaration": "negative_twisted_hodge_zero",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists"
+      ]
+    },
+    {
+      "module": "MultiprojectiveCohomology",
+      "declaration": "multi_negative_hodge_zero",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "MultiprojectiveCohomology",
+      "declaration": "multi_positive_hodge_zero",
+      "inputs": [
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "MultiprojectiveCohomology",
+      "declaration": "multi_hodge_diagonal",
+      "inputs": [
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "MultiprojectiveCohomology",
+      "declaration": "multi_hodge_off_diagonal",
+      "inputs": [
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "AmbientVanishing",
+      "declaration": "ambient_hodge_diagonal",
+      "inputs": [
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "AmbientVanishing",
+      "declaration": "ambient_cotangent_h1",
+      "inputs": [
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "AmbientVanishing",
+      "declaration": "ambient_twoForms_h2",
+      "inputs": [
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "AmbientVanishing",
+      "declaration": "ambient_ideal_vanishing",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "AmbientVanishing",
+      "declaration": "ambient_idealSquare_vanishing",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "AmbientVanishing",
+      "declaration": "ambient_cotangentIdeal_vanishing",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "AmbientVanishing",
+      "declaration": "ambient_twistedTwoForms_vanishing",
+      "inputs": [
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "HypersurfaceTwists",
+      "declaration": "twist_ample",
+      "inputs": [
+        "AWZ.Geometry.External.multiTwist_ample"
+      ]
+    },
+    {
+      "module": "HypersurfaceTangent",
+      "declaration": "tangent_normal_h0_h1_bound",
+      "inputs": [
+        "AWZ.Geometry.External.tangent_normal_exists"
+      ]
+    },
+    {
+      "module": "ProjectiveLineDimensions",
+      "declaration": "line_cohomology_top_negative",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_negative"
+      ]
+    },
+    {
+      "module": "ProjectiveLineDimensions",
+      "declaration": "line_hodge_top_neg_nat",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_negative"
+      ]
+    },
+    {
+      "module": "ProjectiveLineDimensions",
+      "declaration": "line_hodge_negative_off_top",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_negative"
+      ]
+    },
+    {
+      "module": "BidegreeAmbient",
+      "declaration": "projective_cotangent_minus_one_zero",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists"
+      ]
+    },
+    {
+      "module": "BidegreeAmbient",
+      "declaration": "binary_hodge_zero_of_right",
+      "inputs": [
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeAmbient",
+      "declaration": "binary_minus_one_hodge_zero",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeAmbient",
+      "declaration": "binary_negative_top",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "TangentCohomology",
+      "declaration": "projective_line_nonnegative_dimension",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative"
+      ]
+    },
+    {
+      "module": "TangentCohomology",
+      "declaration": "projective_line_nonnegative_vanishing",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative"
+      ]
+    },
+    {
+      "module": "TangentCohomology",
+      "declaration": "projective_tangent_h0",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_tangent_euler_exists"
+      ]
+    },
+    {
+      "module": "TangentCohomology",
+      "declaration": "projective_tangent_untwisted_h0",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_tangent_euler_exists"
+      ]
+    },
+    {
+      "module": "BinaryLineCohomology",
+      "declaration": "binary_nonnegative_line_hodge",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BinaryLineCohomology",
+      "declaration": "binary_negative_first_zero",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BinaryLineCohomology",
+      "declaration": "binary_tangent_kernel_low_zero",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.tangent_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeTangentAmbient",
+      "declaration": "binary_nonnegative_line_dimension",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeTangentAmbient",
+      "declaration": "binary_nonnegative_line_vanishing",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeTangentAmbient",
+      "declaration": "ambient_tangent_horizontal_h0",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeTangentAmbient",
+      "declaration": "ambient_tangent_vertical_h0",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeTangentAmbient",
+      "declaration": "ambient_tangent_kernel_subsingleton",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.tangent_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeTangentBridge",
+      "declaration": "bidegreeExteriorTangentIso",
+      "inputs": [
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeTangentBridge",
+      "declaration": "bidegree_tangent_restriction_h0",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.tangent_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeTangentBridge",
+      "declaration": "bidegree_line_h0_dimension",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeLowCase",
+      "declaration": "bidegree_low_normal_h0",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeLowCase",
+      "declaration": "bidegree_low_cohomology_bound",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeLowCase",
+      "declaration": "bidegree_low_not_bott",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeHighCase",
+      "declaration": "bidegree_high_middle_vanishing",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeHighCase",
+      "declaration": "bidegree_high_cohomology_equiv",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeHighCase",
+      "declaration": "bidegree_high_cohomology_dimension",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeHighCase",
+      "declaration": "bidegree_high_not_bott",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeSteepCase",
+      "declaration": "bidegree_steep_normal_h0",
+      "inputs": [
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.hodge_kunneth_binary"
+      ]
+    },
+    {
+      "module": "BidegreeSteepCase",
+      "declaration": "bidegree_steep_cohomology_bound",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeSteepCase",
+      "declaration": "bidegree_steep_not_bott",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeObstruction",
+      "declaration": "bidegree_low_linear_gain",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeObstruction",
+      "declaration": "bidegree_low_positive",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeObstruction",
+      "declaration": "bidegree_low_lower_bound",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "BidegreeObstruction",
+      "declaration": "bidegree_not_bott",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent"
+      ]
+    },
+    {
+      "module": "ExteriorSquareObstruction",
+      "declaration": "idealLine_dual_ample",
+      "inputs": [
+        "AWZ.Geometry.External.multiTwist_ample"
+      ]
+    },
+    {
+      "module": "ExteriorSquareObstruction",
+      "declaration": "cotangent_h1",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "ExteriorSquareObstruction",
+      "declaration": "exterior_conormal_middle_h1",
+      "inputs": [
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "ExteriorSquareObstruction",
+      "declaration": "exterior_square_lower_bound",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi"
+      ]
+    },
+    {
+      "module": "ExteriorSquareObstruction",
+      "declaration": "exterior_square_ambient_classification",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.multiTwist_ample"
+      ]
+    },
+    {
+      "module": "HypersurfaceNecessity",
+      "declaration": "binary_degree_one",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent",
+        "AWZ.Geometry.External.bott_vanishing_iso",
+        "AWZ.Geometry.External.binary_hypersurface_presentation"
+      ]
+    },
+    {
+      "module": "HypersurfaceNecessity",
+      "declaration": "bott_implies_toric_multidegree",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent",
+        "AWZ.Geometry.External.bott_vanishing_iso",
+        "AWZ.Geometry.External.binary_hypersurface_presentation",
+        "AWZ.Geometry.External.ordinary_hypersurface_not_bott"
+      ]
+    },
+    {
+      "module": "LinearFamilyScroll",
+      "declaration": "smooth_linear_family_row_epi",
+      "inputs": [
+        "AWZ.Geometry.External.p1_line_atlas",
+        "AWZ.Geometry.External.bundle_row_epi_iff",
+        "AWZ.Geometry.External.smooth_linear_family_raw_jacobian"
+      ]
+    },
+    {
+      "module": "LinearFamilyScroll",
+      "declaration": "linear_family_split_model",
+      "inputs": [
+        "AWZ.Geometry.External.linear_quotient_locally_free",
+        "AWZ.Geometry.External.linear_quotient_rank",
+        "AWZ.Geometry.External.p1_vector_bundle_splits"
+      ]
+    },
+    {
+      "module": "LinearFamilyScroll",
+      "declaration": "linear_family_toric_of_epi",
+      "inputs": [
+        "AWZ.Geometry.External.linear_quotient_locally_free",
+        "AWZ.Geometry.External.linear_quotient_rank",
+        "AWZ.Geometry.External.p1_vector_bundle_splits",
+        "AWZ.Geometry.External.split_p1_projective_bundle_toric",
+        "AWZ.Geometry.External.toric_iso"
+      ]
+    },
+    {
+      "module": "LinearFamilyScroll",
+      "declaration": "bidegree_one_split_scroll",
+      "inputs": [
+        "AWZ.Geometry.External.p1_line_atlas",
+        "AWZ.Geometry.External.bidegree_one_linear_presentation",
+        "AWZ.Geometry.External.bundle_row_epi_iff",
+        "AWZ.Geometry.External.smooth_linear_family_raw_jacobian",
+        "AWZ.Geometry.External.linear_quotient_locally_free",
+        "AWZ.Geometry.External.linear_quotient_rank",
+        "AWZ.Geometry.External.p1_vector_bundle_splits"
+      ]
+    },
+    {
+      "module": "LinearFamilyScroll",
+      "declaration": "bidegree_one_toric",
+      "inputs": [
+        "AWZ.Geometry.External.p1_line_atlas",
+        "AWZ.Geometry.External.bidegree_one_linear_presentation",
+        "AWZ.Geometry.External.bundle_row_epi_iff",
+        "AWZ.Geometry.External.smooth_linear_family_raw_jacobian",
+        "AWZ.Geometry.External.linear_quotient_locally_free",
+        "AWZ.Geometry.External.linear_quotient_rank",
+        "AWZ.Geometry.External.p1_vector_bundle_splits",
+        "AWZ.Geometry.External.split_p1_projective_bundle_toric",
+        "AWZ.Geometry.External.toric_iso"
+      ]
+    },
+    {
+      "module": "HypersurfaceClassification",
+      "declaration": "toric_multidegree_implies_toric",
+      "inputs": [
+        "AWZ.Geometry.External.binary_hypersurface_presentation",
+        "AWZ.Geometry.External.p1_line_atlas",
+        "AWZ.Geometry.External.bidegree_one_linear_presentation",
+        "AWZ.Geometry.External.bundle_row_epi_iff",
+        "AWZ.Geometry.External.smooth_linear_family_raw_jacobian",
+        "AWZ.Geometry.External.linear_quotient_locally_free",
+        "AWZ.Geometry.External.linear_quotient_rank",
+        "AWZ.Geometry.External.p1_vector_bundle_splits",
+        "AWZ.Geometry.External.split_p1_projective_bundle_toric",
+        "AWZ.Geometry.External.toric_iso",
+        "AWZ.Geometry.External.ordinary_hyperplane_toric"
+      ]
+    },
+    {
+      "module": "HypersurfaceClassification",
+      "declaration": "hypersurface_classification",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent",
+        "AWZ.Geometry.External.bott_vanishing_iso",
+        "AWZ.Geometry.External.binary_hypersurface_presentation",
+        "AWZ.Geometry.External.ordinary_hypersurface_not_bott",
+        "AWZ.Geometry.External.toric_bott",
+        "AWZ.Geometry.External.p1_line_atlas",
+        "AWZ.Geometry.External.bidegree_one_linear_presentation",
+        "AWZ.Geometry.External.bundle_row_epi_iff",
+        "AWZ.Geometry.External.smooth_linear_family_raw_jacobian",
+        "AWZ.Geometry.External.linear_quotient_locally_free",
+        "AWZ.Geometry.External.linear_quotient_rank",
+        "AWZ.Geometry.External.p1_vector_bundle_splits",
+        "AWZ.Geometry.External.split_p1_projective_bundle_toric",
+        "AWZ.Geometry.External.toric_iso",
+        "AWZ.Geometry.External.ordinary_hyperplane_toric"
+      ]
+    },
+    {
+      "module": "HypersurfaceClassification",
+      "declaration": "hypersurface_frobenius_classification",
+      "inputs": [
+        "AWZ.Geometry.External.projective_euler_exists",
+        "AWZ.Geometry.External.projective_hodge",
+        "AWZ.Geometry.External.projective_positive_twist",
+        "AWZ.Geometry.External.hodge_kunneth_multi",
+        "AWZ.Geometry.External.multiTwist_ample",
+        "AWZ.Geometry.External.projective_line_nonnegative",
+        "AWZ.Geometry.External.projective_line_negative",
+        "AWZ.Geometry.External.hodge_kunneth_binary",
+        "AWZ.Geometry.External.projective_tangent_euler_exists",
+        "AWZ.Geometry.External.tangent_kunneth_binary",
+        "AWZ.Geometry.External.tangent_normal_exists",
+        "AWZ.Geometry.External.adjunction_exterior_tangent",
+        "AWZ.Geometry.External.bott_vanishing_iso",
+        "AWZ.Geometry.External.binary_hypersurface_presentation",
+        "AWZ.Geometry.External.ordinary_hypersurface_not_bott",
+        "AWZ.Geometry.External.toric_bott",
+        "AWZ.Geometry.External.toric_frobenius_liftable",
+        "AWZ.Geometry.External.frobenius_liftable_bott",
+        "AWZ.Geometry.External.p1_line_atlas",
+        "AWZ.Geometry.External.bidegree_one_linear_presentation",
+        "AWZ.Geometry.External.bundle_row_epi_iff",
+        "AWZ.Geometry.External.smooth_linear_family_raw_jacobian",
+        "AWZ.Geometry.External.linear_quotient_locally_free",
+        "AWZ.Geometry.External.linear_quotient_rank",
+        "AWZ.Geometry.External.p1_vector_bundle_splits",
+        "AWZ.Geometry.External.split_p1_projective_bundle_toric",
+        "AWZ.Geometry.External.toric_iso",
+        "AWZ.Geometry.External.ordinary_hyperplane_toric"
+      ]
+    },
+    {
+      "module": "ConfigurationCharacters",
+      "declaration": "configuration_scale_labels",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character"
+      ]
+    },
+    {
+      "module": "TwoPointCharacters",
+      "declaration": "configurationEval_scaled_slice",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character"
+      ]
+    },
+    {
+      "module": "TwoPointCharacters",
+      "declaration": "twoPoint_character_identity",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointSectionMaps",
+      "declaration": "twoPointRestriction_homogeneous",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointSectionMaps",
+      "declaration": "twoPointSectionRestriction",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointSectionMaps",
+      "declaration": "twoPointSectionRestriction_lift",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointSectionMaps",
+      "declaration": "twoPointSectionRestriction_injective",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointSectionMaps",
+      "declaration": "twoPointSectionEquiv",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointRestrictionRingHom",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointRestrictionRingHom_of",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointRestriction_comp_lift",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointLift_comp_restriction",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointSectionRingEquiv",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointRestrictionGradedHom",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointQuotientIso",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "declaration": "twoPointQuotientIso_over",
+      "inputs": [
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character"
+      ]
+    },
+    {
+      "module": "AsymmetricExtension",
+      "declaration": "asymmetric_codimension_two_extension",
+      "inputs": [
+        "AWZ.Geometry.External.canonicalLiftingData_exists",
+        "AWZ.Geometry.External.splitting_of_frobenius_lift",
+        "AWZ.Geometry.External.hartogs_sections",
+        "AWZ.Geometry.External.frobenius_extension_given_target"
+      ]
+    },
+    {
+      "module": "AsymmetricExtension",
+      "declaration": "small_modification_invariance",
+      "inputs": [
+        "AWZ.Geometry.External.canonicalLiftingData_exists",
+        "AWZ.Geometry.External.splitting_of_frobenius_lift",
+        "AWZ.Geometry.External.hartogs_sections",
+        "AWZ.Geometry.External.frobenius_extension_given_target"
+      ]
+    },
+    {
+      "module": "CommonOpenSplitting",
+      "declaration": "splitting_codimension_two_extension",
+      "inputs": [
+        "AWZ.Geometry.External.hartogs_sections"
+      ]
+    },
+    {
+      "module": "CommonOpenSplitting",
+      "declaration": "small_modification_splitting_invariance",
+      "inputs": [
+        "AWZ.Geometry.External.hartogs_sections"
+      ]
+    },
+    {
+      "module": "CommonOpenComparison",
+      "declaration": "CommonOpenComparison.splitting_iff",
+      "inputs": [
+        "AWZ.Geometry.External.hartogs_sections"
+      ]
+    },
+    {
+      "module": "CommonOpenComparison",
+      "declaration": "CommonOpenComparison.liftability_iff",
+      "inputs": [
+        "AWZ.Geometry.External.canonicalLiftingData_exists",
+        "AWZ.Geometry.External.splitting_of_frobenius_lift",
+        "AWZ.Geometry.External.hartogs_sections",
+        "AWZ.Geometry.External.frobenius_extension_given_target"
+      ]
+    },
+    {
+      "module": "ConfigurationHeavyChamber",
+      "declaration": "configuration_heavy_toric",
+      "inputs": [
+        "AWZ.Geometry.External.toric_iso",
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character",
+        "AWZ.Geometry.External.monomial_slice_proj_toric"
+      ]
+    },
+    {
+      "module": "ConfigurationHeavyChamber",
+      "declaration": "configuration_heavy_chamber",
+      "inputs": [
+        "AWZ.Geometry.External.splitting_of_frobenius_lift",
+        "AWZ.Geometry.External.toric_frobenius_liftable",
+        "AWZ.Geometry.External.toric_iso",
+        "AWZ.Geometry.External.configuration_quotient_smooth",
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character",
+        "AWZ.Geometry.External.monomial_slice_proj_toric"
+      ]
+    },
+    {
+      "module": "PointBlowupNonliftability",
+      "declaration": "frobenius_lift_point_polynomial",
+      "inputs": [
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.negative_divisors_compatible_section"
+      ]
+    },
+    {
+      "module": "PointBlowupNonliftability",
+      "declaration": "standard_point_blowup_not_liftable_of_infinite",
+      "inputs": [
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.negative_divisors_compatible_section"
+      ]
+    },
+    {
+      "module": "PointBlowupNonliftability",
+      "declaration": "standard_point_blowup_not_liftable",
+      "inputs": [
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.negative_divisors_compatible_section",
+        "AWZ.Geometry.External.standard_blowup_lift_baseChange"
+      ]
+    },
+    {
+      "module": "PointBlowupNonliftability",
+      "declaration": "point_blowup_not_liftable",
+      "inputs": [
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.projective_frame_blowup_model",
+        "AWZ.Geometry.External.negative_divisors_compatible_section",
+        "AWZ.Geometry.External.standard_blowup_lift_baseChange"
+      ]
+    },
+    {
+      "module": "PointBlowupSplitting",
+      "declaration": "standard_point_blowup_split",
+      "inputs": [
+        "AWZ.Geometry.External.point_blowup_trace_splitting"
+      ]
+    },
+    {
+      "module": "PointBlowupSplitting",
+      "declaration": "point_blowup_split",
+      "inputs": [
+        "AWZ.Geometry.External.projective_frame_blowup_model",
+        "AWZ.Geometry.External.point_blowup_trace_splitting"
+      ]
+    },
+    {
+      "module": "PointBlowupTheorem",
+      "declaration": "point_blowup_theorem",
+      "inputs": [
+        "AWZ.Geometry.External.toric_frobenius_liftable",
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.projective_frame_blowup_model",
+        "AWZ.Geometry.External.negative_divisors_compatible_section",
+        "AWZ.Geometry.External.standard_blowup_lift_baseChange",
+        "AWZ.Geometry.External.point_blowup_trace_splitting"
+      ]
+    },
+    {
+      "module": "ConfigurationLightChamber",
+      "declaration": "configuration_light_chamber",
+      "inputs": [
+        "AWZ.Geometry.External.canonicalLiftingData_exists",
+        "AWZ.Geometry.External.splitting_of_frobenius_lift",
+        "AWZ.Geometry.External.hartogs_sections",
+        "AWZ.Geometry.External.frobenius_extension_given_target",
+        "AWZ.Geometry.External.toric_frobenius_liftable",
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.negative_divisors_compatible_section",
+        "AWZ.Geometry.External.standard_blowup_lift_baseChange",
+        "AWZ.Geometry.External.point_blowup_trace_splitting",
+        "AWZ.Geometry.External.configuration_quotient_smooth",
+        "AWZ.Geometry.External.configuration_quotient_proper",
+        "AWZ.Geometry.External.ricci_light_common_open"
+      ]
+    },
+    {
+      "module": "ConfigurationCodimension",
+      "declaration": "unstable_has_positive_height",
+      "inputs": [
+        "AWZ.Geometry.External.collision_stratum_height"
+      ]
+    },
+    {
+      "module": "ConfigurationCodimension",
+      "declaration": "light_unstable_codimension_two",
+      "inputs": [
+        "AWZ.Geometry.External.collision_stratum_height"
+      ]
+    },
+    {
+      "module": "ConfigurationCodimension",
+      "declaration": "heavy_unstable_codimension_one",
+      "inputs": [
+        "AWZ.Geometry.External.collision_stratum_height",
+        "AWZ.Geometry.External.collision_stratum_generic_height"
+      ]
+    },
+    {
+      "module": "ConfigurationCodimension",
+      "declaration": "unstable_codimension_one_iff_heavy",
+      "inputs": [
+        "AWZ.Geometry.External.collision_stratum_height",
+        "AWZ.Geometry.External.collision_stratum_generic_height"
+      ]
+    },
+    {
+      "module": "ConfigurationClassification",
+      "declaration": "configuration_classification",
+      "inputs": [
+        "AWZ.Geometry.External.canonicalLiftingData_exists",
+        "AWZ.Geometry.External.splitting_of_frobenius_lift",
+        "AWZ.Geometry.External.hartogs_sections",
+        "AWZ.Geometry.External.frobenius_extension_given_target",
+        "AWZ.Geometry.External.toric_frobenius_liftable",
+        "AWZ.Geometry.External.toric_iso",
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.negative_divisors_compatible_section",
+        "AWZ.Geometry.External.standard_blowup_lift_baseChange",
+        "AWZ.Geometry.External.point_blowup_trace_splitting",
+        "AWZ.Geometry.External.configuration_quotient_smooth",
+        "AWZ.Geometry.External.configuration_quotient_proper",
+        "AWZ.Geometry.External.ricci_light_common_open",
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character",
+        "AWZ.Geometry.External.monomial_slice_proj_toric"
+      ]
+    },
+    {
+      "module": "ConfigurationClassification",
+      "declaration": "configuration_full_classification",
+      "inputs": [
+        "AWZ.Geometry.External.canonicalLiftingData_exists",
+        "AWZ.Geometry.External.splitting_of_frobenius_lift",
+        "AWZ.Geometry.External.hartogs_sections",
+        "AWZ.Geometry.External.frobenius_extension_given_target",
+        "AWZ.Geometry.External.toric_frobenius_liftable",
+        "AWZ.Geometry.External.toric_iso",
+        "AWZ.Geometry.External.standard_point_blowup_smooth",
+        "AWZ.Geometry.External.standard_point_blowup_proper",
+        "AWZ.Geometry.External.standard_point_blowup_nonempty",
+        "AWZ.Geometry.External.standard_exceptional_cartier",
+        "AWZ.Geometry.External.standard_exceptional_smooth",
+        "AWZ.Geometry.External.standard_exceptional_disjoint",
+        "AWZ.Geometry.External.standard_exceptional_negative",
+        "AWZ.Geometry.External.standard_point_blowup_canonical",
+        "AWZ.Geometry.External.standard_blowup_polynomial_sections",
+        "AWZ.Geometry.External.negative_divisors_compatible_section",
+        "AWZ.Geometry.External.standard_blowup_lift_baseChange",
+        "AWZ.Geometry.External.point_blowup_trace_splitting",
+        "AWZ.Geometry.External.configuration_quotient_smooth",
+        "AWZ.Geometry.External.configuration_quotient_proper",
+        "AWZ.Geometry.External.ricci_light_common_open",
+        "AWZ.Geometry.External.polynomial_multigraded_iff_torus_character",
+        "AWZ.Geometry.External.sl2_invariant_gl2_character",
+        "AWZ.Geometry.External.monomial_slice_proj_toric",
+        "AWZ.Geometry.External.collision_stratum_height",
+        "AWZ.Geometry.External.collision_stratum_generic_height"
+      ]
+    }
+  ],
+  "inputs": {
+    "canonicalLiftingData_exists": [
+      "u"
+    ],
+    "splitting_of_frobenius_lift": [
+      "u"
+    ],
+    "hartogs_sections": [
+      "u"
+    ],
+    "frobenius_extension_given_target": [
+      "u"
+    ],
+    "projective_euler_exists": [
+      "u"
+    ],
+    "projective_hodge": [
+      "u"
+    ],
+    "projective_positive_twist": [
+      "u"
+    ],
+    "hodge_kunneth_multi": [
+      "u"
+    ],
+    "multiTwist_ample": [
+      "u"
+    ],
+    "projective_line_nonnegative": [
+      "u"
+    ],
+    "projective_line_negative": [
+      "u"
+    ],
+    "hodge_kunneth_binary": [
+      "u"
+    ],
+    "projective_tangent_euler_exists": [
+      "u"
+    ],
+    "tangent_kunneth_binary": [
+      "u"
+    ],
+    "tangent_normal_exists": [
+      "u"
+    ],
+    "adjunction_exterior_tangent": [
+      "u"
+    ],
+    "bott_vanishing_iso": [
+      "u"
+    ],
+    "binary_hypersurface_presentation": [
+      "u"
+    ],
+    "ordinary_hypersurface_not_bott": [
+      "u"
+    ],
+    "toric_bott": [
+      "u"
+    ],
+    "toric_frobenius_liftable": [
+      "u"
+    ],
+    "frobenius_liftable_bott": [
+      "u"
+    ],
+    "p1_line_atlas": [
+      "u"
+    ],
+    "bidegree_one_linear_presentation": [
+      "u"
+    ],
+    "bundle_row_epi_iff": [
+      "u"
+    ],
+    "smooth_linear_family_raw_jacobian": [
+      "u"
+    ],
+    "linear_quotient_locally_free": [
+      "u"
+    ],
+    "linear_quotient_rank": [
+      "u"
+    ],
+    "p1_vector_bundle_splits": [
+      "u"
+    ],
+    "split_p1_projective_bundle_toric": [
+      "u"
+    ],
+    "toric_iso": [
+      "u"
+    ],
+    "ordinary_hyperplane_toric": [
+      "u"
+    ],
+    "ordinary_hyperplane_model": [
+      "u"
+    ],
+    "standard_point_blowup_smooth": [
+      "u"
+    ],
+    "standard_point_blowup_proper": [
+      "u"
+    ],
+    "standard_point_blowup_nonempty": [
+      "u"
+    ],
+    "standard_exceptional_cartier": [
+      "u"
+    ],
+    "standard_exceptional_smooth": [
+      "u"
+    ],
+    "standard_exceptional_disjoint": [
+      "u"
+    ],
+    "standard_exceptional_negative": [
+      "u"
+    ],
+    "standard_point_blowup_canonical": [
+      "u"
+    ],
+    "standard_blowup_polynomial_sections": [
+      "u"
+    ],
+    "projective_frame_blowup_model": [
+      "u"
+    ],
+    "negative_divisors_compatible_section": [
+      "u",
+      "v"
+    ],
+    "standard_blowup_lift_baseChange": [
+      "u"
+    ],
+    "point_blowup_trace_splitting": [
+      "u"
+    ],
+    "configuration_quotient_smooth": [
+      "u"
+    ],
+    "configuration_quotient_proper": [
+      "u"
+    ],
+    "ricci_light_common_open": [
+      "u"
+    ],
+    "polynomial_multigraded_iff_torus_character": [
+      "u",
+      "v",
+      "w"
+    ],
+    "sl2_invariant_gl2_character": [
+      "u"
+    ],
+    "monomial_slice_proj_toric": [
+      "u"
+    ],
+    "collision_stratum_height": [
+      "u"
+    ],
+    "collision_stratum_generic_height": [
+      "u"
+    ]
+  }
+}

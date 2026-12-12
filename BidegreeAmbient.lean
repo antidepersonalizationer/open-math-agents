@@ -1276,7 +1276,7 @@ namespace AWZ.Geometry
 universe u
 variable (K : Type u) [Field K]
 
-theorem projective_cotangent_minus_one_zero [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 2 ≤ n) (q : ℕ) :
+theorem projective_cotangent_minus_one_zero [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] (n : ℕ) (hn : 2 ≤ n) (q : ℕ) :
     hodgeNumber K (projectiveSpaceOver K n) (projectiveTwist K n (-1)) 1 q = 0 := by
   let E := (External.projective_euler_exists K n (-1)).some
   let S := ShortComplex.mk E.f E.g E.zero
@@ -1296,7 +1296,7 @@ theorem projective_cotangent_minus_one_zero [hLiterature : AWZ.Geometry.Literatu
       (line_cohomology_small_negative K n (by omega) (-1) (by omega) (by omega) q)
       (hv (q + 1))
 
-theorem binary_hodge_zero_of_right [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m : Fin 2 → ℕ) (a : Fin 2 → ℤ) (p q : ℕ)
+theorem binary_hodge_zero_of_right [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (m : Fin 2 → ℕ) (a : Fin 2 → ℤ) (p q : ℕ)
     (h : ∀ i j : ℕ, i ≤ p → j ≤ q →
       hodgeNumber K (projectiveSpaceOver K (m 1))
         (projectiveTwist K (m 1) (a 1)) i j = 0) :
@@ -1308,7 +1308,7 @@ theorem binary_hodge_zero_of_right [hLiterature : AWZ.Geometry.LiteratureHypothe
   intro j hj
   rw [h _ _ (Nat.sub_le _ _) (Nat.sub_le _ _), mul_zero]
 
-theorem binary_minus_one_hodge_zero [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m : ℕ) (hm : 2 ≤ m) (p : ℕ) (hp : p ≤ 1) (q : ℕ) :
+theorem binary_minus_one_hodge_zero [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (m : ℕ) (hm : 2 ≤ m) (p : ℕ) (hp : p ≤ 1) (q : ℕ) :
     hodgeNumber K (multiprojectiveOver K ![1, m])
       (multiTwist K ![1, m] ![0, -1]) p q = 0 := by
   apply binary_hodge_zero_of_right
@@ -1322,7 +1322,7 @@ theorem binary_minus_one_hodge_zero [hLiterature : AWZ.Geometry.LiteratureHypoth
       (bottSheafZeroIso K (projectiveSpaceOver K m).hom _) j).injective.subsingleton
   · exact projective_cotangent_minus_one_zero K m hm j
 
-theorem binary_negative_top [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m a b : ℕ) (hm : 1 ≤ m) (ha : 2 ≤ a) :
+theorem binary_negative_top [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (m a b : ℕ) (hm : 1 ≤ m) (ha : 2 ≤ a) :
     hodgeNumber K (multiprojectiveOver K ![1, m])
       (multiTwist K ![1, m] ![-(a : ℤ), -(b : ℤ) - 1]) 0 (m + 1) =
         (a - 1) * b.choose m := by

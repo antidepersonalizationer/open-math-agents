@@ -1350,7 +1350,7 @@ namespace AWZ.Geometry
 universe u
 variable (K : Type u) [Field K]
 
-theorem binary_nonnegative_line_dimension [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m : ℕ) (hm : 1 ≤ m) (a b : ℕ) :
+theorem binary_nonnegative_line_dimension [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (m : ℕ) (hm : 1 ≤ m) (a b : ℕ) :
     Module.finrank K (Cohomology (multiTwist K ![1, m] ![(a : ℤ), (b : ℤ)]).obj 0) =
       (a + 1) * (m + b).choose m := by
   have h := binary_nonnegative_line_hodge K m hm a b 0
@@ -1358,12 +1358,12 @@ theorem binary_nonnegative_line_dimension [hLiterature : AWZ.Geometry.Literature
   exact (cohomologyBaseLinearEquivOfIso K
     (bottSheafZeroIso K (multiprojectiveOver K ![1, m]).hom _) 0).finrank_eq.symm.trans h
 
-theorem binary_nonnegative_line_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m : ℕ) (hm : 1 ≤ m) (a b q : ℕ) (hq : 0 < q) :
+theorem binary_nonnegative_line_vanishing [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (m : ℕ) (hm : 1 ≤ m) (a b q : ℕ) (hq : 0 < q) :
     Subsingleton (Cohomology (multiTwist K ![1, m] ![(a : ℤ), (b : ℤ)]).obj q) := by
   apply multiLine_vanishing
   rw [binary_nonnegative_line_hodge K m hm a b q, ite_eq_right (by omega)]
 
-theorem ambient_tangent_horizontal_h0 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m a : ℕ) (hm : 1 ≤ m) :
+theorem ambient_tangent_horizontal_h0 [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_projective_tangent_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_tangent_euler_exists.{u})] [lit_tangent_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.tangent_kunneth_binary.{u})] (m a : ℕ) (hm : 1 ≤ m) :
     Module.finrank K (Cohomology
       (ambientTangentTwistBundle K ![1, m] ![(a : ℤ), 0]).obj 0) =
         (a + 1) * (m + 1)^2 + 2 := by
@@ -1392,7 +1392,7 @@ theorem ambient_tangent_horizontal_h0 [hLiterature : AWZ.Geometry.LiteratureHypo
         Module.finrank K (Cohomology (projectiveTangentTwistBundle K m 0).obj 0) at h
   nlinarith
 
-theorem ambient_tangent_vertical_h0 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m s : ℕ) (hm : 1 ≤ m) :
+theorem ambient_tangent_vertical_h0 [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_projective_tangent_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_tangent_euler_exists.{u})] [lit_tangent_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.tangent_kunneth_binary.{u})] (m s : ℕ) (hm : 1 ≤ m) :
     Module.finrank K (Cohomology
       (ambientTangentTwistBundle K ![1, m] ![0, (s : ℤ)]).obj 0) + (m + s).choose m =
         3 * (m + s).choose m + (m + 1) * (m + (s + 1)).choose m := by
@@ -1421,7 +1421,7 @@ theorem ambient_tangent_vertical_h0 [hLiterature : AWZ.Geometry.LiteratureHypoth
         Module.finrank K (Cohomology (projectiveTangentTwistBundle K m (s : ℤ)).obj 0) at h
   omega
 
-theorem ambient_tangent_kernel_subsingleton [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m b q : ℕ)
+theorem ambient_tangent_kernel_subsingleton [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_tangent_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.tangent_kunneth_binary.{u})] (m b q : ℕ)
     (hm : 3 ≤ m) (hb : 1 ≤ b) (hq : q ≤ 1) :
     Subsingleton (Cohomology
       (ambientTangentTwistBundle K ![1, m] ![-1, -(b : ℤ)]).obj q) := by

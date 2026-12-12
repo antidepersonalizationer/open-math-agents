@@ -462,14 +462,14 @@ variable {K : Type u} [Field K] {X Y : Scheme.{u}}
 
 attribute [instance] CommonOpenComparison.left_open CommonOpenComparison.right_open
 
-theorem CommonOpenComparison.splitting_iff [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {p : ℕ}
+theorem CommonOpenComparison.splitting_iff [lit_hartogs_sections : Fact (AWZ.Geometry.LiteratureInput.hartogs_sections.{u})] {p : ℕ}
     {sX : X ⟶ fieldBase K} {sY : Y ⟶ fieldBase K}
     [Smooth sX] [Smooth sY] [CompactSpace X] [CompactSpace Y]
     (C : CommonOpenComparison sX sY) :
     Nonempty (FrobeniusSplitting p X) ↔ Nonempty (FrobeniusSplitting p Y) :=
   small_modification_splitting_invariance sX sY C.left C.right C.left_codim C.right_codim
 
-theorem CommonOpenComparison.liftability_iff [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {p : ℕ} [Fact p.Prime] [CharP K p] [PerfectRing K p]
+theorem CommonOpenComparison.liftability_iff [lit_canonicalLiftingData_exists : Fact (AWZ.Geometry.LiteratureInput.canonicalLiftingData_exists.{u})] [lit_splitting_of_frobenius_lift : Fact (AWZ.Geometry.LiteratureInput.splitting_of_frobenius_lift.{u})] [lit_hartogs_sections : Fact (AWZ.Geometry.LiteratureInput.hartogs_sections.{u})] [lit_frobenius_extension_given_target : Fact (AWZ.Geometry.LiteratureInput.frobenius_extension_given_target.{u})] {p : ℕ} [Fact p.Prime] [CharP K p] [PerfectRing K p]
     {sX : X ⟶ fieldBase K} {sY : Y ⟶ fieldBase K}
     [Smooth sX] [Smooth sY] [CompactSpace X] [CompactSpace Y]
     (C : CommonOpenComparison sX sY) :

@@ -653,7 +653,7 @@ universe u
 variable {p : ℕ} {K : Type u} [Field K] [Fact p.Prime] [CharP K p] [PerfectRing K p]
 
 /-- Proposition 2.2. No codimension premise is made on the source complement. -/
-theorem asymmetric_codimension_two_extension [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}]
+theorem asymmetric_codimension_two_extension [lit_canonicalLiftingData_exists : Fact (AWZ.Geometry.LiteratureInput.canonicalLiftingData_exists.{u})] [lit_splitting_of_frobenius_lift : Fact (AWZ.Geometry.LiteratureInput.splitting_of_frobenius_lift.{u})] [lit_hartogs_sections : Fact (AWZ.Geometry.LiteratureInput.hartogs_sections.{u})] [lit_frobenius_extension_given_target : Fact (AWZ.Geometry.LiteratureInput.frobenius_extension_given_target.{u})]
     {U Yminus Yplus : Scheme.{u}}
     (sMinus : Yminus ⟶ fieldBase K) (sPlus : Yplus ⟶ fieldBase K)
     [Smooth sPlus] [CompactSpace Yplus]
@@ -678,7 +678,7 @@ theorem asymmetric_codimension_two_extension [hLiterature : AWZ.Geometry.Literat
     Aopen B liftedOpenImmersion
 
 /-- Corollary 2.3: apply the asymmetric statement in the two directions. -/
-theorem small_modification_invariance [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}]
+theorem small_modification_invariance [lit_canonicalLiftingData_exists : Fact (AWZ.Geometry.LiteratureInput.canonicalLiftingData_exists.{u})] [lit_splitting_of_frobenius_lift : Fact (AWZ.Geometry.LiteratureInput.splitting_of_frobenius_lift.{u})] [lit_hartogs_sections : Fact (AWZ.Geometry.LiteratureInput.hartogs_sections.{u})] [lit_frobenius_extension_given_target : Fact (AWZ.Geometry.LiteratureInput.frobenius_extension_given_target.{u})]
     {U Yminus Yplus : Scheme.{u}}
     (sMinus : Yminus ⟶ fieldBase K) (sPlus : Yplus ⟶ fieldBase K)
     [Smooth sMinus] [Smooth sPlus] [CompactSpace Yminus] [CompactSpace Yplus]

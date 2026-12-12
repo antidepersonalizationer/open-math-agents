@@ -698,7 +698,7 @@ namespace AWZ.Geometry
 universe u
 variable (R : Type u) [CommRing R] {m : ℕ}
 
-def twoPointRestrictionRingHom [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) :
+def twoPointRestrictionRingHom [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) :
     ConfigurationSectionRing R W.weight →+* SliceSectionRing R W :=
   DirectSum.toSemiring
     (fun k => (DirectSum.of (fun i => ↥(sliceSection R W i)) k).comp
@@ -737,7 +737,7 @@ def twoPointLiftRingHom (W : ConfigurationPolarization m) (hheavy : W.HeavyPair)
       simp only [twoPointDegreeLift, map_mul, Nat.add_mul, pow_add]
       ring)
 
-@[simp] theorem twoPointRestrictionRingHom_of [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m)
+@[simp] theorem twoPointRestrictionRingHom_of [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m)
     (k : ℕ) (f : configurationSection R W.weight k) :
     twoPointRestrictionRingHom R W (DirectSum.of _ k f) =
       DirectSum.of _ k (twoPointSectionRestriction R W k f) := by
@@ -751,7 +751,7 @@ def twoPointLiftRingHom (W : ConfigurationPolarization m) (hheavy : W.HeavyPair)
   rw [twoPointLiftRingHom, DirectSum.toSemiring_of]
   rfl
 
-theorem twoPointRestriction_comp_lift [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
+theorem twoPointRestriction_comp_lift [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     (twoPointRestrictionRingHom R W).comp (twoPointLiftRingHom R W hheavy) = RingHom.id _ := by
   apply DirectSum.ringHom_ext
   intro k f
@@ -761,21 +761,21 @@ theorem twoPointRestriction_comp_lift [hLiterature : AWZ.Geometry.LiteratureHypo
 section Field
 variable (K : Type u) [Field K]
 
-theorem twoPointLift_comp_restriction [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
+theorem twoPointLift_comp_restriction [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     (twoPointLiftRingHom K W hheavy).comp (twoPointRestrictionRingHom K W) = RingHom.id _ := by
   apply DirectSum.ringHom_ext
   intro k f
   simp only [RingHom.comp_apply, twoPointRestrictionRingHom_of, twoPointLiftRingHom_of, RingHom.id_apply]
   exact congrArg (DirectSum.of _ k) ((twoPointSectionEquiv K W hheavy k).left_inv f)
 
-def twoPointSectionRingEquiv [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
+def twoPointSectionRingEquiv [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     ConfigurationSectionRing K W.weight ≃+* SliceSectionRing K W :=
   RingEquiv.ofRingHom (twoPointRestrictionRingHom K W) (twoPointLiftRingHom K W hheavy)
     (twoPointRestriction_comp_lift K W hheavy) (twoPointLift_comp_restriction K W hheavy)
 
 end Field
 
-def twoPointRestrictionGradedHom [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) :
+def twoPointRestrictionGradedHom [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) :
     configurationSectionGrading R W.weight →+*ᵍ sliceSectionGrading R W :=
   { twoPointRestrictionRingHom R W with
     map_mem := by
@@ -793,7 +793,7 @@ def twoPointLiftGradedHom (W : ConfigurationPolarization m) (hheavy : W.HeavyPai
       rw [twoPointLiftRingHom_of]
       exact DirectSum.of_mem_summand k _ }
 
-def twoPointQuotientIso [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (K : Type u) [Field K]
+def twoPointQuotientIso [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (K : Type u) [Field K]
     (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     configurationQuotient K W.weight ≅ sliceQuotient K W :=
   AlgebraicGeometry.Proj.mapIso (twoPointLiftGradedHom K W hheavy) (twoPointRestrictionGradedHom K W)
@@ -812,7 +812,7 @@ theorem twoPointLift_coefficient (W : ConfigurationPolarization m) (hheavy : W.H
   change twoPointDegreeLift R W 0 (MvPolynomial.C r) = MvPolynomial.C r
   simp [twoPointDegreeLift, twoPointTailLift]
 
-theorem twoPointQuotientIso_over [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (K : Type u) [Field K]
+theorem twoPointQuotientIso_over [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (K : Type u) [Field K]
     (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     (twoPointQuotientIso K W hheavy).hom ≫ sliceQuotientStructureMap K W =
       configurationQuotientStructureMap K W.weight := by

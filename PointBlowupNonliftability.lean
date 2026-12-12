@@ -1260,7 +1260,7 @@ namespace AWZ.Geometry
 universe u
 variable (p : ℕ) (K : Type u) [Field K] [Fact p.Prime] [CharP K p] [PerfectRing K p]
 
-theorem frobenius_lift_point_polynomial [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (d : ℕ) (hd : 2 ≤ d)
+theorem frobenius_lift_point_polynomial [lit_standard_point_blowup_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_smooth.{u})] [lit_standard_point_blowup_proper : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_proper.{u})] [lit_standard_point_blowup_nonempty : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_nonempty.{u})] [lit_standard_exceptional_cartier : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_cartier.{u})] [lit_standard_exceptional_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_smooth.{u})] [lit_standard_exceptional_disjoint : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_disjoint.{u})] [lit_standard_exceptional_negative : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_negative.{u})] [lit_standard_point_blowup_canonical : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_canonical.{u})] [lit_standard_blowup_polynomial_sections : Fact (AWZ.Geometry.LiteratureInput.standard_blowup_polynomial_sections.{u})] [lit_negative_divisors_compatible_section : Fact (AWZ.Geometry.LiteratureInput.negative_divisors_compatible_section.{u, 0})] (d : ℕ) (hd : 2 ≤ d)
     (hLift : GloballyFLiftable p K (standardPointBlowup K d) (standardPointBlowupStructureMap K d)) :
     ∃ G : MvPolynomial (Fin (d + 1)) K, G ≠ 0 ∧
       G.IsHomogeneous ((d + 1) * (p - 1)) ∧
@@ -1291,7 +1291,7 @@ theorem frobenius_lift_point_polynomial [hLiterature : AWZ.Geometry.LiteratureHy
   exact External.standard_blowup_polynomial_sections K d hd hE
     ((d + 1) * (p - 1)) (fun _ => d * (p - 1)) hSection
 
-theorem standard_point_blowup_not_liftable_of_infinite [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] [Infinite K] (d : ℕ) (hd : 2 ≤ d) :
+theorem standard_point_blowup_not_liftable_of_infinite [lit_standard_point_blowup_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_smooth.{u})] [lit_standard_point_blowup_proper : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_proper.{u})] [lit_standard_point_blowup_nonempty : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_nonempty.{u})] [lit_standard_exceptional_cartier : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_cartier.{u})] [lit_standard_exceptional_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_smooth.{u})] [lit_standard_exceptional_disjoint : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_disjoint.{u})] [lit_standard_exceptional_negative : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_negative.{u})] [lit_standard_point_blowup_canonical : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_canonical.{u})] [lit_standard_blowup_polynomial_sections : Fact (AWZ.Geometry.LiteratureInput.standard_blowup_polynomial_sections.{u})] [lit_negative_divisors_compatible_section : Fact (AWZ.Geometry.LiteratureInput.negative_divisors_compatible_section.{u, 0})] [Infinite K] (d : ℕ) (hd : 2 ≤ d) :
     ¬ GloballyFLiftable p K (standardPointBlowup K d) (standardPointBlowupStructureMap K d) := by
   intro h
   obtain ⟨G, hne, hG, hvertices, hdiagonal⟩ := frobenius_lift_point_polynomial p K d hd h
@@ -1300,7 +1300,7 @@ theorem standard_point_blowup_not_liftable_of_infinite [hLiterature : AWZ.Geomet
 
 /-- The perfect-field statement in the manuscript, including finite
 fields: extend a hypothetical lifting to an algebraic closure. -/
-theorem standard_point_blowup_not_liftable [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (d : ℕ) (hd : 2 ≤ d) :
+theorem standard_point_blowup_not_liftable [lit_standard_point_blowup_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_smooth.{u})] [lit_standard_point_blowup_proper : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_proper.{u})] [lit_standard_point_blowup_nonempty : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_nonempty.{u})] [lit_standard_exceptional_cartier : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_cartier.{u})] [lit_standard_exceptional_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_smooth.{u})] [lit_standard_exceptional_disjoint : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_disjoint.{u})] [lit_standard_exceptional_negative : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_negative.{u})] [lit_standard_point_blowup_canonical : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_canonical.{u})] [lit_standard_blowup_polynomial_sections : Fact (AWZ.Geometry.LiteratureInput.standard_blowup_polynomial_sections.{u})] [lit_negative_divisors_compatible_section : Fact (AWZ.Geometry.LiteratureInput.negative_divisors_compatible_section.{u, 0})] [lit_standard_blowup_lift_baseChange : Fact (AWZ.Geometry.LiteratureInput.standard_blowup_lift_baseChange.{u})] (d : ℕ) (hd : 2 ≤ d) :
     ¬ GloballyFLiftable p K (standardPointBlowup K d) (standardPointBlowupStructureMap K d) := by
   intro h
   have hL := External.standard_blowup_lift_baseChange K p (AlgebraicClosure K) d h
@@ -1308,7 +1308,7 @@ theorem standard_point_blowup_not_liftable [hLiterature : AWZ.Geometry.Literatur
 
 /-- The projective-frame normalization is used only through its actual
 scheme isomorphism, along which liftability was transported internally. -/
-theorem point_blowup_not_liftable [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (d : ℕ) (hd : 2 ≤ d)
+theorem point_blowup_not_liftable [lit_standard_point_blowup_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_smooth.{u})] [lit_standard_point_blowup_proper : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_proper.{u})] [lit_standard_point_blowup_nonempty : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_nonempty.{u})] [lit_standard_exceptional_cartier : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_cartier.{u})] [lit_standard_exceptional_smooth : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_smooth.{u})] [lit_standard_exceptional_disjoint : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_disjoint.{u})] [lit_standard_exceptional_negative : Fact (AWZ.Geometry.LiteratureInput.standard_exceptional_negative.{u})] [lit_standard_point_blowup_canonical : Fact (AWZ.Geometry.LiteratureInput.standard_point_blowup_canonical.{u})] [lit_standard_blowup_polynomial_sections : Fact (AWZ.Geometry.LiteratureInput.standard_blowup_polynomial_sections.{u})] [lit_projective_frame_blowup_model : Fact (AWZ.Geometry.LiteratureInput.projective_frame_blowup_model.{u})] [lit_negative_divisors_compatible_section : Fact (AWZ.Geometry.LiteratureInput.negative_divisors_compatible_section.{u, 0})] [lit_standard_blowup_lift_baseChange : Fact (AWZ.Geometry.LiteratureInput.standard_blowup_lift_baseChange.{u})] (d : ℕ) (hd : 2 ≤ d)
     (Q : Fin (d + 2) → Fin (d + 1) → K) (hQ : InGeneralLinearPosition K d Q) :
     ¬ GloballyFLiftable p K (pointBlowup K d Q) (pointBlowupStructureMap K d Q) := by
   intro h

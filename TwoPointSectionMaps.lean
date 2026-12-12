@@ -342,7 +342,7 @@ theorem slice_character_compensation {S : Type u} [CommRing S]
         (∏ l : Fin (m + 2), (t l.succ.succ : S) ^ (k * W.weight l.succ.succ)) := by ring
     _ = _ := by rw [← pow_add, ← pow_add, he0, he1]
 
-theorem twoPointRestriction_homogeneous [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (k : ℕ)
+theorem twoPointRestriction_homogeneous [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) (k : ℕ)
     (f : configurationSection R W.weight k) :
     twoPointRestriction R (f : ConfigurationPolynomial R (m + 4)) ∈ sliceSection R W k := by
   apply (External.polynomial_multigraded_iff_torus_character R sliceVariableDegree
@@ -383,7 +383,7 @@ theorem twoPointRestriction_homogeneous [hLiterature : AWZ.Geometry.LiteratureHy
   rw [hscaled, ← mul_assoc, slice_character_compensation W k t]
   simpa only [configurationEval, hbase, a, b, z] using hkey
 
-def twoPointSectionRestriction [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (k : ℕ) :
+def twoPointSectionRestriction [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) (k : ℕ) :
     configurationSection R W.weight k →ₗ[R] sliceSection R W k where
   toFun f := ⟨twoPointRestriction R f, twoPointRestriction_homogeneous R W k f⟩
   map_add' f g := by apply Subtype.ext; exact map_add _ _ _
@@ -404,7 +404,7 @@ def twoPointSectionLift (W : ConfigurationPolarization m) (hheavy : W.HeavyPair)
     apply Subtype.ext
     simp only [twoPointDegreeLift, map_smul, mul_smul_comm, Submodule.coe_smul, RingHom.id_apply]
 
-@[simp] theorem twoPointSectionRestriction_lift [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m)
+@[simp] theorem twoPointSectionRestriction_lift [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m)
     (hheavy : W.HeavyPair) (k : ℕ) (f : sliceSection R W k) :
     twoPointSectionRestriction R W k (twoPointSectionLift R W hheavy k f) = f := by
   apply Subtype.ext
@@ -413,7 +413,7 @@ def twoPointSectionLift (W : ConfigurationPolarization m) (hheavy : W.HeavyPair)
 section Field
 variable (K : Type u) [Field K]
 
-theorem twoPointSectionRestriction_injective [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (k : ℕ) :
+theorem twoPointSectionRestriction_injective [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) (k : ℕ) :
     Function.Injective (twoPointSectionRestriction K W k) := by
   intro f g h
   have hz : twoPointRestriction K ((f - g : configurationSection K W.weight k) :
@@ -424,7 +424,7 @@ theorem twoPointSectionRestriction_injective [hLiterature : AWZ.Geometry.Literat
   apply Subtype.ext
   exact sub_eq_zero.mp hfg
 
-def twoPointSectionEquiv [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) (k : ℕ) :
+def twoPointSectionEquiv [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) (k : ℕ) :
     configurationSection K W.weight k ≃ₗ[K] sliceSection K W k :=
   { twoPointSectionRestriction K W k with
     invFun := twoPointSectionLift K W hheavy k

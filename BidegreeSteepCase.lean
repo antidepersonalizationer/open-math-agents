@@ -1300,7 +1300,7 @@ universe u
 variable {K : Type u} [Field K] {m s : ℕ}
 variable (H : MultiprojectiveHypersurface K ![1, m] ![1, m + s])
 
-theorem bidegree_steep_normal_h0 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 3 ≤ m) :
+theorem bidegree_steep_normal_h0 [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (hm : 3 ≤ m) :
     Module.finrank K (Cohomology
       (H.twist ((fun i : Fin 2 => (![1, m + s] i : ℤ)) + ![0, (s : ℤ)])).obj 0) +
         (m + s).choose m = 2 * (2 * m + 2 * s).choose m := by
@@ -1312,7 +1312,7 @@ theorem bidegree_steep_normal_h0 [hLiterature : AWZ.Geometry.LiteratureHypothese
   simpa only [Nat.zero_add, Nat.one_add, Nat.reduceAdd, one_mul,
     show m + (m + 2 * s) = 2 * m + 2 * s by omega] using h
 
-theorem bidegree_steep_cohomology_bound [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 3 ≤ m) (hs : 1 ≤ s) :
+theorem bidegree_steep_cohomology_bound [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] [lit_projective_tangent_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_tangent_euler_exists.{u})] [lit_tangent_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.tangent_kunneth_binary.{u})] [lit_tangent_normal_exists : Fact (AWZ.Geometry.LiteratureInput.tangent_normal_exists.{u})] [lit_adjunction_exterior_tangent : Fact (AWZ.Geometry.LiteratureInput.adjunction_exterior_tangent.{u})] (hm : 3 ≤ m) (hs : 1 ≤ s) :
     2 * (2 * m + 2 * s).choose m ≤
       3 * (m + s).choose m + (m + 1) * (m + s + 1).choose m +
       Module.finrank K (Cohomology
@@ -1347,7 +1347,7 @@ theorem bidegree_steep_cohomology_bound [hLiterature : AWZ.Geometry.LiteratureHy
   rw [show m + (s + 1) = m + s + 1 by omega] at hdim
   omega
 
-theorem bidegree_steep_not_bott [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 3 ≤ m) (hs : 1 ≤ s) :
+theorem bidegree_steep_not_bott [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_multiTwist_ample : Fact (AWZ.Geometry.LiteratureInput.multiTwist_ample.{u})] [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] [lit_projective_tangent_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_tangent_euler_exists.{u})] [lit_tangent_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.tangent_kunneth_binary.{u})] [lit_tangent_normal_exists : Fact (AWZ.Geometry.LiteratureInput.tangent_normal_exists.{u})] [lit_adjunction_exterior_tangent : Fact (AWZ.Geometry.LiteratureInput.adjunction_exterior_tangent.{u})] (hm : 3 ≤ m) (hs : 1 ≤ s) :
     ¬ BottVanishing H.structureMap := by
   intro hB
   have hample := H.twist_ample ![1, 1] (by intro i; fin_cases i <;> norm_num)

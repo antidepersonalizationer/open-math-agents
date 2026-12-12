@@ -1445,7 +1445,7 @@ theorem lineRestriction_h0_dimension (a : Fin r → ℤ)
 def TangentNormalData.complex {a : Fin r → ℤ} (E : H.TangentNormalData a) :
     ShortComplex H.scheme.Modules := ShortComplex.mk E.f E.g E.zero
 
-theorem tangent_normal_h0_h1_bound [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (a : Fin r → ℤ) :
+theorem tangent_normal_h0_h1_bound [lit_tangent_normal_exists : Fact (AWZ.Geometry.LiteratureInput.tangent_normal_exists.{u})] (a : Fin r → ℤ) :
     Module.finrank K (Cohomology (H.twist ((fun i => (d i : ℤ)) + a)).obj 0) ≤
       Module.finrank K (Cohomology ((FiniteLocallyFreeSheaf.pullback H.inclusion).obj
         (ambientTangentTwistBundle K m a)).obj 0) +

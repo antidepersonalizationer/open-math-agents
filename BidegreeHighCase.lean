@@ -1523,7 +1523,7 @@ private theorem high_line_difference :
   funext i
   fin_cases i <;> simp <;> ring
 
-theorem bidegree_high_middle_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 3 ≤ m) (ha : 2 ≤ a)
+theorem bidegree_high_middle_vanishing [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (hm : 3 ≤ m) (ha : 2 ≤ a)
     (hb : m + 1 ≤ b) (q : ℕ) (hq : 0 < q) :
     Subsingleton (Cohomology (H.twistedConormalSequence ![(a : ℤ), (b : ℤ) - 1]).X₂ q) := by
   have hpos : ∀ i : Fin 2, 0 < (![(a : ℤ), (b : ℤ) - 1] i) := by
@@ -1544,7 +1544,7 @@ theorem bidegree_high_middle_vanishing [hLiterature : AWZ.Geometry.LiteratureHyp
   exact (cohomologyBaseLinearEquivOfIso K
     (H.twistedConormalMiddleIso ![(a : ℤ), (b : ℤ) - 1]) q).symm.injective.subsingleton
 
-def bidegree_high_cohomology_equiv [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 3 ≤ m) (ha : 2 ≤ a) (hb : m + 1 ≤ b) :
+def bidegree_high_cohomology_equiv [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (hm : 3 ≤ m) (ha : 2 ≤ a) (hb : m + 1 ≤ b) :
     Cohomology (bottSheaf H.structureMap 1 (H.twist ![(a : ℤ), (b : ℤ) - 1])) (m - 1) ≃ₗ[K]
       Cohomology (multiTwist K ![1, m] ![-(a : ℤ), -(b : ℤ) - 1]).obj (m + 1) := by
   let A := ![(a : ℤ), (b : ℤ) - 1]
@@ -1571,7 +1571,7 @@ def bidegree_high_cohomology_equiv [hLiterature : AWZ.Geometry.LiteratureHypothe
   exact (cohomologyBaseLinearEquivOfIso K (H.twistedConormalLastIso A) (m - 1)).symm.trans
     (eδ.trans ((cohomologyBaseLinearEquivOfIso K efirst m).trans eR'))
 
-theorem bidegree_high_cohomology_dimension [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 3 ≤ m) (ha : 2 ≤ a) (hb : m + 1 ≤ b) :
+theorem bidegree_high_cohomology_dimension [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (hm : 3 ≤ m) (ha : 2 ≤ a) (hb : m + 1 ≤ b) :
     Module.finrank K (Cohomology
       (bottSheaf H.structureMap 1 (H.twist ![(a : ℤ), (b : ℤ) - 1])) (m - 1)) =
         (a - 1) * b.choose m := by
@@ -1585,7 +1585,7 @@ theorem bidegree_high_cohomology_dimension [hLiterature : AWZ.Geometry.Literatur
         (bottSheafZeroIso K (multiprojectiveOver K ![1, m]).hom _) (m + 1)).finrank_eq.symm
     _ = _ := binary_negative_top K m a b (by omega) ha
 
-theorem bidegree_high_not_bott [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 3 ≤ m) (ha : 2 ≤ a) (hb : m + 1 ≤ b) :
+theorem bidegree_high_not_bott [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] [lit_multiTwist_ample : Fact (AWZ.Geometry.LiteratureInput.multiTwist_ample.{u})] [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (hm : 3 ≤ m) (ha : 2 ≤ a) (hb : m + 1 ≤ b) :
     ¬ BottVanishing H.structureMap := by
   intro hB
   have hample := H.twist_ample ![(a : ℤ), (b : ℤ) - 1] (by

@@ -242,7 +242,7 @@ namespace AWZ.Geometry
 universe u
 variable (R : Type u) [CommRing R] {m : ℕ}
 
-theorem configurationEval_scaled_slice [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {S : Type u} [CommRing S] [Algebra R S]
+theorem configurationEval_scaled_slice [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] {S : Type u} [CommRing S] [Algebra R S]
     (f : ConfigurationPolynomial R (m + 4)) (deg : Fin (m + 4) → ℕ)
     (hf : f.IsWeightedHomogeneous configurationVariableDegree deg)
     (a b : Sˣ) (z : Fin (m + 2) → Sˣ) (x y : Fin (m + 2) → S) :
@@ -266,7 +266,7 @@ theorem configurationEval_scaled_slice [hLiterature : AWZ.Geometry.LiteratureHyp
   rw [hx, hy] at h
   simpa [t, bx, bys, Fin.prod_univ_succ, twoPointRestriction_evaluate, mul_assoc] using h
 
-theorem twoPoint_character_identity [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {S : Type u} [CommRing S] [Algebra R S]
+theorem twoPoint_character_identity [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] [lit_sl2_invariant_gl2_character : Fact (AWZ.Geometry.LiteratureInput.sl2_invariant_gl2_character.{u})] {S : Type u} [CommRing S] [Algebra R S]
     (f : ConfigurationPolynomial R (m + 4)) (deg : Fin (m + 4) → ℕ) (h : ℕ)
     (hf : f.IsWeightedHomogeneous configurationVariableDegree deg)
     (htotal : ∑ i, deg i = 2 * h) (hinv : IsConfigurationInvariant R f)

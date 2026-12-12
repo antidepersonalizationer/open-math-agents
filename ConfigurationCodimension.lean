@@ -791,7 +791,7 @@ theorem mem_configurationUnstable (W : ConfigurationPolarization m) (x : configu
   rw [configurationUnstable, TopologicalSpace.Closeds.coe_finset_sup]
   simp [ConfigurationPolarization.total]
 
-theorem unstable_has_positive_height [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) :
+theorem unstable_has_positive_height [lit_collision_stratum_height : Fact (AWZ.Geometry.LiteratureInput.collision_stratum_height.{u})] (W : ConfigurationPolarization m) :
     ∀ x : configurationAmbient K (m + 4),
       x ∉ Set.range (configurationStableOpen K W.weight).ι →
         (1 : WithBot ℕ∞) ≤ ringKrullDim ((configurationAmbient K (m + 4)).presheaf.stalk x) := by
@@ -808,7 +808,7 @@ theorem unstable_has_positive_height [hLiterature : AWZ.Geometry.LiteratureHypot
   have hn' : (1 : WithBot ℕ∞) ≤ ((I.card - 1 : ℕ) : WithBot ℕ∞) := by exact_mod_cast hn
   exact hn'.trans hb
 
-theorem light_unstable_codimension_two [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (hlight : W.LightPair) :
+theorem light_unstable_codimension_two [lit_collision_stratum_height : Fact (AWZ.Geometry.LiteratureInput.collision_stratum_height.{u})] (W : ConfigurationPolarization m) (hlight : W.LightPair) :
     ComplementCodimensionAtLeastTwo (configurationStableOpen K W.weight).ι := by
   intro x hx
   have hxu : x ∈ configurationUnstable K W.weight := by
@@ -823,7 +823,7 @@ theorem light_unstable_codimension_two [hLiterature : AWZ.Geometry.LiteratureHyp
   have hn' : (2 : WithBot ℕ∞) ≤ ((I.card - 1 : ℕ) : WithBot ℕ∞) := by exact_mod_cast hn
   exact hn'.trans hb
 
-theorem heavy_unstable_codimension_one [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
+theorem heavy_unstable_codimension_one [lit_collision_stratum_height : Fact (AWZ.Geometry.LiteratureInput.collision_stratum_height.{u})] [lit_collision_stratum_generic_height : Fact (AWZ.Geometry.LiteratureInput.collision_stratum_generic_height.{u})] (W : ConfigurationPolarization m) (hheavy : W.HeavyPair) :
     ComplementHasCodimensionOne (configurationStableOpen K W.weight).ι := by
   change W.total < 2 * (W.weight 0 + W.weight 1) at hheavy
   refine ⟨unstable_has_positive_height K W, ?_⟩
@@ -837,7 +837,7 @@ theorem heavy_unstable_codimension_one [hLiterature : AWZ.Geometry.LiteratureHyp
     exact z.property hxu
   · simpa [hne] using hh
 
-theorem unstable_codimension_one_iff_heavy [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (W : ConfigurationPolarization m) :
+theorem unstable_codimension_one_iff_heavy [lit_collision_stratum_height : Fact (AWZ.Geometry.LiteratureInput.collision_stratum_height.{u})] [lit_collision_stratum_generic_height : Fact (AWZ.Geometry.LiteratureInput.collision_stratum_generic_height.{u})] (W : ConfigurationPolarization m) :
     ComplementHasCodimensionOne (configurationStableOpen K W.weight).ι ↔ W.HeavyPair := by
   constructor
   · rintro ⟨_, x, hx, hh⟩

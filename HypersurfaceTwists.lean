@@ -1504,7 +1504,7 @@ def twistTensorIso (a b : Fin r → ℤ) :
     (multiTwist K m a).obj (multiTwist K m b).obj)).symm ≪≫
     (Scheme.Modules.pullback H.inclusion).mapIso (multiTwistTensorIso K m a b)
 
-theorem twist_ample [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (a : Fin r → ℤ) (ha : ∀ i, 0 < a i) :
+theorem twist_ample [lit_multiTwist_ample : Fact (AWZ.Geometry.LiteratureInput.multiTwist_ample.{u})] (a : Fin r → ℤ) (ha : ∀ i, 0 < a i) :
     (LineBundleClass.mk (H.twist a)).IsAmple := by
   rw [twist, ← LineBundleClass.pullback_mk]
   exact (External.multiTwist_ample K m a ha).pullback H.inclusion

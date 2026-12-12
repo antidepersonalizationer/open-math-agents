@@ -1266,7 +1266,7 @@ def bottSheafZeroIso {X : Scheme.{u}} (s : X ⟶ fieldBase K)
   bottSheafTensorIso s 0 L ≪≫
     (differentialFormsZeroIso K s ⊗ᵢ Iso.refl L.obj) ≪≫ (λ_ L.obj)
 
-theorem projective_hodge_zero_twist [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 1 ≤ n) (p q : ℕ) :
+theorem projective_hodge_zero_twist [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] (n : ℕ) (hn : 1 ≤ n) (p q : ℕ) :
     hodgeNumber K (projectiveSpaceOver K n) (projectiveTwist K n 0) p q =
       if p = q ∧ p ≤ n then 1 else 0 := by
   rw [hodgeNumber_congr K _ (projectiveTwistZeroIsoTrivial K n)]
@@ -1292,7 +1292,7 @@ theorem line_cohomology_small_negative (n : ℕ) (hn : 1 ≤ n)
   · exact (Pi.basisFun K (Fin (n + 1))).subsingleton_cohomology_twistingSheaf_of_neg_card_lt
       (by simp only [Fintype.card_fin]; omega) (by omega)
 
-theorem negative_cotangent_cohomology_below_dim [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 1 ≤ n)
+theorem negative_cotangent_cohomology_below_dim [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] (n : ℕ) (hn : 1 ≤ n)
     (a : ℤ) (ha : a < 0) (q : ℕ) (hq : q < n) :
     Subsingleton (Cohomology
       (bottSheaf (projectiveSpaceOver K n).hom 1 (projectiveTwist K n a)) q) := by
@@ -1312,7 +1312,7 @@ theorem negative_cotangent_cohomology_below_dim [hLiterature : AWZ.Geometry.Lite
       q (q + 1) rfl (line_cohomology_below_dim_negative K n hn a ha q (by omega))
         (middle_vanishing (q + 1) hq)
 
-theorem negative_twisted_hodge_zero [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 1 ≤ n)
+theorem negative_twisted_hodge_zero [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] (n : ℕ) (hn : 1 ≤ n)
     (a : ℤ) (ha : a < 0) (p : ℕ) (hp : p ≤ 1) (q : ℕ) (hq : q < n) :
     hodgeNumber K (projectiveSpaceOver K n) (projectiveTwist K n a) p q = 0 := by
   apply (hodgeNumber_zero_iff K _ _ p q).mpr

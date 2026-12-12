@@ -1,0 +1,23 @@
+{
+  "challenge_module": "ChallengeB",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AWZ.Geometry.configuration_full_classification",
+    "AWZ.Geometry.four_label_heavy",
+    "AWZ.Geometry.point_blowup_theorem",
+    "AWZ.Geometry.sliceSectionGraded",
+    "AWZ.Geometry.configurationProjection_over",
+    "AWZ.Geometry.projective_smooth",
+    "AWZ.Geometry.configurationSectionGraded",
+    "AWZ.Geometry.configurationSubmoduleAddSubgroup",
+    "AWZ.Geometry.sliceSubmoduleAddSubgroup",
+    "AWZ.Geometry.configurationCollisionMap_closed",
+    "AWZ.Geometry.multiprojective_smooth"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -4,14 +4,17 @@ Companion to [Global Frobenius liftability for multiprojective hypersurfaces
 and GIT quotients of (P¹)ⁿ, Hexagon 2612.01278v1](https://hexagonmath.org/2612.01278).
 
 This project proves **conditional versions** of the manuscript's two main
-theorems. The 54 literature inputs are explicit fields of the proposition
-`AWZ.Geometry.LiteratureHypotheses`. The project neither proves that this
-proposition is inhabited nor asserts it as an axiom. Each result that uses
-these inputs has an explicit typeclass parameter in its statement.
+theorems. The 54 catalogued literature inputs are named propositions
+`AWZ.Geometry.LiteratureInput.<name>`. Each proof receives only the inputs
+it uses, as explicit `Fact` hypotheses. No input is proved or asserted as a
+global axiom. The original internal dependency graph uses 53 of the 54
+catalogued inputs; the remaining proposition is retained for traceability.
 
-The proof development contains no `sorry` or custom axioms. The six main
-statements and eight auxiliary proposition-valued statement obligations
-in `Challenge.lean` have deliberate `sorry` placeholders.
+The proof development contains no `sorry` or custom axioms. The two independent Challenges have deliberate theorem placeholders: A has
+three principal statements and two infrastructure proofs; B has three
+principal statements and eight infrastructure proofs. The two shared
+infrastructure statements are compared in both families. These are 14
+distinct proof obligations, with no missing data definitions.
 The resulting proof is therefore not an unconditional formal proof of the
 paper or of its cited literature. Consistency, applicability and fidelity of
 the 54 mathematical inputs still require mathematical assessment.
@@ -32,10 +35,10 @@ All names below are in `AWZ.Geometry`, unless qualified otherwise.
 The definitions use schemes, sheaves, Witt vectors, relative differentials,
 sheaf cohomology, torus actions, invariant graded rings and blowups from the
 pinned libraries. Bott vanishing, toricity and liftability are not defined
-by the classifications to be proved. `Challenge.lean` repeats the actual
-statement definitions independently of the proof modules, and imports only
+by the classifications to be proved. `Challenge.lean` (A) and `ChallengeB.lean` (B) repeat the actual
+statement definitions independently of the proof modules, and import only
 Lean, Mathlib and Tau Ceti. `AWZDefinitions.lean` supplies the same definitions
-to the proof development. Comparator is configured to compare all six results
+to the proof development. The two Comparator configurations together compare all six results
 and their transitively referenced definitions, including the geometric predicates.
 There are no missing definition bodies for a solver to fill.
 
@@ -53,17 +56,23 @@ are fully specified there. Solution supplies every one of these proofs.
 
 ## Literature assumptions and scope
 
-[external-references.json](external-references.json) maps every field to its
-source, URL and intended scope. `ExternalInputs.lean` projects those fields;
+[external-references.json](external-references.json) maps every named input to its
+source, URL and intended scope. `ExternalInputs.lean` obtains each cited
+statement from its corresponding explicit `Fact` hypothesis;
 it contains no proof admission. The assumptions include projective-space
 cohomology and Künneth formulae, the standard implications between toricity,
 Bott vanishing and liftability, geometric presentations, Ricci's configuration
 chamber comparisons, and canonical lifting/extension results.
 
-Bundling the inputs uniformly is convenient but adds all 54 hypotheses to
-each signature requiring the bundle, even when its proof uses fewer fields.
-The second and third universe parameters are zero in the main-theorem
-instances, because the indexing types there are finite types.
+The earlier bundled attempt compiled completely in the official clean Linux
+workflow but exceeded the 16 GB worker memory ceiling during Comparator
+(run [48892589767](https://github.com/antidepersonalizationer/open-math-agents/actions/runs/48892589767)).
+This revision scopes inputs by their actual type/value dependency closure
+and verifies A/B separately. It preserves the mathematical statements while
+removing unrelated hypotheses. See [input-dependencies.json](input-dependencies.json).
+The two classification statements of A use 26 and 28 inputs, the split-scroll
+description uses seven, the configuration classification uses 26, and the
+point-blowup theorem uses 14. The four-label lemma needs none.
 
 Scope is restricted to Main Theorems A/B and their dependencies. In particular,
 the separate integral Plücker-chart construction is not formalized here:
@@ -77,8 +86,10 @@ release. No claim is made to have closed their formalization obligations.
 - Mathlib: `9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52`.
 - Tau Ceti: `a802e1ff5d104bc19cc1fa2dd99cf19f3d89fc03`.
 - `lake-manifest.json` pins all transitive Git dependencies.
-- Build: `lake build`; compare: `lake comparator --config comparator.json`.
-- `comparator.json` permits only `propext`, `Quot.sound`, `Classical.choice`.
+- Build: `lake build`.
+- A: `lake comparator --config comparator.json` with `formalization.yaml`.
+- B: `lake comparator --config comparator-b.json` with `formalization-b.yaml`.
+- Both Comparator configurations permit only `propext`, `Quot.sound`, `Classical.choice`.
 - The Palomar workflow is pinned to
   `e54accd4d2753bddebc7a485cad6f6ca73ec6df5` and runs the full mechanical
   preflight, including the independent kernel checks required by that pipeline.
@@ -102,7 +113,7 @@ description does not assign scholarly credit to unspecified future authors.
 
 The earlier release at
 [`7ad730aa31eeb5e6572719db71930fdffde0f87b`](https://github.com/antidepersonalizationer/open-math-agents/tree/7ad730aa31eeb5e6572719db71930fdffde0f87b/awz-frobenius-liftability)
-used 54 admitted external theorems. This version replaces them by explicit
+used 54 admitted external theorems. This version replaces them by individually scoped explicit
 assumptions and ports the dependency closure to the module system. It does
 not claim that changing the packaging proves the literature inputs.
 

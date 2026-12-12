@@ -222,7 +222,7 @@ namespace AWZ.Geometry
 universe u
 variable (R : Type u) [CommRing R] {n : ℕ}
 
-theorem configuration_scale_labels [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {S : Type u} [CommRing S] [Algebra R S]
+theorem configuration_scale_labels [lit_polynomial_multigraded_iff_torus_character : Fact (AWZ.Geometry.LiteratureInput.polynomial_multigraded_iff_torus_character.{u, 0, 0})] {S : Type u} [CommRing S] [Algebra R S]
     (f : ConfigurationPolynomial R n) (deg : Fin n → ℕ)
     (hf : f.IsWeightedHomogeneous configurationVariableDegree deg)
     (t : Fin n → Sˣ) (x y : Fin n → S) :

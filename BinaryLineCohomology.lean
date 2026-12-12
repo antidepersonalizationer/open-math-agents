@@ -1267,7 +1267,7 @@ namespace AWZ.Geometry
 universe u
 variable (K : Type u) [Field K]
 
-theorem binary_nonnegative_line_hodge [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m : ℕ) (hm : 1 ≤ m) (a b q : ℕ) :
+theorem binary_nonnegative_line_hodge [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (m : ℕ) (hm : 1 ≤ m) (a b q : ℕ) :
     hodgeNumber K (multiprojectiveOver K ![1, m])
       (multiTwist K ![1, m] ![(a : ℤ), (b : ℤ)]) 0 q =
         if q = 0 then (a + 1) * (m + b).choose m else 0 := by
@@ -1282,7 +1282,7 @@ theorem binary_nonnegative_line_hodge [hLiterature : AWZ.Geometry.LiteratureHypo
   rw [Finset.sum_ite_eq']
   simp [Finset.mem_range, Nat.choose_one_right, Nat.add_comm, mul_ite]
 
-theorem binary_negative_first_zero [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m : ℕ) (q : ℕ) (b : ℤ) :
+theorem binary_negative_first_zero [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (m : ℕ) (q : ℕ) (b : ℤ) :
     hodgeNumber K (multiprojectiveOver K ![1, m])
       (multiTwist K ![1, m] ![-1, b]) 0 q = 0 := by
   rw [External.hodge_kunneth_binary]
@@ -1295,7 +1295,7 @@ theorem binary_negative_first_zero [hLiterature : AWZ.Geometry.LiteratureHypothe
   rw [External.projective_line_negative K 1 (by omega) (-1) (by omega) j]
   norm_num
 
-theorem binary_tangent_kernel_low_zero [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (m b q : ℕ) (hm : 3 ≤ m) (hb : 1 ≤ b) (hq : q ≤ 1) :
+theorem binary_tangent_kernel_low_zero [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_tangent_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.tangent_kunneth_binary.{u})] (m b q : ℕ) (hm : 3 ≤ m) (hb : 1 ≤ b) (hq : q ≤ 1) :
     Module.finrank K (Cohomology
       (ambientTangentTwistBundle K ![1, m] ![-1, -(b : ℤ)]).obj q) = 0 := by
   rw [External.tangent_kunneth_binary]

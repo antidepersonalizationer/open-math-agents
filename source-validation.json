@@ -1,730 +1,742 @@
 {
   "status": "pass",
-  "scope": "Only the two main theorems and dependencies, with explicit literature hypotheses",
-  "external_hypotheses": 54,
-  "solution_admissions": 0,
-  "challenge_placeholders": 14,
+  "scope": "Two main theorem families and their dependency closure; individually scoped literature inputs.",
+  "proof_modules": 101,
+  "total_lean_modules": 104,
+  "proof_admissions": 0,
+  "challenge_obligations_by_family": {
+    "A": 5,
+    "B": 11
+  },
+  "distinct_compared_obligations": 14,
   "sources": [
     {
       "module": "AWZDefinitions",
+      "sha256": "34e6e7ce890796e19ddac420c3d687017627efd28707091a9de2734cfe099105",
       "lines": 906,
-      "bytes": 59903,
-      "sha256": "16d2bd1db2e0035e9d8454e5f9b4741cd5e587407db2761f7255a35977844afc",
-      "statement_placeholders": 0
+      "bytes": 60411,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalInputs",
+      "sha256": "1ce1edba1a193999a034b32182f563c3d5725939f22196ada6f4162ae186f043",
       "lines": 397,
-      "bytes": 30969,
-      "sha256": "6f4363eb447f47389a98ef52e6bcc14ecea058047d529986d9eb733ef4d8ca7e",
-      "statement_placeholders": 0
+      "bytes": 30978,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "WittBase",
+      "sha256": "20578e01e93c10f3280b9fa74212eeab7f86fc49c4cf770304b5394d4d63cf47",
       "lines": 364,
       "bytes": 14732,
-      "sha256": "20578e01e93c10f3280b9fa74212eeab7f86fc49c4cf770304b5394d4d63cf47",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "GeometryFoundations",
+      "sha256": "f6c0e180fde534ba7bfba028a5449dc286dedfa49649962f817517b41f7eeb20",
       "lines": 581,
       "bytes": 24794,
-      "sha256": "f6c0e180fde534ba7bfba028a5449dc286dedfa49649962f817517b41f7eeb20",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "GeometryBott",
+      "sha256": "c1a2fe1422a6598224c69e53a0b05f9740dbdfb9c4e4ee54aabe49c9979dca0f",
       "lines": 886,
       "bytes": 43168,
-      "sha256": "c1a2fe1422a6598224c69e53a0b05f9740dbdfb9c4e4ee54aabe49c9979dca0f",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "MultiprojectiveGeometry",
+      "sha256": "125e0b0e21b5592b370bd0eeed8ecfc012256978051b6c57244ef18357c2c950",
       "lines": 974,
       "bytes": 46815,
-      "sha256": "125e0b0e21b5592b370bd0eeed8ecfc012256978051b6c57244ef18357c2c950",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExteriorSquareExtension",
+      "sha256": "4c542135a0aa2629a5828251498fc7a648b216c70191369e28edc4fe6e210d9b",
       "lines": 585,
       "bytes": 25582,
-      "sha256": "4c542135a0aa2629a5828251498fc7a648b216c70191369e28edc4fe6e210d9b",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "SheafExteriorSquare",
+      "sha256": "91dbf64a2b628cc2dce878ccabf270f0bc349d509f6ae6fd67a7be355ebb01f1",
       "lines": 1209,
       "bytes": 59198,
-      "sha256": "91dbf64a2b628cc2dce878ccabf270f0bc349d509f6ae6fd67a7be355ebb01f1",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "HypersurfaceConormal",
+      "sha256": "5604c0fb4c6e1624780b5e56a5dfe3e3a51e3238294c6bfd339a9d06a6af0aa1",
       "lines": 1146,
       "bytes": 57095,
-      "sha256": "5604c0fb4c6e1624780b5e56a5dfe3e3a51e3238294c6bfd339a9d06a6af0aa1",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "CohomologyFiniteness",
+      "sha256": "3fcadb663919e5d885425f8768cd3daeae82e35abf3e149b824d309e33211485",
       "lines": 1307,
       "bytes": 65737,
-      "sha256": "3fcadb663919e5d885425f8768cd3daeae82e35abf3e149b824d309e33211485",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ProductGeometry",
+      "sha256": "416ae181e49aee43b1734c930f1470bfa86518bfa564f940e3f5d5124048cabc",
       "lines": 1102,
       "bytes": 53479,
-      "sha256": "416ae181e49aee43b1734c930f1470bfa86518bfa564f940e3f5d5124048cabc",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalProjectiveCohomology",
+      "sha256": "b35704b4532e20cbef144443e6e09ad5eae2e7db7ea5ffce56fb1858ed8b4ba8",
       "lines": 1103,
       "bytes": 53174,
-      "sha256": "b35704b4532e20cbef144443e6e09ad5eae2e7db7ea5ffce56fb1858ed8b4ba8",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ProjectiveCohomology",
+      "sha256": "8024fb0ab9f89ec65ad5fafaef0fcea83922004b4572203c9471cb34b360ae0b",
       "lines": 1325,
-      "bytes": 65563,
-      "sha256": "788fc1c548eba47d60c1b15608fe3e90d9ef4b089528a01885861b86bcbe0fed",
-      "statement_placeholders": 0
+      "bytes": 65657,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "MultiTwist",
+      "sha256": "c30ae3dd60501ec7f0b30c8869aa36f682f4e5b98c54acf6bc252a81ec91a61d",
       "lines": 924,
       "bytes": 44710,
-      "sha256": "c30ae3dd60501ec7f0b30c8869aa36f682f4e5b98c54acf6bc252a81ec91a61d",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalProductCohomology",
+      "sha256": "e841ed71a460374e8592bfae19887f031e58f15415d4c8fdacc34d708f5a8cc6",
       "lines": 1119,
       "bytes": 54118,
-      "sha256": "e841ed71a460374e8592bfae19887f031e58f15415d4c8fdacc34d708f5a8cc6",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "MultiprojectiveCohomology",
+      "sha256": "57cfc447d375323aafab9c5daef25c21a51118732257681509ade28dab2b8024",
       "lines": 1255,
-      "bytes": 59730,
-      "sha256": "6f5e0a020c805e171fc720f1ff2fd932f0a91cc3b54b99c1946aac185d5a5cb4",
-      "statement_placeholders": 0
+      "bytes": 60202,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "DegreeAllocationCounts",
+      "sha256": "e8a190029ec01f511246aeea4b6963b4b04e281c6ea34e8759597a4ad65b2487",
       "lines": 403,
       "bytes": 15638,
-      "sha256": "e8a190029ec01f511246aeea4b6963b4b04e281c6ea34e8759597a4ad65b2487",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "LinearAlgebra",
+      "sha256": "19f6fe39536e1a92ac8ca9943f57b8690f02018c3dd20e02df970b13a38c2a69",
       "lines": 420,
       "bytes": 17132,
-      "sha256": "19f6fe39536e1a92ac8ca9943f57b8690f02018c3dd20e02df970b13a38c2a69",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "CohomologyExactBounds",
+      "sha256": "5186fee64a648f3893c13dbd0d8555cf420e3e0159f651440803b8a130c944f8",
       "lines": 1425,
       "bytes": 71312,
-      "sha256": "5186fee64a648f3893c13dbd0d8555cf420e3e0159f651440803b8a130c944f8",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "DivisorRestriction",
+      "sha256": "605d97085f9ba15c3f427306b4cf45fe0757b6be121ee115ea0a6d6b90510ea0",
       "lines": 1176,
       "bytes": 59795,
-      "sha256": "605d97085f9ba15c3f427306b4cf45fe0757b6be121ee115ea0a6d6b90510ea0",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "HypersurfaceCohomology",
+      "sha256": "fa92777435138dd6d16070e3845be713b45e2047c59e7d35e66e318c58429db2",
       "lines": 1327,
       "bytes": 67420,
-      "sha256": "fa92777435138dd6d16070e3845be713b45e2047c59e7d35e66e318c58429db2",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "AmbientTwoForms",
+      "sha256": "c388174b56afa971408d6a699a324dc368082e7995ce1ed909c0758ef36b079d",
       "lines": 1440,
       "bytes": 73759,
-      "sha256": "c388174b56afa971408d6a699a324dc368082e7995ce1ed909c0758ef36b079d",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "AmbientVanishing",
+      "sha256": "69b0bc04667aaf8e2d2bd27187f04240853884528a104b724e34139574f7b28d",
       "lines": 1415,
-      "bytes": 70671,
-      "sha256": "e09765ce44220bf8044d1edfe0f0ee6e468785149b47be30ad707013ca50e610",
-      "statement_placeholders": 0
+      "bytes": 71501,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalAmpleness",
+      "sha256": "f6b05ce10c3ba9fa3104cc414ffa192255def59c7e7dd75e656a2253429f3340",
       "lines": 753,
       "bytes": 34921,
-      "sha256": "f6b05ce10c3ba9fa3104cc414ffa192255def59c7e7dd75e656a2253429f3340",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "HypersurfaceTwists",
+      "sha256": "bc4584dfd87b23c8d3bd7616328c4008ac7d8d0fc8acc3cc642617216b0e8d25",
       "lines": 1574,
-      "bytes": 79811,
-      "sha256": "59cf13203e0140d2fd116b258de530e3d347288cf249d9817b7964d26139e624",
-      "statement_placeholders": 0
+      "bytes": 79833,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalTangentGeometry",
+      "sha256": "f1a6143b1c2d7d4e4b75ee34b4a5190d827f52d5f2161ea842f7eee05a1fe6ad",
       "lines": 1269,
       "bytes": 61516,
-      "sha256": "f1a6143b1c2d7d4e4b75ee34b4a5190d827f52d5f2161ea842f7eee05a1fe6ad",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "CohomologyRanks",
+      "sha256": "e2411b37cd77bee7dc6ae029b2e554f072809488d18ebf59748e3777b41f3e71",
       "lines": 901,
       "bytes": 42284,
-      "sha256": "e2411b37cd77bee7dc6ae029b2e554f072809488d18ebf59748e3777b41f3e71",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "HypersurfaceTangent",
+      "sha256": "5ac86fb3e4ca69b06bd12242e2c9e0efcab990dcf426355f600b4535453453cf",
       "lines": 1468,
-      "bytes": 73882,
-      "sha256": "2117d162d55737de1109dff8110938bd0861726923b08c10dac1654001f1e147",
-      "statement_placeholders": 0
+      "bytes": 73914,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalProjectiveLineCohomology",
+      "sha256": "b2e7299e3ffbb80e62748bfbfbaff55f2b4cd4956458ef5948707d7cf34bf50f",
       "lines": 1110,
       "bytes": 53318,
-      "sha256": "b2e7299e3ffbb80e62748bfbfbaff55f2b4cd4956458ef5948707d7cf34bf50f",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ProjectiveLineDimensions",
+      "sha256": "5d8e484380586e221618e9995b1ed580d88e9dfb14358bae89dfdb64bd362907",
       "lines": 1207,
-      "bytes": 58541,
-      "sha256": "f34c1e406081c03cb67eeac2354eeaf367950a721381526c090d77b3a4d9323b",
-      "statement_placeholders": 0
+      "bytes": 58655,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BidegreeAmbient",
+      "sha256": "51c5b7c11eeca5ccfc1d18f2c92ee9ad7f7f2a93ac55250049ccc65bc1c8a207",
       "lines": 1344,
-      "bytes": 65764,
-      "sha256": "56ce35378b2835b83c869fcd36214e993e1ad43279774183823ff982b576efc9",
-      "statement_placeholders": 0
+      "bytes": 66084,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "TangentCohomology",
+      "sha256": "576119e33a9237f0dbb667231d97dd3e7a602ff3c744abdd289288cfbce484bc",
       "lines": 1357,
-      "bytes": 67085,
-      "sha256": "f849486286a0d90ce4bb4a367da8fb32465168569163adbca54667858fbcb33f",
-      "statement_placeholders": 0
+      "bytes": 67485,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BinaryLineCohomology",
+      "sha256": "e72dea4ccc7b38954f8521698d4a6a452911d187af56c2b99a5b50cbb1015aa9",
       "lines": 1312,
-      "bytes": 63976,
-      "sha256": "a10c849d32c955b3a3a42b1139fd589d8832643aeec6f236767e77a03518ab47",
-      "statement_placeholders": 0
+      "bytes": 64466,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BidegreeTangentAmbient",
+      "sha256": "e425dd1f743222ccd02ee512b96454f9c47af7037936ab54d3dbb21c0bfa4c07",
       "lines": 1434,
-      "bytes": 70540,
-      "sha256": "368606356a9e8339002522e8db74f1596fb555940fe25f9a432a732b092a214d",
-      "statement_placeholders": 0
+      "bytes": 71536,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BidegreeTangentBridge",
+      "sha256": "b362d6405266e5d46359dca22d3d58dff5ade70b1671d5a40937e0b11ab098b8",
       "lines": 1467,
-      "bytes": 73511,
-      "sha256": "e9f1db5deabc4730cdaa5622c98494d846abdd2d5b95fa580c7baf5dd1d7839a",
-      "statement_placeholders": 0
+      "bytes": 73917,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "Arithmetic",
+      "sha256": "6117ab045dcef34e3abd3d156756e27d1cb1d8c153524c2b0267a5f0eedd7a0b",
       "lines": 496,
       "bytes": 18896,
-      "sha256": "6117ab045dcef34e3abd3d156756e27d1cb1d8c153524c2b0267a5f0eedd7a0b",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BidegreeLowCase",
+      "sha256": "6b418a908cb2046ea8672c8e11450dad8fb5108ee25ce2e7ec6c96102e440fd7",
       "lines": 1402,
-      "bytes": 68210,
-      "sha256": "c7ff958803a8e1630b48a3fe4135c4baa8d6d61eb7467ae74e7067feb2e21311",
-      "statement_placeholders": 0
+      "bytes": 69886,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BidegreeHighCase",
+      "sha256": "7e722d7124045a454ba92d860897f28f50185d701f1f6317a3496b8ec010669f",
       "lines": 1601,
-      "bytes": 80183,
-      "sha256": "d20f199e5fba8d0ed3cde900b641f87aad24bcde5a3393a40a110d5322a8bd2d",
-      "statement_placeholders": 0
+      "bytes": 81717,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BidegreeSteepCase",
+      "sha256": "19907b22f4c841e7ffe9333be92d3c12c64bcb2f0851afaa0e0b2903ab8813a5",
       "lines": 1362,
-      "bytes": 66518,
-      "sha256": "7d9c9bc35f0e0b991d449f56b10ed2e37464067cd9960e4deba2ffc4371897c6",
-      "statement_placeholders": 0
+      "bytes": 68194,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BidegreeObstruction",
+      "sha256": "56572659432cd5d3051f2df7fb271a387fa45c7b07a0f5dad0f32140b9100224",
       "lines": 1275,
-      "bytes": 61121,
-      "sha256": "8aaeba95cd3214b6eceec737fa167d41c16155d0b0f468cd737ec68c3a9006b2",
-      "statement_placeholders": 0
+      "bytes": 64311,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExteriorSquareObstruction",
+      "sha256": "31b3620bbd500b0d1fd4de418337e1006e645383cb1bdd67c13c3ccb509a5197",
       "lines": 1579,
-      "bytes": 79910,
-      "sha256": "a616c66f76ae2b3ac13627f28e6f6eba9e1ae5dfdc8e8940481221ddc9aa111d",
-      "statement_placeholders": 0
+      "bytes": 81042,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ToricGeometry",
+      "sha256": "909aacfbd571aa9b4f5a4081da8468d6a1f7e5d223203f86a52dfab610b9dc06",
       "lines": 731,
       "bytes": 33014,
-      "sha256": "909aacfbd571aa9b4f5a4081da8468d6a1f7e5d223203f86a52dfab610b9dc06",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalGeometricToolkit",
+      "sha256": "4f23daf6377baba1a4cee3670a97e2c97229a3d57fdcd27c1d8cae5d221e22b2",
       "lines": 1042,
       "bytes": 48784,
-      "sha256": "4f23daf6377baba1a4cee3670a97e2c97229a3d57fdcd27c1d8cae5d221e22b2",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "HypersurfaceNecessity",
+      "sha256": "aac34d792602418740b352394ecc9bfae3094f1cf3ae41c34ee2fc7bee46e119",
       "lines": 1094,
-      "bytes": 51169,
-      "sha256": "4bedbae60d0ab928c349f6ad2191fa4a284a6ef3868c3d7e30f91a09b2a12eae",
-      "statement_placeholders": 0
+      "bytes": 53761,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PaperLibProjectiveBundle",
+      "sha256": "22240fd1b6e6b8c18b8d6584361ce57cb09ea4f6fc74ef01446e4246cf3e8c2a",
       "lines": 1730,
       "bytes": 90642,
-      "sha256": "22240fd1b6e6b8c18b8d6584361ce57cb09ea4f6fc74ef01446e4246cf3e8c2a",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "LinearFamilyGeometry",
+      "sha256": "b7815ee099350ea8a23b60318c9e7dfd9cbfb47bac2a39d9118e991a8edc807b",
       "lines": 1165,
       "bytes": 56120,
-      "sha256": "b7815ee099350ea8a23b60318c9e7dfd9cbfb47bac2a39d9118e991a8edc807b",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "LinearFamilyJacobian",
+      "sha256": "fabb2c687c67717c13502623f5164c72a6731126802779f1586fa95aec2eeaf2",
       "lines": 323,
       "bytes": 12266,
-      "sha256": "fabb2c687c67717c13502623f5164c72a6731126802779f1586fa95aec2eeaf2",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "LinearFamilyPolynomial",
+      "sha256": "6ab240f1648e3805e950a5bf0c8631ba314cdf3c929eb323e879c4fd7f897db9",
       "lines": 392,
       "bytes": 15943,
-      "sha256": "6ab240f1648e3805e950a5bf0c8631ba314cdf3c929eb323e879c4fd7f897db9",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalLinearGeometry",
+      "sha256": "0bbcb65e62055c08644afc00b625c5177c3bd74f80dd19c91d75a0178f445ae1",
       "lines": 1263,
       "bytes": 60243,
-      "sha256": "0bbcb65e62055c08644afc00b625c5177c3bd74f80dd19c91d75a0178f445ae1",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "LinearFamilyScroll",
+      "sha256": "01abdce073ba282e8bf5108f72618dd5f197a248f0e5a1c168a469888fb67229",
       "lines": 1347,
-      "bytes": 65876,
-      "sha256": "8bf71550890671af2b91f06ac058fb4d2879e877f9e8fccc8c8856571274ac61",
-      "statement_placeholders": 0
+      "bytes": 68170,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "HypersurfaceClassification",
+      "sha256": "e55793cf2e5e9557df3c6dde9cf0eb23431ac6f5801d65b88d4b4dff9dc7e134",
       "lines": 1099,
-      "bytes": 52213,
-      "sha256": "afdace123fc78b32ab04c9bb2984d3a6dbf1be12f90be6354bfc4b917d6f641d",
-      "statement_placeholders": 0
+      "bytes": 58283,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationQuotient",
+      "sha256": "227af5b6a2ccf9f98c5ef3b6d6d438ec88945b592df88b2b8b3355341a526062",
       "lines": 632,
       "bytes": 28566,
-      "sha256": "227af5b6a2ccf9f98c5ef3b6d6d438ec88945b592df88b2b8b3355341a526062",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "Weights",
+      "sha256": "857920e90c6d8273b6150babdc35eda8c649b1a043a9fe7f899a3c6c920cfb8c",
       "lines": 335,
       "bytes": 12464,
-      "sha256": "857920e90c6d8273b6150babdc35eda8c649b1a043a9fe7f899a3c6c920cfb8c",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationWeights",
+      "sha256": "cdda9fe232b6715f407536f2e5b863011cafcbe3118e29a5db8e567d3265076e",
       "lines": 352,
       "bytes": 13520,
-      "sha256": "cdda9fe232b6715f407536f2e5b863011cafcbe3118e29a5db8e567d3265076e",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "Coordinates",
+      "sha256": "5760e5f190b5bb530b6e143d998d0c4314b5a179438c002ed771374bbf48744f",
       "lines": 431,
       "bytes": 17075,
-      "sha256": "5760e5f190b5bb530b6e143d998d0c4314b5a179438c002ed771374bbf48744f",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationPlucker",
+      "sha256": "ca8028396db9015ef909568d938e36416e75d0c10e374575295457727b10856b",
       "lines": 299,
       "bytes": 12806,
-      "sha256": "ca8028396db9015ef909568d938e36416e75d0c10e374575295457727b10856b",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "TwoPointSliceAlgebra",
+      "sha256": "07b90ebe6b57f45c9382a2a098c4ce5bd42ccc2d77b19491a2b55cfcb836cb5a",
       "lines": 469,
       "bytes": 19854,
-      "sha256": "07b90ebe6b57f45c9382a2a098c4ce5bd42ccc2d77b19491a2b55cfcb836cb5a",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationScaling",
+      "sha256": "b55adaeba94b1cb5f5bf0a57af84663ec044bdaaeb3e45c64eedf32e2049e307",
       "lines": 222,
       "bytes": 9282,
-      "sha256": "b55adaeba94b1cb5f5bf0a57af84663ec044bdaaeb3e45c64eedf32e2049e307",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "TwoPointRestrictionInjective",
+      "sha256": "5378d68fa205c1ece02077e31ac7555da512f7f1a7065b55280402fe40d4d4c1",
       "lines": 433,
       "bytes": 18401,
-      "sha256": "5378d68fa205c1ece02077e31ac7555da512f7f1a7065b55280402fe40d4d4c1",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalInvariantCharacters",
+      "sha256": "cbc98db0b02501b0207c872e4ca3da8d473852898a1e9283a9ce44ad6c66fb52",
       "lines": 212,
       "bytes": 8707,
-      "sha256": "cbc98db0b02501b0207c872e4ca3da8d473852898a1e9283a9ce44ad6c66fb52",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationCharacters",
+      "sha256": "3677313ae0a4584170fe74db5d3f628dcd5baa54eea0605fd50cacd89894d22b",
       "lines": 247,
-      "bytes": 10539,
-      "sha256": "bb5aae742704881e8d73bb5fb8a65d3895b751be75c6aab80b9be75f971bd96d",
-      "statement_placeholders": 0
+      "bytes": 10619,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "TwoPointCharacters",
+      "sha256": "c7f831663eed23d227943af918c4e1fa5c1e6a45f215fe15ec27855915b4f1dc",
       "lines": 303,
-      "bytes": 13559,
-      "sha256": "9fbc9c9b4d0ee2123fbcd63874640ce2fa87b60fa0ded12328e685f8f1279fcc",
-      "statement_placeholders": 0
+      "bytes": 13823,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "TwoPointSectionMaps",
+      "sha256": "188ecf50cb75e140552ee2048a96c199f526b00619640ac1d0bbd62ebfdab692",
       "lines": 436,
-      "bytes": 19132,
-      "sha256": "0ad72b17dbca308630c224e9b5af0a2cdd478a49f39a6c440b2900d6c6b67834",
-      "statement_placeholders": 0
+      "bytes": 20052,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "SliceSectionRing",
+      "sha256": "b7b6cd30fc1ef54294b9ab3b05c0288ac3fc56970c6a6d08021066cbe9f1f0ff",
       "lines": 642,
       "bytes": 28592,
-      "sha256": "b7b6cd30fc1ef54294b9ab3b05c0288ac3fc56970c6a6d08021066cbe9f1f0ff",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "TwoPointGradedEquiv",
+      "sha256": "7515b7da9a4e551210367474aaff9ed10b7695ea5b39bd49d47af22e611f7b7e",
       "lines": 828,
-      "bytes": 37756,
-      "sha256": "8362170444bd37f5c1a1724692808c94772374266499445ed6a258624d0cd826",
-      "statement_placeholders": 0
+      "bytes": 39228,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalToricMonomial",
+      "sha256": "888d5a8fd4d8f9afda3b5a20dd39f81175e95bfd30e90c0cedc149333fb5fce6",
       "lines": 643,
       "bytes": 28831,
-      "sha256": "888d5a8fd4d8f9afda3b5a20dd39f81175e95bfd30e90c0cedc149333fb5fce6",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "WittThickening",
+      "sha256": "4b5a133986b410b7f487565aa062cc31c49adf77b7fe7423deb25a28c8cf9333",
       "lines": 644,
       "bytes": 28404,
-      "sha256": "4b5a133986b410b7f487565aa062cc31c49adf77b7fe7423deb25a28c8cf9333",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "SchemeFrobenius",
+      "sha256": "7addc8fb25b1222e978b4a54a00eed19f10b96cb3aa1e2e7f2440c218594e874",
       "lines": 458,
       "bytes": 19756,
-      "sha256": "7addc8fb25b1222e978b4a54a00eed19f10b96cb3aa1e2e7f2440c218594e874",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "OpenLiftRestriction",
+      "sha256": "bbabe0a2f029af2bce3df17da0e134faf439c78144ec3154c1848e956ca1fcca",
       "lines": 695,
       "bytes": 31400,
-      "sha256": "bbabe0a2f029af2bce3df17da0e134faf439c78144ec3154c1848e956ca1fcca",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "SchemeSplittingExtension",
+      "sha256": "b622169e4b11bf297c9a8fd357123b0564931e7601214a38a3987e67e4145df9",
       "lines": 258,
       "bytes": 11021,
-      "sha256": "b622169e4b11bf297c9a8fd357123b0564931e7601214a38a3987e67e4145df9",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "GeometryTransport",
+      "sha256": "d253189013e36f5ea4c1badb0580edf59ae9d744d33e275e45fc7ed760bbc393",
       "lines": 616,
       "bytes": 26942,
-      "sha256": "d253189013e36f5ea4c1badb0580edf59ae9d744d33e275e45fc7ed760bbc393",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalCanonicalLifting",
+      "sha256": "f6e2ba21a468a9eea4c77380f26e371c5537c610c310486eafebed6ad082e2bd",
       "lines": 461,
       "bytes": 19460,
-      "sha256": "f6e2ba21a468a9eea4c77380f26e371c5537c610c310486eafebed6ad082e2bd",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "AsymmetricExtension",
+      "sha256": "de92971d351c98ef9109d14d15a833b7e19cf0678f0aa8d022cfcb84e58a0ee3",
       "lines": 695,
-      "bytes": 30980,
-      "sha256": "d81726e84f55cb68d04f1be03697d55c09adfca6d91f94c9224756a6dfae0183",
-      "statement_placeholders": 0
+      "bytes": 31668,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "OpenSplittingRestriction",
+      "sha256": "6a5d70255a6d7f100b1ac80aa152543631134cc626083ee482404c2c3d2c49d0",
       "lines": 251,
       "bytes": 10969,
-      "sha256": "6a5d70255a6d7f100b1ac80aa152543631134cc626083ee482404c2c3d2c49d0",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "CommonOpenSplitting",
+      "sha256": "ef4e6bae803a3f78e4f9553365f40b7d0f255ebc93fbc7fbadc95877a68a6ef9",
       "lines": 460,
-      "bytes": 20178,
-      "sha256": "f0173a928e14bc12ebc7c552077328797e3f9691e9e5ced4e56b00405b9ee68d",
-      "statement_placeholders": 0
+      "bytes": 20222,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "CommonOpenComparison",
+      "sha256": "e2e589c81c632271914033c47e77bfa1eb4bd327a2199b6cbbd9e9a7aa7f7652",
       "lines": 479,
-      "bytes": 20785,
-      "sha256": "67aa906c5bdb2a285dec7361fd69bae7332333d33ab053868a8491b3494b9e52",
-      "statement_placeholders": 0
+      "bytes": 21151,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PaperLibBlowup",
+      "sha256": "40f25395879ef3533926c4a0cc212d54c91a67ee92e3c4ff65160cd94e42bc12",
       "lines": 1154,
       "bytes": 57205,
-      "sha256": "40f25395879ef3533926c4a0cc212d54c91a67ee92e3c4ff65160cd94e42bc12",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PointBlowups",
+      "sha256": "a6f0c960efa78207ec78560361f16298a0ec2ef170b99edf864e4469da62394c",
       "lines": 1054,
       "bytes": 51173,
-      "sha256": "a6f0c960efa78207ec78560361f16298a0ec2ef170b99edf864e4469da62394c",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalConfigurationGeometry",
+      "sha256": "03587541d94d1b77e744def8280045b058903868d2ea1cbd228bef4d2625abe0",
       "lines": 1105,
       "bytes": 53456,
-      "sha256": "03587541d94d1b77e744def8280045b058903868d2ea1cbd228bef4d2625abe0",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationHeavyChamber",
+      "sha256": "65b0eaeface0ec7319b3a29f39c709aeb0fadaaa9f9735f6f6579711d17612b4",
       "lines": 812,
-      "bytes": 35833,
-      "sha256": "1de4c41e9bdfeb90f02a459e4e1187481fcaa0b31822458a500d4eaca94de534",
-      "statement_placeholders": 0
+      "bytes": 36847,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BlowupCanonicalArithmetic",
+      "sha256": "bd1e9c00a27e48a04dbd042245a68d0226c297a29e0f01ad2b9446d9cfa1d408",
       "lines": 135,
       "bytes": 4773,
-      "sha256": "bd1e9c00a27e48a04dbd042245a68d0226c297a29e0f01ad2b9446d9cfa1d408",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "BlowupSectionClasses",
+      "sha256": "14c506f1165d0ebc7f3a7b670d9ad2bbe37c1f48922ee7535b72490de4c2f780",
       "lines": 1180,
       "bytes": 57817,
-      "sha256": "14c506f1165d0ebc7f3a7b670d9ad2bbe37c1f48922ee7535b72490de4c2f780",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "GenericPoint",
+      "sha256": "d045099451f54f05d62f3482893b13deb39eedfba73436d2139cd8053fff4596",
       "lines": 335,
       "bytes": 13880,
-      "sha256": "d045099451f54f05d62f3482893b13deb39eedfba73436d2139cd8053fff4596",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PolynomialBudget",
+      "sha256": "d583e186cfb047eab4a2fd7879f946a026cb992b2c3341c95d6cee7c60b5a1d1",
       "lines": 346,
       "bytes": 13843,
-      "sha256": "d583e186cfb047eab4a2fd7879f946a026cb992b2c3341c95d6cee7c60b5a1d1",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "CurvePullback",
+      "sha256": "2cbbaf3402c34bf47e112e867f70ddcf299e8ece259ae107e0883f86bbe4d42b",
       "lines": 691,
       "bytes": 29429,
-      "sha256": "2cbbaf3402c34bf47e112e867f70ddcf299e8ece259ae107e0883f86bbe4d42b",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalPointBlowupGeometry",
+      "sha256": "d4fb2a01186f6a8bbf13d345fe80ff17d3d89ae00b561ea9b89fc552b48e4652",
       "lines": 1235,
       "bytes": 60024,
-      "sha256": "d4fb2a01186f6a8bbf13d345fe80ff17d3d89ae00b561ea9b89fc552b48e4652",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "SchemeIsoLiftability",
+      "sha256": "bccfa52068e13f5946bcf959251d7ded2f19981f7f2193144ec2efa15407b03c",
       "lines": 605,
       "bytes": 26658,
-      "sha256": "bccfa52068e13f5946bcf959251d7ded2f19981f7f2193144ec2efa15407b03c",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PointBlowupNonliftability",
+      "sha256": "4d8e63176669c5c378a64d7baae3431a02dbc0cc627ed0e0c149ff44ffe2f79e",
       "lines": 1319,
-      "bytes": 65386,
-      "sha256": "dc8320433568224a243e70ffabd997f3bd6cfc3680369cea0b26387aaf2cdb64",
-      "statement_placeholders": 0
+      "bytes": 69898,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PointBlowupSplittingPolynomial",
+      "sha256": "ccea4f03cbcacf432dbb8bb22e1b6e4d53bcfd4dbf5e87b46c9f328339e30f76",
       "lines": 633,
       "bytes": 27126,
-      "sha256": "ccea4f03cbcacf432dbb8bb22e1b6e4d53bcfd4dbf5e87b46c9f328339e30f76",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalBlowupTrace",
+      "sha256": "abf53654bf8b5ddbb3a2f7a8e8baec277d3def83c74ee029dbe0fd4fa3e65354",
       "lines": 1087,
       "bytes": 52906,
-      "sha256": "abf53654bf8b5ddbb3a2f7a8e8baec277d3def83c74ee029dbe0fd4fa3e65354",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "SchemeIsoSplitting",
+      "sha256": "4dff7024540e5a8c17bf5a17a5ea0fc2e76628385d73d90357dad0aae7cd8c04",
       "lines": 204,
       "bytes": 8324,
-      "sha256": "4dff7024540e5a8c17bf5a17a5ea0fc2e76628385d73d90357dad0aae7cd8c04",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PointBlowupSplitting",
+      "sha256": "c0a8165f66efa04186aacebfc0e662b4ed8d391f8c51f86030cc3adab0456dac",
       "lines": 1129,
-      "bytes": 54784,
-      "sha256": "892e8ca119021f6a6ad7a14f4906ba5aca9cad1ce300bf65579dd3c18d1b8bd1",
-      "statement_placeholders": 0
+      "bytes": 54984,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "PointBlowupTheorem",
+      "sha256": "84206eaa160d8ea96f204a357fd497566975b3a70cb7e1f1c72c46e386d5ca62",
       "lines": 1140,
-      "bytes": 54510,
-      "sha256": "222d4ca15050851c3ca680ba49f39843b0da58cddc797d02b118758646a1c7ac",
-      "statement_placeholders": 0
+      "bytes": 55979,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationLightChamber",
+      "sha256": "dba81e6baf69a450bc1ebf1f0e46bbb2c03f54b5882ce30d2ab885d61aea747f",
       "lines": 1239,
-      "bytes": 59190,
-      "sha256": "af99fff1242acf327398e6dd26b54b6b66fe7d90df8711bd24d7ec1a21b9ba86",
-      "statement_placeholders": 0
+      "bytes": 61267,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationStability",
+      "sha256": "335efbce8716a9fa75c9250f4b78162929a262610cdc3f7f4581e198be0169ca",
       "lines": 294,
       "bytes": 11193,
-      "sha256": "335efbce8716a9fa75c9250f4b78162929a262610cdc3f7f4581e198be0169ca",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ClosedResidueFactorization",
+      "sha256": "9b9241f0f6d5972f38f6510f3599f22253b3b32c2855e9daadce4eb4cc01bd73",
       "lines": 537,
       "bytes": 24922,
-      "sha256": "9b9241f0f6d5972f38f6510f3599f22253b3b32c2855e9daadce4eb4cc01bd73",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationLoci",
+      "sha256": "b67eafcf765877f24b85808c5192c5c5771bddd110b887c8b3fc14a144d76ec8",
       "lines": 891,
       "bytes": 41641,
-      "sha256": "b67eafcf765877f24b85808c5192c5c5771bddd110b887c8b3fc14a144d76ec8",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ExternalCollisionCodimension",
+      "sha256": "f0b8e4d3d40944c62b0b1f83b29c911ac6a7538efeccdb31bec84cb42f2d581b",
       "lines": 660,
       "bytes": 30025,
-      "sha256": "f0b8e4d3d40944c62b0b1f83b29c911ac6a7538efeccdb31bec84cb42f2d581b",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationCodimension",
+      "sha256": "4d1e6ebcb62f4874f1e4a46e5572e7872fee360d3af4da87377575cda11e6bf3",
       "lines": 851,
-      "bytes": 38374,
-      "sha256": "22e08d295825ecb4d0290d857d476c1e9531f29936bcbd561fa85da372796be3",
-      "statement_placeholders": 0
+      "bytes": 38754,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "ConfigurationClassification",
+      "sha256": "c79f153e09afa23efc043d66d777fb534617c0267bd0552deb3d88b5758af14d",
       "lines": 967,
-      "bytes": 42527,
-      "sha256": "f44bd94d4d7588c98b81a6ba18a75a629f08b6fd13f7007342ef7ecd486ca704",
-      "statement_placeholders": 0
+      "bytes": 47717,
+      "intentional_challenge_holes": 0
     },
     {
       "module": "MainTheorems",
+      "sha256": "551f44575ea6db560d719a954096e1586cf8ea7535c6c803b24fea5510f679d4",
       "lines": 211,
       "bytes": 7023,
-      "sha256": "551f44575ea6db560d719a954096e1586cf8ea7535c6c803b24fea5510f679d4",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     },
     {
       "module": "Challenge",
-      "lines": 912,
-      "bytes": 61332,
-      "sha256": "61df7ab6d8d16e2561212ab4c4af50f9a9091331fa3f544570cc931c0434f262",
-      "statement_placeholders": 14
+      "sha256": "067da9747d1d7b44cb8100caa48ad1e284a4e35845c4e6dc9ff08ad870b64653",
+      "lines": 920,
+      "bytes": 86172,
+      "intentional_challenge_holes": 5
+    },
+    {
+      "module": "ChallengeB",
+      "sha256": "b789f278b33275fd2a9b0ca62185053e52c7f29aaf79bad7925105e389bdc9f3",
+      "lines": 879,
+      "bytes": 82610,
+      "intentional_challenge_holes": 11
     },
     {
       "module": "Solution",
+      "sha256": "6d0eebc4aa961da1ad3109da02644fa12c9d48f7982ae6e7ca7fb1609525772b",
       "lines": 2,
       "bytes": 34,
-      "sha256": "6d0eebc4aa961da1ad3109da02644fa12c9d48f7982ae6e7ca7fb1609525772b",
-      "statement_placeholders": 0
+      "intentional_challenge_holes": 0
     }
   ]
 }

@@ -1328,7 +1328,7 @@ def bottSheafTrivialIso {X : Scheme.{u}} (s : X ⟶ fieldBase K) (p : ℕ) :
   bottSheafTensorIso s p _ ≪≫
     (Iso.refl _ ⊗ᵢ InvertibleSheaf.trivialObjIsoUnit X) ≪≫ (ρ_ _)
 
-theorem ambient_hodge_diagonal [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) (p : ℕ) :
+theorem ambient_hodge_diagonal [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) (p : ℕ) :
     Module.finrank K (Cohomology (differentialForms K (multiprojectiveOver K m).hom p) p) =
       allocationCount m p := by
   calc
@@ -1338,7 +1338,7 @@ theorem ambient_hodge_diagonal [hLiterature : AWZ.Geometry.LiteratureHypotheses.
       (hodgeNumber_congr K _ (multiTwistZeroIso K m) p p).symm
     _ = _ := multi_hodge_diagonal K m hm p
 
-theorem ambient_cotangent_h1 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) :
+theorem ambient_cotangent_h1 [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) :
     Module.finrank K (Cohomology (ambientCotangentBundle K m).obj 1) = r := by
   calc
     _ = Module.finrank K (Cohomology
@@ -1348,7 +1348,7 @@ theorem ambient_cotangent_h1 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u
     _ = allocationCount m 1 := ambient_hodge_diagonal K m hm 1
     _ = r := allocationCount_one m hm
 
-theorem ambient_twoForms_h2 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) :
+theorem ambient_twoForms_h2 [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) :
     Module.finrank K (Cohomology (ambientDifferentialFormsBundle K m 2).obj 2) =
       (Finset.univ.filter (fun i => 2 ≤ m i)).card + r.choose 2 :=
   (ambient_hodge_diagonal K m hm 2).trans (allocationCount_two m hm)
@@ -1370,7 +1370,7 @@ def idealDualIsoPositive : H.cartier.toInvertibleSheaf.dual.obj ≅
     multiTwistDualIso K m (fun i => -(d i : ℤ)) ≪≫
     eqToIso (congrArg (fun a => (multiTwist K m a).obj) (by funext i; simp))
 
-theorem ambient_ideal_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
+theorem ambient_ideal_vanishing [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
     (q : ℕ) (hq : q < ∑ i, m i) : Subsingleton (Cohomology H.ideal.sheaf q) := by
   have hv := (hodgeNumber_zero_iff K (multiprojectiveOver K m) _ 0 q).mp
     (multi_negative_hodge_zero K m hm (fun i => -(d i : ℤ)) (fun i => by have := hd i; omega)
@@ -1379,7 +1379,7 @@ theorem ambient_ideal_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses
     (bottSheafZeroIso K (multiprojectiveOver K m).hom _).symm
   exact (cohomologyBaseLinearEquivOfIso K e q).injective.subsingleton
 
-theorem ambient_idealSquare_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
+theorem ambient_idealSquare_vanishing [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
     (q : ℕ) (hq : q < ∑ i, m i) :
     Subsingleton (Cohomology (H.ideal.sheaf ⊗ H.ideal.sheaf) q) := by
   have hv := (hodgeNumber_zero_iff K (multiprojectiveOver K m) _ 0 q).mp
@@ -1389,7 +1389,7 @@ theorem ambient_idealSquare_vanishing [hLiterature : AWZ.Geometry.LiteratureHypo
     (bottSheafZeroIso K (multiprojectiveOver K m).hom _).symm
   exact (cohomologyBaseLinearEquivOfIso K e q).injective.subsingleton
 
-theorem ambient_cotangentIdeal_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
+theorem ambient_cotangentIdeal_vanishing [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
     (q : ℕ) (hq : q < ∑ i, m i) :
     Subsingleton (Cohomology ((ambientCotangentBundle K m).obj ⊗ H.ideal.sheaf) q) := by
   have hv := (hodgeNumber_zero_iff K (multiprojectiveOver K m) _ 1 q).mp
@@ -1401,7 +1401,7 @@ theorem ambient_cotangentIdeal_vanishing [hLiterature : AWZ.Geometry.LiteratureH
       (bottSheafTensorIso _ _ _).symm
   exact (cohomologyBaseLinearEquivOfIso K e q).injective.subsingleton
 
-theorem ambient_twistedTwoForms_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
+theorem ambient_twistedTwoForms_vanishing [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
     (q : ℕ) (hq : 0 < q) :
     Subsingleton (Cohomology H.ambientTwistedTwoFormsBundle.obj q) := by
   have hv := (hodgeNumber_zero_iff K (multiprojectiveOver K m) _ 2 q).mp

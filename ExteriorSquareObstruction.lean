@@ -1532,14 +1532,14 @@ def idealLineDualIsoPositiveRestriction : H.idealLine.dual.obj ≅
     (InvertibleSheaf.pullbackDualIso H.inclusion H.cartier.toInvertibleSheaf)).symm ≪≫
     (Scheme.Modules.pullback H.inclusion).mapIso H.idealDualIsoPositive
 
-theorem idealLine_dual_ample [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hd : ∀ i, 1 ≤ d i) :
+theorem idealLine_dual_ample [lit_multiTwist_ample : Fact (AWZ.Geometry.LiteratureInput.multiTwist_ample.{u})] (hd : ∀ i, 1 ≤ d i) :
     (LineBundleClass.mk H.idealLine.dual).IsAmple := by
   have heq := LineBundleClass.mk_eq_mk_iff.mpr ⟨H.idealLineDualIsoPositiveRestriction⟩
   rw [heq, ← LineBundleClass.pullback_mk]
   exact (External.multiTwist_ample K m (fun i => (d i : ℤ))
     (fun i => by have := hd i; omega)).pullback H.inclusion
 
-theorem cotangent_h1 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
+theorem cotangent_h1 [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
     (hM : 4 ≤ ∑ i, m i) :
     Module.finrank K (Cohomology (H.scheme.relativeDifferentials K) 1) = r := by
   let e := H.cotangentCohomologyEquivOfAmbientVanishing
@@ -1551,7 +1551,7 @@ theorem cotangent_h1 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}]
     (H.ambient_cotangentIdeal_vanishing hm hd 2 (by omega))
   exact e.finrank_eq.symm.trans (ambient_cotangent_h1 K m hm)
 
-theorem exterior_conormal_middle_h1 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i) :
+theorem exterior_conormal_middle_h1 [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i) :
     Module.finrank K (Cohomology H.twistedExteriorConormalSequence.X₂ 1) =
       (Finset.univ.filter (fun i => 2 ≤ m i)).card + r.choose 2 := by
   let e := H.twistedMiddleCohomologyEquiv
@@ -1560,7 +1560,7 @@ theorem exterior_conormal_middle_h1 [hLiterature : AWZ.Geometry.LiteratureHypoth
   exact e.finrank_eq.trans (ambient_twoForms_h2 K m hm)
 
 /-- Lemma 3.1, in the equivalent form avoiding truncated subtraction. -/
-theorem exterior_square_lower_bound [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
+theorem exterior_square_lower_bound [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i)
     (hM : 4 ≤ ∑ i, m i) :
     (Finset.univ.filter (fun i => 2 ≤ m i)).card + r.choose 2 ≤
       r + Module.finrank K (Cohomology (bottSheaf H.structureMap 2 H.idealLine.dual) 1) := by
@@ -1569,7 +1569,7 @@ theorem exterior_square_lower_bound [hLiterature : AWZ.Geometry.LiteratureHypoth
   exact h
 
 /-- The ambient classification consequence of Lemma 3.1. -/
-theorem exterior_square_ambient_classification [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hr : 1 ≤ r)
+theorem exterior_square_ambient_classification [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] [lit_multiTwist_ample : Fact (AWZ.Geometry.LiteratureInput.multiTwist_ample.{u})] (hr : 1 ≤ r)
     (hm : ∀ i, 1 ≤ m i) (hd : ∀ i, 1 ≤ d i) (hM : 4 ≤ ∑ i, m i)
     (hB : BottVanishing H.structureMap) : r = 1 ∨ (r = 2 ∧ ∃ i, m i = 1) := by
   have h := H.exterior_conormal_rank_le_of_bott (H.idealLine_dual_ample hd) hB

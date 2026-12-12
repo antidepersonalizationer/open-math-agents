@@ -1162,7 +1162,7 @@ theorem allocation_below_some_dimension {r q : ℕ} (t : DegreeAllocation r q)
   rw [t.property] at hsum
   omega
 
-theorem multi_negative_hodge_zero [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i)
+theorem multi_negative_hodge_zero [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i)
     (a : Fin r → ℤ) (ha : ∀ i, a i < 0) (p : ℕ) (hp : p ≤ 1)
     (q : ℕ) (hq : q < ∑ i, m i) :
     hodgeNumber K (multiprojectiveOver K m) (multiTwist K m a) p q = 0 := by
@@ -1177,7 +1177,7 @@ theorem multi_negative_hodge_zero [hLiterature : AWZ.Geometry.LiteratureHypothes
   exact negative_twisted_hodge_zero K (m i) (hm i) (a i) (ha i)
     (e.val i) (by have := (e.val i).isLt; omega) (t.val i) hi
 
-theorem multi_positive_hodge_zero [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i)
+theorem multi_positive_hodge_zero [lit_projective_positive_twist : Fact (AWZ.Geometry.LiteratureInput.projective_positive_twist.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i)
     (a : Fin r → ℤ) (ha : ∀ i, 0 < a i) (p q : ℕ) (hq : 0 < q) :
     hodgeNumber K (multiprojectiveOver K m) (multiTwist K m a) p q = 0 := by
   classical
@@ -1218,7 +1218,7 @@ noncomputable def allocationCount {r : ℕ} (m : Fin r → ℕ) (p : ℕ) : ℕ 
   classical
   exact (Finset.univ.filter (fun e : DegreeAllocation r p => ∀ i, (e.val i : ℕ) ≤ m i)).card
 
-theorem multi_hodge_diagonal [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) (p : ℕ) :
+theorem multi_hodge_diagonal [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i) (p : ℕ) :
     hodgeNumber K (multiprojectiveOver K m) (multiTwist K m (fun _ => 0)) p p =
       allocationCount m p := by
   classical
@@ -1233,7 +1233,7 @@ theorem multi_hodge_diagonal [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u
   · simp [he]
   · simp [he]
 
-theorem multi_hodge_off_diagonal [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i)
+theorem multi_hodge_off_diagonal [lit_projective_hodge : Fact (AWZ.Geometry.LiteratureInput.projective_hodge.{u})] [lit_hodge_kunneth_multi : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_multi.{u})] {r : ℕ} (m : Fin r → ℕ) (hm : ∀ i, 1 ≤ m i)
     (p q : ℕ) (hpq : p ≠ q) :
     hodgeNumber K (multiprojectiveOver K m) (multiTwist K m (fun _ => 0)) p q = 0 := by
   classical

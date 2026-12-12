@@ -1267,7 +1267,7 @@ namespace AWZ.Geometry
 universe u
 variable (K : Type u) [Field K] [IsAlgClosed K]
 
-theorem smooth_linear_family_row_epi [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {n : ℕ} {a : ℤ}
+theorem smooth_linear_family_row_epi [lit_p1_line_atlas : Fact (AWZ.Geometry.LiteratureInput.p1_line_atlas.{u})] [lit_bundle_row_epi_iff : Fact (AWZ.Geometry.LiteratureInput.bundle_row_epi_iff.{u})] [lit_smooth_linear_family_raw_jacobian : Fact (AWZ.Geometry.LiteratureInput.smooth_linear_family_raw_jacobian.{u})] {n : ℕ} {a : ℤ}
     (φ : P1LinearMap K n a) (hφ : φ ≠ 0) (hn : 1 ≤ n)
     [Smooth (linearFamilyStructureMap K φ)] : Epi φ.hom := by
   let A := (External.p1_line_atlas K a).some
@@ -1293,7 +1293,7 @@ def LinearFamilySplitModel {n : ℕ} {a : ℤ} (φ : P1LinearMap K n a)
       ((FiniteLocallyFreeSheaf.toQuasicoherent _).obj (p1SplitBundle K n c)) ≫
         (projectiveSpaceOver K 1).hom) = linearFamilyStructureMap K φ}
 
-theorem linear_family_split_model [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {n : ℕ} {a : ℤ} (φ : P1LinearMap K n a) [Epi φ.hom] :
+theorem linear_family_split_model [lit_linear_quotient_locally_free : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_locally_free.{u})] [lit_linear_quotient_rank : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_rank.{u})] [lit_p1_vector_bundle_splits : Fact (AWZ.Geometry.LiteratureInput.p1_vector_bundle_splits.{u})] {n : ℕ} {a : ℤ} (φ : P1LinearMap K n a) [Epi φ.hom] :
     ∃ c : Fin n → ℤ, Nonempty (LinearFamilySplitModel K φ c) := by
   let hE := External.linear_quotient_locally_free K φ
   let E : FiniteLocallyFreeSheaf (projectiveSpace K 1) := ⟨(linearFamilyQuotient K φ).obj, hE⟩
@@ -1309,7 +1309,7 @@ theorem linear_family_split_model [hLiterature : AWZ.Geometry.LiteratureHypothes
   exact congrArg (fun f => f ≫ (projectiveSpaceOver K 1).hom)
     (Scheme.projectiveBundleCongr_hom_toBase eSplit.symm)
 
-theorem linear_family_toric_of_epi [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] {n : ℕ} {a : ℤ}
+theorem linear_family_toric_of_epi [lit_linear_quotient_locally_free : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_locally_free.{u})] [lit_linear_quotient_rank : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_rank.{u})] [lit_p1_vector_bundle_splits : Fact (AWZ.Geometry.LiteratureInput.p1_vector_bundle_splits.{u})] [lit_split_p1_projective_bundle_toric : Fact (AWZ.Geometry.LiteratureInput.split_p1_projective_bundle_toric.{u})] [lit_toric_iso : Fact (AWZ.Geometry.LiteratureInput.toric_iso.{u})] {n : ℕ} {a : ℤ}
     (φ : P1LinearMap K n a) [Epi φ.hom] (hn : 1 ≤ n) : IsToric (linearFamilyStructureMap K φ) := by
   obtain ⟨c, ⟨eP, heP⟩⟩ := linear_family_split_model K φ
   exact (External.toric_iso K _ _ eP heP).mpr (External.split_p1_projective_bundle_toric K n hn c)
@@ -1317,7 +1317,7 @@ theorem linear_family_toric_of_epi [hLiterature : AWZ.Geometry.LiteratureHypothe
 namespace MultiprojectiveHypersurface
 variable {K} {m d : Fin 2 → ℕ} (H : MultiprojectiveHypersurface K m d)
 
-theorem bidegree_one_split_scroll [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : m 0 = 1) (hd : d 1 = 1) (hn : 1 ≤ m 1) :
+theorem bidegree_one_split_scroll [lit_p1_line_atlas : Fact (AWZ.Geometry.LiteratureInput.p1_line_atlas.{u})] [lit_bidegree_one_linear_presentation : Fact (AWZ.Geometry.LiteratureInput.bidegree_one_linear_presentation.{u})] [lit_bundle_row_epi_iff : Fact (AWZ.Geometry.LiteratureInput.bundle_row_epi_iff.{u})] [lit_smooth_linear_family_raw_jacobian : Fact (AWZ.Geometry.LiteratureInput.smooth_linear_family_raw_jacobian.{u})] [lit_linear_quotient_locally_free : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_locally_free.{u})] [lit_linear_quotient_rank : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_rank.{u})] [lit_p1_vector_bundle_splits : Fact (AWZ.Geometry.LiteratureInput.p1_vector_bundle_splits.{u})] (hm : m 0 = 1) (hd : d 1 = 1) (hn : 1 ≤ m 1) :
     ∃ c : Fin (m 1) → ℤ,
       ∃ e : H.scheme ≅ (projectiveSpace K 1).projectiveBundle
         ((FiniteLocallyFreeSheaf.toQuasicoherent _).obj (p1SplitBundle K (m 1) c)),
@@ -1334,7 +1334,7 @@ theorem bidegree_one_split_scroll [hLiterature : AWZ.Geometry.LiteratureHypothes
   refine ⟨c, e ≪≫ eP, ?_⟩
   simpa only [Iso.trans_hom, Category.assoc, heP] using he
 
-theorem bidegree_one_toric [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : m 0 = 1) (hd : d 1 = 1) (hn : 1 ≤ m 1) : IsToric H.structureMap := by
+theorem bidegree_one_toric [lit_p1_line_atlas : Fact (AWZ.Geometry.LiteratureInput.p1_line_atlas.{u})] [lit_bidegree_one_linear_presentation : Fact (AWZ.Geometry.LiteratureInput.bidegree_one_linear_presentation.{u})] [lit_bundle_row_epi_iff : Fact (AWZ.Geometry.LiteratureInput.bundle_row_epi_iff.{u})] [lit_smooth_linear_family_raw_jacobian : Fact (AWZ.Geometry.LiteratureInput.smooth_linear_family_raw_jacobian.{u})] [lit_linear_quotient_locally_free : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_locally_free.{u})] [lit_linear_quotient_rank : Fact (AWZ.Geometry.LiteratureInput.linear_quotient_rank.{u})] [lit_p1_vector_bundle_splits : Fact (AWZ.Geometry.LiteratureInput.p1_vector_bundle_splits.{u})] [lit_split_p1_projective_bundle_toric : Fact (AWZ.Geometry.LiteratureInput.split_p1_projective_bundle_toric.{u})] [lit_toric_iso : Fact (AWZ.Geometry.LiteratureInput.toric_iso.{u})] (hm : m 0 = 1) (hd : d 1 = 1) (hn : 1 ≤ m 1) : IsToric H.structureMap := by
   obtain ⟨φ, hφ, e, he⟩ := External.bidegree_one_linear_presentation K H hm hd
   have : Smooth H.structureMap := H.smooth
   have heInv : e.inv ≫ H.structureMap = linearFamilyStructureMap K φ := by

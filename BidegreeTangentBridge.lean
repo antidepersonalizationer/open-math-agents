@@ -1422,7 +1422,7 @@ universe u
 variable {K : Type u} [Field K] {m a b : ℕ}
 variable (H : MultiprojectiveHypersurface K ![1, m] ![a, b])
 
-def bidegreeExteriorTangentIso [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (hm : 1 ≤ m) (A v : Fin 2 → ℤ)
+def bidegreeExteriorTangentIso [lit_adjunction_exterior_tangent : Fact (AWZ.Geometry.LiteratureInput.adjunction_exterior_tangent.{u})] (hm : 1 ≤ m) (A v : Fin 2 → ℤ)
     (hv : (fun i => A i + (![a, b] i : ℤ) - (![1, m] i : ℤ) - 1) = v) :
     bottSheaf H.structureMap (m - 1) (H.twist A) ≅ (H.tangentTwistBundle v).obj := by
   have hsum : (∑ i : Fin 2, (![1, m] i)) - 2 = m - 1 := by
@@ -1435,7 +1435,7 @@ def bidegreeExteriorTangentIso [hLiterature : AWZ.Geometry.LiteratureHypotheses.
     (External.adjunction_exterior_tangent K H hM A).some ≪≫
       eqToIso (congrArg (fun v => (H.tangentTwistBundle v).obj) hv)
 
-theorem bidegree_tangent_restriction_h0 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (v : Fin 2 → ℤ) (c : ℕ)
+theorem bidegree_tangent_restriction_h0 [lit_projective_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_euler_exists.{u})] [lit_projective_line_negative : Fact (AWZ.Geometry.LiteratureInput.projective_line_negative.{u})] [lit_tangent_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.tangent_kunneth_binary.{u})] (v : Fin 2 → ℤ) (c : ℕ)
     (hm : 3 ≤ m) (hc : 1 ≤ c)
     (hv : v + (fun i : Fin 2 => -(![a, b] i : ℤ)) = ![-1, -(c : ℤ)]) :
     Module.finrank K (Cohomology ((FiniteLocallyFreeSheaf.pullback H.inclusion).obj
@@ -1448,7 +1448,7 @@ theorem bidegree_tangent_restriction_h0 [hLiterature : AWZ.Geometry.LiteratureHy
       (eqToIso (congrArg (fun w => (ambientTangentTwistBundle K ![1, m] w).obj) hv)) q).injective.subsingleton
   exact (H.ambientTangentRestrictionEquiv v 0 (hzero 0 (by omega)) (hzero 1 (by omega))).finrank_eq.symm
 
-theorem bidegree_line_h0_dimension [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (v : Fin 2 → ℤ) (x y z t : ℕ)
+theorem bidegree_line_h0_dimension [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_hodge_kunneth_binary : Fact (AWZ.Geometry.LiteratureInput.hodge_kunneth_binary.{u})] (v : Fin 2 → ℤ) (x y z t : ℕ)
     (hm : 1 ≤ m) (hv : v = ![(x : ℤ), (y : ℤ)])
     (hw : v + (fun i : Fin 2 => -(![a, b] i : ℤ)) = ![(z : ℤ), (t : ℤ)]) :
     Module.finrank K (Cohomology (H.twist v).obj 0) + (z + 1) * (m + t).choose m =

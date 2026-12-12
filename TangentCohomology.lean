@@ -1309,14 +1309,14 @@ namespace AWZ.Geometry
 universe u
 variable (K : Type u) [Field K]
 
-theorem projective_line_nonnegative_dimension [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 1 ≤ n) (a : ℕ) :
+theorem projective_line_nonnegative_dimension [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] (n : ℕ) (hn : 1 ≤ n) (a : ℕ) :
     Module.finrank K (Cohomology (projectiveTwist K n (a : ℤ)).obj 0) = (n + a).choose n := by
   have h := External.projective_line_nonnegative K n hn a 0
   simp only [ite_eq_left rfl] at h
   exact (cohomologyBaseLinearEquivOfIso K
     (bottSheafZeroIso K (projectiveSpaceOver K n).hom _) 0).finrank_eq.symm.trans h
 
-theorem projective_line_nonnegative_vanishing [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 1 ≤ n) (a q : ℕ) (hq : 0 < q) :
+theorem projective_line_nonnegative_vanishing [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] (n : ℕ) (hn : 1 ≤ n) (a q : ℕ) (hq : 0 < q) :
     Subsingleton (Cohomology (projectiveTwist K n (a : ℤ)).obj q) := by
   have h := External.projective_line_nonnegative K n hn a q
   rw [ite_eq_right (by omega)] at h
@@ -1324,7 +1324,7 @@ theorem projective_line_nonnegative_vanishing [hLiterature : AWZ.Geometry.Litera
   exact (cohomologyBaseLinearEquivOfIso K
     (bottSheafZeroIso K (projectiveSpaceOver K n).hom _) q).symm.injective.subsingleton
 
-theorem projective_tangent_h0 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 1 ≤ n) (a : ℕ) :
+theorem projective_tangent_h0 [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_projective_tangent_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_tangent_euler_exists.{u})] (n : ℕ) (hn : 1 ≤ n) (a : ℕ) :
     Module.finrank K (Cohomology (projectiveTangentTwistBundle K n (a : ℤ)).obj 0) +
       (n + a).choose n = (n + 1) * (n + (a + 1)).choose n := by
   have : IsProper (projectiveSpace K n ↘ fieldBase K) := projective_proper K n
@@ -1349,7 +1349,7 @@ theorem projective_tangent_h0 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{
   rw [he, projective_line_nonnegative_dimension K n hn (a + 1)] at h
   omega
 
-theorem projective_tangent_untwisted_h0 [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}] (n : ℕ) (hn : 1 ≤ n) :
+theorem projective_tangent_untwisted_h0 [lit_projective_line_nonnegative : Fact (AWZ.Geometry.LiteratureInput.projective_line_nonnegative.{u})] [lit_projective_tangent_euler_exists : Fact (AWZ.Geometry.LiteratureInput.projective_tangent_euler_exists.{u})] (n : ℕ) (hn : 1 ≤ n) :
     Module.finrank K (Cohomology (projectiveTangentTwistBundle K n 0).obj 0) + 1 = (n + 1)^2 := by
   have h := projective_tangent_h0 K n hn 0
   simpa [Nat.add_assoc, Nat.choose_succ_self_right, pow_two] using h

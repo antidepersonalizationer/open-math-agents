@@ -439,7 +439,7 @@ namespace AWZ.Geometry
 universe u
 variable {p : ℕ} {K : Type u} [Field K]
 
-theorem splitting_codimension_two_extension [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}]
+theorem splitting_codimension_two_extension [lit_hartogs_sections : Fact (AWZ.Geometry.LiteratureInput.hartogs_sections.{u})]
     {U X Y : Scheme.{u}} (sY : Y ⟶ fieldBase K) [Smooth sY] [CompactSpace Y]
     (i : U ⟶ X) (j : U ⟶ Y) [IsOpenImmersion i] [IsOpenImmersion j]
     (hcodim : ComplementCodimensionAtLeastTwo j)
@@ -447,7 +447,7 @@ theorem splitting_codimension_two_extension [hLiterature : AWZ.Geometry.Literatu
   obtain ⟨σ⟩ := hX
   exact ⟨extendSplitting j (External.hartogs_sections K sY j hcodim) (σ.restrictOpen i)⟩
 
-theorem small_modification_splitting_invariance [hLiterature : AWZ.Geometry.LiteratureHypotheses.{u, 0, 0}]
+theorem small_modification_splitting_invariance [lit_hartogs_sections : Fact (AWZ.Geometry.LiteratureInput.hartogs_sections.{u})]
     {U X Y : Scheme.{u}} (sX : X ⟶ fieldBase K) (sY : Y ⟶ fieldBase K)
     [Smooth sX] [Smooth sY] [CompactSpace X] [CompactSpace Y]
     (i : U ⟶ X) (j : U ⟶ Y) [IsOpenImmersion i] [IsOpenImmersion j]

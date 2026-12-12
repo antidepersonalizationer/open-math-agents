@@ -4,437 +4,530 @@
     "version": "4.37.0-rc1",
     "commit": "0b77e12952ad39077d80d8bd6b66d601f225c321"
   },
-  "method": "Dependency-ordered compilation with the pinned compiler against pinned cached Mathlib/Tau Ceti libraries; no legacy AWZ artifacts in the search path.",
-  "scope": "Main Theorems A/B and their dependencies; conditional on the explicit literature inputs.",
+  "method": "Fresh dependency-ordered compilation against pinned Mathlib/Tau Ceti; no earlier AWZ artifacts in LEAN_PATH.",
+  "scope": "Conditional main theorem families A/B and their dependencies. Official registry checks are separately reported.",
   "modules": [
     {
       "module": "AWZDefinitions",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 42.12
     },
     {
       "module": "ExternalInputs",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 21.79
     },
     {
       "module": "WittBase",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 4.46
     },
     {
       "module": "GeometryFoundations",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 4.68
     },
     {
       "module": "GeometryBott",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 5.21
     },
     {
       "module": "MultiprojectiveGeometry",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 5.35
     },
     {
       "module": "ExteriorSquareExtension",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 5.62
     },
     {
       "module": "SheafExteriorSquare",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 14.78
     },
     {
       "module": "HypersurfaceConormal",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 6.22
     },
     {
       "module": "CohomologyFiniteness",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 22.1
     },
     {
       "module": "ProductGeometry",
-      "status": "cached"
+      "status": "pass",
+      "seconds": 26.45
     },
     {
       "module": "ExternalProjectiveCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "ProjectiveCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "MultiTwist",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalProductCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "MultiprojectiveCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "DegreeAllocationCounts",
-      "status": "cached"
-    },
-    {
-      "module": "LinearAlgebra",
-      "status": "cached"
-    },
-    {
-      "module": "CohomologyExactBounds",
-      "status": "cached"
-    },
-    {
-      "module": "DivisorRestriction",
-      "status": "cached"
-    },
-    {
-      "module": "HypersurfaceCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "AmbientTwoForms",
-      "status": "cached"
-    },
-    {
-      "module": "AmbientVanishing",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalAmpleness",
-      "status": "cached"
-    },
-    {
-      "module": "HypersurfaceTwists",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalTangentGeometry",
-      "status": "cached"
-    },
-    {
-      "module": "CohomologyRanks",
-      "status": "cached"
-    },
-    {
-      "module": "HypersurfaceTangent",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalProjectiveLineCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "ProjectiveLineDimensions",
-      "status": "cached"
-    },
-    {
-      "module": "BidegreeAmbient",
-      "status": "cached"
-    },
-    {
-      "module": "TangentCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "BinaryLineCohomology",
-      "status": "cached"
-    },
-    {
-      "module": "BidegreeTangentAmbient",
-      "status": "cached"
-    },
-    {
-      "module": "BidegreeTangentBridge",
-      "status": "cached"
-    },
-    {
-      "module": "Arithmetic",
-      "status": "cached"
-    },
-    {
-      "module": "BidegreeLowCase",
-      "status": "cached"
-    },
-    {
-      "module": "BidegreeHighCase",
-      "status": "cached"
-    },
-    {
-      "module": "BidegreeSteepCase",
-      "status": "cached"
-    },
-    {
-      "module": "BidegreeObstruction",
-      "status": "cached"
-    },
-    {
-      "module": "ExteriorSquareObstruction",
-      "status": "cached"
-    },
-    {
-      "module": "ToricGeometry",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalGeometricToolkit",
-      "status": "cached"
-    },
-    {
-      "module": "HypersurfaceNecessity",
-      "status": "cached"
-    },
-    {
-      "module": "PaperLibProjectiveBundle",
-      "status": "cached"
-    },
-    {
-      "module": "LinearFamilyGeometry",
-      "status": "cached"
-    },
-    {
-      "module": "LinearFamilyJacobian",
-      "status": "cached"
-    },
-    {
-      "module": "LinearFamilyPolynomial",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalLinearGeometry",
-      "status": "cached"
-    },
-    {
-      "module": "LinearFamilyScroll",
-      "status": "cached"
-    },
-    {
-      "module": "HypersurfaceClassification",
-      "status": "cached"
-    },
-    {
-      "module": "ConfigurationQuotient",
-      "status": "cached"
-    },
-    {
-      "module": "Weights",
-      "status": "cached"
-    },
-    {
-      "module": "ConfigurationWeights",
-      "status": "cached"
-    },
-    {
-      "module": "Coordinates",
-      "status": "cached"
-    },
-    {
-      "module": "ConfigurationPlucker",
-      "status": "cached"
-    },
-    {
-      "module": "TwoPointSliceAlgebra",
-      "status": "cached"
-    },
-    {
-      "module": "ConfigurationScaling",
-      "status": "cached"
-    },
-    {
-      "module": "TwoPointRestrictionInjective",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalInvariantCharacters",
-      "status": "cached"
-    },
-    {
-      "module": "ConfigurationCharacters",
-      "status": "cached"
-    },
-    {
-      "module": "TwoPointCharacters",
-      "status": "cached"
-    },
-    {
-      "module": "TwoPointSectionMaps",
-      "status": "cached"
-    },
-    {
-      "module": "SliceSectionRing",
-      "status": "cached"
-    },
-    {
-      "module": "TwoPointGradedEquiv",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalToricMonomial",
-      "status": "cached"
-    },
-    {
-      "module": "WittThickening",
-      "status": "cached"
-    },
-    {
-      "module": "SchemeFrobenius",
-      "status": "cached"
-    },
-    {
-      "module": "OpenLiftRestriction",
-      "status": "cached"
-    },
-    {
-      "module": "SchemeSplittingExtension",
-      "status": "cached"
-    },
-    {
-      "module": "GeometryTransport",
-      "status": "cached"
-    },
-    {
-      "module": "ExternalCanonicalLifting",
-      "status": "cached"
-    },
-    {
-      "module": "AsymmetricExtension",
-      "status": "cached"
-    },
-    {
-      "module": "OpenSplittingRestriction",
-      "status": "cached"
-    },
-    {
-      "module": "CommonOpenSplitting",
-      "status": "cached"
-    },
-    {
-      "module": "CommonOpenComparison",
-      "status": "cached"
-    },
-    {
-      "module": "PaperLibBlowup",
-      "status": "pass",
-      "seconds": 5.79
-    },
-    {
-      "module": "PointBlowups",
-      "status": "pass",
-      "seconds": 5.02
-    },
-    {
-      "module": "ExternalConfigurationGeometry",
-      "status": "pass",
-      "seconds": 4.88
-    },
-    {
-      "module": "ConfigurationHeavyChamber",
       "status": "pass",
       "seconds": 5.19
     },
     {
-      "module": "BlowupCanonicalArithmetic",
+      "module": "ProjectiveCohomology",
       "status": "pass",
-      "seconds": 5.17
+      "seconds": 52.67
     },
     {
-      "module": "BlowupSectionClasses",
-      "status": "pass",
-      "seconds": 5.1
-    },
-    {
-      "module": "GenericPoint",
-      "status": "pass",
-      "seconds": 5.74
-    },
-    {
-      "module": "PolynomialBudget",
-      "status": "pass",
-      "seconds": 4.88
-    },
-    {
-      "module": "CurvePullback",
-      "status": "pass",
-      "seconds": 5.15
-    },
-    {
-      "module": "ExternalPointBlowupGeometry",
-      "status": "pass",
-      "seconds": 5.02
-    },
-    {
-      "module": "SchemeIsoLiftability",
-      "status": "pass",
-      "seconds": 4.72
-    },
-    {
-      "module": "PointBlowupNonliftability",
-      "status": "pass",
-      "seconds": 5.88
-    },
-    {
-      "module": "PointBlowupSplittingPolynomial",
-      "status": "pass",
-      "seconds": 5.65
-    },
-    {
-      "module": "ExternalBlowupTrace",
+      "module": "MultiTwist",
       "status": "pass",
       "seconds": 4.91
     },
     {
-      "module": "SchemeIsoSplitting",
+      "module": "ExternalProductCohomology",
       "status": "pass",
-      "seconds": 4.39
+      "seconds": 5.09
     },
     {
-      "module": "PointBlowupSplitting",
+      "module": "MultiprojectiveCohomology",
       "status": "pass",
-      "seconds": 5.05
+      "seconds": 5.71
     },
     {
-      "module": "PointBlowupTheorem",
+      "module": "DegreeAllocationCounts",
+      "status": "pass",
+      "seconds": 5.81
+    },
+    {
+      "module": "LinearAlgebra",
+      "status": "pass",
+      "seconds": 5.16
+    },
+    {
+      "module": "CohomologyExactBounds",
+      "status": "pass",
+      "seconds": 23.7
+    },
+    {
+      "module": "DivisorRestriction",
+      "status": "pass",
+      "seconds": 78.19
+    },
+    {
+      "module": "HypersurfaceCohomology",
+      "status": "pass",
+      "seconds": 114.08
+    },
+    {
+      "module": "AmbientTwoForms",
+      "status": "pass",
+      "seconds": 79.37
+    },
+    {
+      "module": "AmbientVanishing",
+      "status": "pass",
+      "seconds": 52.77
+    },
+    {
+      "module": "ExternalAmpleness",
+      "status": "pass",
+      "seconds": 5.38
+    },
+    {
+      "module": "HypersurfaceTwists",
+      "status": "pass",
+      "seconds": 66.1
+    },
+    {
+      "module": "ExternalTangentGeometry",
+      "status": "pass",
+      "seconds": 4.9
+    },
+    {
+      "module": "CohomologyRanks",
+      "status": "pass",
+      "seconds": 14.2
+    },
+    {
+      "module": "HypersurfaceTangent",
+      "status": "pass",
+      "seconds": 64.36
+    },
+    {
+      "module": "ExternalProjectiveLineCohomology",
+      "status": "pass",
+      "seconds": 4.75
+    },
+    {
+      "module": "ProjectiveLineDimensions",
+      "status": "pass",
+      "seconds": 37.72
+    },
+    {
+      "module": "BidegreeAmbient",
+      "status": "pass",
+      "seconds": 21.27
+    },
+    {
+      "module": "TangentCohomology",
+      "status": "pass",
+      "seconds": 65.2
+    },
+    {
+      "module": "BinaryLineCohomology",
+      "status": "pass",
+      "seconds": 9.03
+    },
+    {
+      "module": "BidegreeTangentAmbient",
+      "status": "pass",
+      "seconds": 43.8
+    },
+    {
+      "module": "BidegreeTangentBridge",
+      "status": "pass",
+      "seconds": 20.95
+    },
+    {
+      "module": "Arithmetic",
+      "status": "pass",
+      "seconds": 6.79
+    },
+    {
+      "module": "BidegreeLowCase",
+      "status": "pass",
+      "seconds": 40.14
+    },
+    {
+      "module": "BidegreeHighCase",
+      "status": "pass",
+      "seconds": 111.18
+    },
+    {
+      "module": "BidegreeSteepCase",
+      "status": "pass",
+      "seconds": 43.62
+    },
+    {
+      "module": "BidegreeObstruction",
+      "status": "pass",
+      "seconds": 18.14
+    },
+    {
+      "module": "ExteriorSquareObstruction",
+      "status": "pass",
+      "seconds": 15.04
+    },
+    {
+      "module": "ToricGeometry",
+      "status": "pass",
+      "seconds": 5.31
+    },
+    {
+      "module": "ExternalGeometricToolkit",
+      "status": "pass",
+      "seconds": 5.04
+    },
+    {
+      "module": "HypersurfaceNecessity",
+      "status": "pass",
+      "seconds": 6.01
+    },
+    {
+      "module": "PaperLibProjectiveBundle",
+      "status": "pass",
+      "seconds": 20.45
+    },
+    {
+      "module": "LinearFamilyGeometry",
+      "status": "pass",
+      "seconds": 5.02
+    },
+    {
+      "module": "LinearFamilyJacobian",
+      "status": "pass",
+      "seconds": 5.13
+    },
+    {
+      "module": "LinearFamilyPolynomial",
+      "status": "pass",
+      "seconds": 5.36
+    },
+    {
+      "module": "ExternalLinearGeometry",
+      "status": "pass",
+      "seconds": 4.73
+    },
+    {
+      "module": "LinearFamilyScroll",
+      "status": "pass",
+      "seconds": 6.35
+    },
+    {
+      "module": "HypersurfaceClassification",
+      "status": "pass",
+      "seconds": 5.54
+    },
+    {
+      "module": "ConfigurationQuotient",
+      "status": "pass",
+      "seconds": 4.45
+    },
+    {
+      "module": "Weights",
+      "status": "pass",
+      "seconds": 4.66
+    },
+    {
+      "module": "ConfigurationWeights",
+      "status": "pass",
+      "seconds": 4.8
+    },
+    {
+      "module": "Coordinates",
+      "status": "pass",
+      "seconds": 4.44
+    },
+    {
+      "module": "ConfigurationPlucker",
+      "status": "pass",
+      "seconds": 5.13
+    },
+    {
+      "module": "TwoPointSliceAlgebra",
+      "status": "pass",
+      "seconds": 5.62
+    },
+    {
+      "module": "ConfigurationScaling",
+      "status": "pass",
+      "seconds": 4.81
+    },
+    {
+      "module": "TwoPointRestrictionInjective",
       "status": "pass",
       "seconds": 5.26
     },
     {
+      "module": "ExternalInvariantCharacters",
+      "status": "pass",
+      "seconds": 4.33
+    },
+    {
+      "module": "ConfigurationCharacters",
+      "status": "pass",
+      "seconds": 5.41
+    },
+    {
+      "module": "TwoPointCharacters",
+      "status": "pass",
+      "seconds": 5.35
+    },
+    {
+      "module": "TwoPointSectionMaps",
+      "status": "pass",
+      "seconds": 5.36
+    },
+    {
+      "module": "SliceSectionRing",
+      "status": "pass",
+      "seconds": 4.41
+    },
+    {
+      "module": "TwoPointGradedEquiv",
+      "status": "pass",
+      "seconds": 6.09
+    },
+    {
+      "module": "ExternalToricMonomial",
+      "status": "pass",
+      "seconds": 4.69
+    },
+    {
+      "module": "WittThickening",
+      "status": "pass",
+      "seconds": 4.8
+    },
+    {
+      "module": "SchemeFrobenius",
+      "status": "pass",
+      "seconds": 4.99
+    },
+    {
+      "module": "OpenLiftRestriction",
+      "status": "pass",
+      "seconds": 6.09
+    },
+    {
+      "module": "SchemeSplittingExtension",
+      "status": "pass",
+      "seconds": 5.02
+    },
+    {
+      "module": "GeometryTransport",
+      "status": "pass",
+      "seconds": 4.82
+    },
+    {
+      "module": "ExternalCanonicalLifting",
+      "status": "pass",
+      "seconds": 4.16
+    },
+    {
+      "module": "AsymmetricExtension",
+      "status": "pass",
+      "seconds": 4.63
+    },
+    {
+      "module": "OpenSplittingRestriction",
+      "status": "pass",
+      "seconds": 5.14
+    },
+    {
+      "module": "CommonOpenSplitting",
+      "status": "pass",
+      "seconds": 4.74
+    },
+    {
+      "module": "CommonOpenComparison",
+      "status": "pass",
+      "seconds": 4.43
+    },
+    {
+      "module": "PaperLibBlowup",
+      "status": "pass",
+      "seconds": 4.66
+    },
+    {
+      "module": "PointBlowups",
+      "status": "pass",
+      "seconds": 4.48
+    },
+    {
+      "module": "ExternalConfigurationGeometry",
+      "status": "pass",
+      "seconds": 4.33
+    },
+    {
+      "module": "ConfigurationHeavyChamber",
+      "status": "pass",
+      "seconds": 5.23
+    },
+    {
+      "module": "BlowupCanonicalArithmetic",
+      "status": "pass",
+      "seconds": 5.01
+    },
+    {
+      "module": "BlowupSectionClasses",
+      "status": "pass",
+      "seconds": 4.94
+    },
+    {
+      "module": "GenericPoint",
+      "status": "pass",
+      "seconds": 4.84
+    },
+    {
+      "module": "PolynomialBudget",
+      "status": "pass",
+      "seconds": 4.57
+    },
+    {
+      "module": "CurvePullback",
+      "status": "pass",
+      "seconds": 5.12
+    },
+    {
+      "module": "ExternalPointBlowupGeometry",
+      "status": "pass",
+      "seconds": 4.78
+    },
+    {
+      "module": "SchemeIsoLiftability",
+      "status": "pass",
+      "seconds": 4.86
+    },
+    {
+      "module": "PointBlowupNonliftability",
+      "status": "pass",
+      "seconds": 5.33
+    },
+    {
+      "module": "PointBlowupSplittingPolynomial",
+      "status": "pass",
+      "seconds": 5.13
+    },
+    {
+      "module": "ExternalBlowupTrace",
+      "status": "pass",
+      "seconds": 4.44
+    },
+    {
+      "module": "SchemeIsoSplitting",
+      "status": "pass",
+      "seconds": 4.35
+    },
+    {
+      "module": "PointBlowupSplitting",
+      "status": "pass",
+      "seconds": 4.85
+    },
+    {
+      "module": "PointBlowupTheorem",
+      "status": "pass",
+      "seconds": 5.46
+    },
+    {
       "module": "ConfigurationLightChamber",
       "status": "pass",
-      "seconds": 6.03
+      "seconds": 5.51
     },
     {
       "module": "ConfigurationStability",
       "status": "pass",
-      "seconds": 5.19
+      "seconds": 4.58
     },
     {
       "module": "ClosedResidueFactorization",
       "status": "pass",
-      "seconds": 4.87
+      "seconds": 4.59
     },
     {
       "module": "ConfigurationLoci",
       "status": "pass",
-      "seconds": 5.27
+      "seconds": 4.98
     },
     {
       "module": "ExternalCollisionCodimension",
       "status": "pass",
-      "seconds": 4.6
+      "seconds": 4.51
     },
     {
       "module": "ConfigurationCodimension",
       "status": "pass",
-      "seconds": 5.29
+      "seconds": 5.31
     },
     {
       "module": "ConfigurationClassification",
       "status": "pass",
-      "seconds": 5.76
+      "seconds": 5.63
     },
     {
       "module": "MainTheorems",
       "status": "pass",
-      "seconds": 5.16
+      "seconds": 4.79
+    }
+  ],
+  "additional_modules": [
+    {
+      "module": "Challenge",
+      "status": "pass",
+      "seconds": 37.44
+    },
+    {
+      "module": "ChallengeB",
+      "status": "pass",
+      "seconds": 37.76
+    },
+    {
+      "module": "Solution",
+      "status": "pass",
+      "seconds": 4.59
     }
   ]
 }
