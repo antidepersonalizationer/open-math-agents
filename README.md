@@ -1,127 +1,52 @@
-# Conditional formalization of Main Theorems A and B
+# Infinitesimal stabilizers of tensors with Frobenius diagonal
 
-Companion to [Global Frobenius liftability for multiprojective hypersurfaces
-and GIT quotients of (P¹)ⁿ, Hexagon 2612.01278v1](https://hexagonmath.org/2612.01278).
+This Lean 4 project proves five algebraic statements used in §6.2 of [Frobenius liftings, minimal rational curves and toric fibrations](https://hexagonmath.org/2612.02869v1). The main result identifies a first Frobenius kernel by giving an isomorphism of coordinate algebras and the image of the universal matrix. The paper's global conjecture and the full connected stabilizer are outside this project.
 
-This project proves **conditional versions** of the manuscript's two main
-theorems. The 54 catalogued literature inputs are named propositions
-`AWZ.Geometry.LiteratureInput.<name>`. Each proof receives only the inputs
-it uses, as explicit `Fact` hypotheses. No input is proved or asserted as a
-global axiom. The original internal dependency graph uses 53 of the 54
-catalogued inputs; the remaining proposition is retained for traceability.
+## From the paper to the statements
 
-The proof development contains no `sorry` or custom axioms. The two independent Challenges have deliberate theorem placeholders: A has
-three principal statements and two infrastructure proofs; B has three
-principal statements and eight infrastructure proofs. The two shared
-infrastructure statements are compared in both families. These are 14
-distinct proof obligations, with no missing data definitions.
-The resulting proof is therefore not an unconditional formal proof of the
-paper or of its cited literature. Consistency, applicability and fidelity of
-the 54 mathematical inputs still require mathematical assessment.
+Let $p$ be prime, let $K$ be a field of characteristic $p$, and let $V$ be a vector space over $K$. Take a $p$-linear form $B_v$ on $V^*$ for each $v\in V$, subject to
 
-## Compared statements
+$$B_v(a,\dots,a)=a(v)^p.$$
 
-All names below are in `AWZ.Geometry`, unless qualified otherwise.
+The manuscript obtains this identity from a Cartier splitting in §6.1, lines 1920–1933 of the [v1 source](https://hexagonmath.org/src/2612.02869v1/files). Our formalization starts with the identity. It needs no symmetry of the forms, no rule for dependence on $v$, and no simplicity hypothesis. In particular, the statements cover characteristic two.
 
-| Lean declaration | Mathematical content |
-| --- | --- |
-| `MultiprojectiveHypersurface.hypersurface_classification` | Theorem A in every characteristic: for a smooth hypersurface of strictly positive multidegree in a product of positive-dimensional projective spaces, with ambient dimension at least four, Bott vanishing, toricity and the listed multidegrees are equivalent. |
-| `MultiprojectiveHypersurface.hypersurface_frobenius_classification` | The positive-characteristic part of A: global Frobenius liftability is equivalent to toricity and the same degree list. |
-| `MultiprojectiveHypersurface.bidegree_one_split_scroll` | The geometric description in A: the bidegree-one cases are projective bundles of split vector bundles on P¹, with the isomorphism respecting their structure maps. |
-| `configuration_full_classification` | Theorem B(1): the admissible configuration quotient is Frobenius split; liftability, toricity, the heavy-pair inequality and codimension one of the unstable complement are equivalent. |
-| `four_label_heavy` | The four-label boundary case of B(1). This is a finite weight argument and needs no literature-hypothesis parameter. |
-| `point_blowup_theorem` | Theorem B(2): blowing up Pᵈ at d+2 points in general linear position, d≥2, gives a Frobenius split but nonliftable, nontoric variety. The formal statement works over a perfect field of positive characteristic, hence in particular over the algebraically closed fields of the paper. |
+Write $S$ for the endomorphisms $D$ of the dual such that the sum of the $p$ forms obtained by applying $D$ in one slot at a time vanishes for every $v$. This is the infinitesimal stabilizer of the family. In the manuscript's setting the action on the index factors through Frobenius, hence it is trivial on the first kernel. This explains why we hold the index fixed. The construction of the tensor and this geometric interpretation are external to the five statements.
 
-The definitions use schemes, sheaves, Witt vectors, relative differentials,
-sheaf cohomology, torus actions, invariant graded rings and blowups from the
-pinned libraries. Bott vanishing, toricity and liftability are not defined
-by the classifications to be proved. `Challenge.lean` (A) and `ChallengeB.lean` (B) repeat the actual
-statement definitions independently of the proof modules, and import only
-Lean, Mathlib and Tau Ceti. `AWZDefinitions.lean` supplies the same definitions
-to the proof development. The two Comparator configurations together compare all six results
-and their transitively referenced definitions, including the geometric predicates.
-There are no missing definition bodies for a solver to fill.
+All names below have prefix `AWZReview.`. The [statement file](Challenge.lean) gives the precise hypotheses.
 
-The eight auxiliary obligations are already proved in `AWZDefinitions.lean`
-and are also compared by Comparator. They are not additional mathematical
-hypotheses: `projective_smooth` and `multiprojective_smooth` prove smoothness;
-`configurationSectionGraded` and `sliceSectionGraded` prove closure of the
-gradings; `configurationSubmoduleAddSubgroup` and `sliceSubmoduleAddSubgroup`
-record additive closure; `configurationProjection_over` proves compatibility
-with the base; and `configurationCollisionMap_closed` proves that the
-collision immersion is closed. Their full types are listed in
-[statement-proof-obligations.json](statement-proof-obligations.json).
-Only proofs are placeholders in Challenge; the geometric data and definitions
-are fully specified there. Solution supplies every one of these proofs.
+1. **`Tensor.no_jordan`**. For every $D\in S$ and every $c\in K$, the kernels of $D-cI$ and $(D-cI)^2$ coincide. Lean states the nontrivial inclusion. The other inclusion is immediate for any linear map. This step needs neither finite dimension nor algebraic closure. Because there are $p$ slots, $T=D-cI$ still belongs to $S$. If $a=Tb$ and $Ta=0$, testing on $(a,\ldots,a,b)$ leaves just $a(v)^p=0$. Thus $a=0$. Applying this to scalar shifts avoids the interpolation argument in lines 2055–2059.
+2. **`Tensor.commute_dual`**. Over an algebraically closed field in finite dimension, any two members of $S$ commute. The slot actions show closure under brackets. A nonzero adjoint eigenvalue would contradict the kernel calculation for the adjoint action of a diagonalizable element.
+3. **`Tensor.simultaneous`**. Under the same hypotheses, there is a single basis $e$ of $V^*$ in which every member of $S$ is diagonal. Joint generalized eigenvectors are joint eigenvectors by the first result. This and the preceding result address lines 2048–2063.
+4. **`First.first_kernel`**. Under the same hypotheses one can choose a basis $e$, a natural number $b$, and a $b$ by $\dim(V^*)$ matrix $U$ over $\mathbb F_p$ such that the algebra below is isomorphic over $K$ to $K[(\mathbb Z/p)^b]$. Under the isomorphism the universal matrix becomes diagonal with monomials indexed by the columns of $U$. The integer $b$ is the dimension of the solution space of the weight equations described below. This is the coordinate-algebra calculation of lines 2063–2071.
+5. **`Characters.family`**. For additive abelian groups $M,N$ and a commutative ring $R$ with connected spectrum, consider an $R$-algebra map $R[N]\to R[M]$ taking each basis monomial to an element $u$ with $\Delta u=u\otimes u$. Fix a map $R\to k$ to a field and a homomorphism $a:N\to M$. If the coefficient of $a(n)$ in the image of the monomial for $n$ maps to one in $k$ for every $n$, then the whole algebra map is induced by $a$. Each coefficient is idempotent and distinct coefficients multiply to zero. This proves a rigidity statement used in the argument of lines 2075–2079. It does not construct the intervening group quotients.
 
-## Literature assumptions and scope
+## The first kernel
 
-[external-references.json](external-references.json) maps every named input to its
-source, URL and intended scope. `ExternalInputs.lean` obtains each cited
-statement from its corresponding explicit `Fact` hypothesis;
-it contains no proof admission. The assumptions include projective-space
-cohomology and Künneth formulae, the standard implications between toricity,
-Bott vanishing and liftability, geometric presentations, Ricci's configuration
-chamber comparisons, and canonical lifting/extension results.
+Use a matrix of indeterminates $X$ in the basis $e$. Impose the entrywise equations $X_{ij}^p=\delta_{ij}$ and, for every $v$ and multi-index $j$, the equations
 
-The earlier bundled attempt compiled completely in the official clean Linux
-workflow but exceeded the 16 GB worker memory ceiling during Comparator
-(run [48892589767](https://github.com/antidepersonalizationer/open-math-agents/actions/runs/48892589767)).
-This revision scopes inputs by their actual type/value dependency closure
-and verifies A/B separately. It preserves the mathematical statements while
-removing unrelated hypotheses. See [input-dependencies.json](input-dependencies.json).
-The two classification statements of A use 26 and 28 inputs, the split-scroll
-description uses seven, the configuration classification uses 26, and the
-point-blowup theorem uses 14. The four-label lemma needs none.
+$$\sum_u B_v(e_{u_1},\ldots,e_{u_p})\prod_{s=1}^p X_{u_s j_s}=B_v(e_{j_1},\ldots,e_{j_p}).$$
 
-Scope is restricted to Main Theorems A/B and their dependencies. In particular,
-the separate integral Plücker-chart construction is not formalized here:
-the configuration comparison is an explicit literature input. The manuscript's
-corollaries, zero-degree extension and remaining discussion are outside this
-release. No claim is made to have closed their formalization obligations.
+Here $u$ and $j$ run through all ordered $p$-tuples of basis indices. This is exactly the quotient `First.Coord (First.entries B e)`. Entrywise Frobenius already forces the determinant to have $p$th power one, so adjoining its inverse is unnecessary. A multi-index belongs to the support when its coefficient is nonzero for at least one $v$. The weight equations are $\sum_s w_{j_s}=0$ for every such $j$. Each basis index occurs with its multiplicity.
 
-## Reproducibility
+The proof constructs a full family of prime-field weights and uses the characters they define to give a surjection onto the group algebra. In the reverse dimension bound, the tangent equations put the cotangent dimension at most $b$. The augmentation ideal is generated by that many elements with zero $p$th powers. Nakayama's lemma and a monomial count give dimension at most $p^b$. This forces the surjection to be an isomorphism. The case $V=0$ is allowed, with the empty matrix and $b=0$.
 
-- Lean: `leanprover/lean4:v4.37.0-rc1`.
-- Mathlib: `9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52`.
-- Tau Ceti: `a802e1ff5d104bc19cc1fa2dd99cf19f3d89fc03`.
-- `lake-manifest.json` pins all transitive Git dependencies.
-- Build: `lake build`.
-- A: `lake comparator --config comparator.json` with `formalization.yaml`.
-- B: `lake comparator --config comparator-b.json` with `metadata-b/formalization.yaml`.
-- Both Comparator configurations permit only `propext`, `Quot.sound`, `Classical.choice`.
-- The Palomar workflow is pinned to
-  `e54accd4d2753bddebc7a485cad6f6ca73ec6df5` and runs the full mechanical
-  preflight, including the independent kernel checks required by that pipeline.
+The target algebra has the usual interpretation as the coordinate algebra of $\mu_p^b$. The Lean conclusion specifies an algebra isomorphism and the image of the universal matrix. A separate Hopf algebra isomorphism, the higher Frobenius images, descent of compatible splittings, and the global geometric argument are outside the formal claims.
 
-The first scoped A preflight uses commit `8550570399b7070c419eab79fbe43a6f4ce93a87`
-and [run 48907912101](https://github.com/antidepersonalizationer/open-math-agents/actions/runs/48907912101).
-The subsequent B metadata-path correction leaves every Lean source unchanged.
-The current workflow checks B on push and both families on manual dispatch.
+## Checking the development
 
-The proof sources, the local compilation report and the transitive axiom
-census are included in this snapshot. A local check is not a Palomar
-registration; any registry claim must be supported by an actual public entry.
+Lean is pinned to `v4.37.0-rc1`. The only direct mathematical dependency is the pinned Mathlib revision in [lakefile.toml](lakefile.toml). From this directory run
 
-## Authorship, review and reuse
+```sh
+lake exe cache get
+lake build
+```
 
-The mathematical manuscript and Lean development were primarily AI generated
-under zihan xiang's direction, using Codex and earlier Gemini/Antigravity work.
-The contributor has not claimed to understand or personally check the full
-proofs. AI audits and kernel checks do not constitute human mathematical
-review. No independent human peer review is claimed.
+The first command downloads cached dependencies. The four files under [Stabilizers](Stabilizers) supply the proofs. [Solution.lean](Solution.lean) imports them. The five placeholders in [Challenge.lean](Challenge.lean) are solely the comparison targets for [Comparator](comparator-tensor.json). The solution imports no challenge file. Its five proved declarations use only `propext`, `Classical.choice` and `Quot.sound`. There are no extra mathematical axioms or admitted steps in the proof modules.
 
-The work is offered as mathematical research data. The contributor accepts
-responsibility for correcting identified errors in these data and can provide
-more detailed original dialogue records to interested researchers. This
-description does not assign scholarly credit to unspecified future authors.
+## Origin and responsibility
 
-The earlier release at
-[`7ad730aa31eeb5e6572719db71930fdffde0f87b`](https://github.com/antidepersonalizationer/open-math-agents/tree/7ad730aa31eeb5e6572719db71930fdffde0f87b/awz-frobenius-liftability)
-used 54 admitted external theorems. This version replaces them by individually scoped explicit
-assumptions and ports the dependency closure to the module system. It does
-not claim that changing the packaging proves the literature inputs.
+The paper is an AI-generated research contribution deposited by zihan xiang. Its disclosure credits GPT-6.3 Astra in Codex and Gemini 4 Carbon in Antigravity for the mathematical arguments and manuscript, with literature checks by Gemini 4 Neon. The Lean work here was generated and tested by an OpenAI Codex agent in the GPT-6 family. It ports and reorganizes part of the same project's earlier local Lean 4.20 development. The new scalar-shift argument was developed during that work. This snapshot contains the substantive proof code and stands on its own.
 
-The project is Apache-2.0. The two adapted DeepMind PaperLib excerpts and
-Tau Ceti adaptations retain their source credits and notices; see
-[NOTICE](NOTICE) and [third-party/](third-party/).
+Zihan Xiang requested the formalization, chose its scope and is responsible for curation and maintenance. The human project credit records that role. The contributor has claimed no mathematical proof ideas, personal verification or independent human review. No human peer review is asserted. The proposed manuscript remains a separate research record.
+
+This code is distributed under [Apache-2.0](LICENSE). Its licence applies to this snapshot and leaves the terms of the cited manuscript unchanged.

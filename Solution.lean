@@ -1,2 +1,2 @@
 module
-public import MainTheorems
+public import Stabilizers.Stabilizer

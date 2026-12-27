@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AWZReview.Tensor.no_jordan",
+    "AWZReview.Tensor.commute_dual",
+    "AWZReview.Tensor.simultaneous",
+    "AWZReview.First.first_kernel",
+    "AWZReview.Characters.family"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
