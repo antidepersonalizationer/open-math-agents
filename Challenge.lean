@@ -75,39 +75,8 @@ def space (B : Form p K V) : Submodule K (End K (Dual K V)) where
       hD v a,hE v a,add_zero]
   smul_mem' := by
     intro c D hD v a
-    simp only [LinearMap.smul_apply,MultilinearMap.map_update_smul,← Finset.smul_sum,
-      hD v a,smul_zero]
-
-variable [CharP K p] {D : End K (Dual K V)}
-variable [Fact p.Prime]
-
-/-- Every scalar shift has the same kernel as its square, even over a nonclosed field. -/
-lemma no_jordan (hd : Diagonal B) (hD : D ∈ space B) (c : K) (a : Dual K V)
-    (h : (D - c • 1) ((D - c • 1) a) = 0) : (D - c • 1) a = 0 := by sorry
-
-end AWZReview.Tensor
-
-namespace AWZReview.Tensor
-open Module
-variable {K V : Type*} [Field K] [AddCommGroup V] [Module K V]
-variable {p : ℕ} {B : Form p K V} {D E : End K (Dual K V)}
-    [IsAlgClosed K] [FiniteDimensional K V] [CharP K p] [Fact p.Prime]
-
-/-- The infinitesimal stabilizers commute in pairs. -/
-theorem commute_dual (hd : Diagonal B) (hD : D ∈ space B) (hE : E ∈ space B) :
-    D * E = E * D := by sorry
-
-end AWZReview.Tensor
-
-namespace AWZReview.Tensor
-open Module
-variable {K V : Type*} [Field K] [AddCommGroup V] [Module K V] [FiniteDimensional K V]
-variable [IsAlgClosed K] {p : ℕ} [Fact p.Prime] [CharP K p] {B : Form p K V}
-
-/-- A single basis of the dual diagonalizes every infinitesimal stabilizer. -/
-theorem simultaneous (hd : Diagonal B) :
-    ∃ e : Basis (Fin (finrank K (Dual K V))) K (Dual K V),
-    ∀ D ∈ space B, ∃ w : Fin (finrank K (Dual K V)) → K, ∀ i, D (e i) = w i • e i := by sorry
+    simp only [LinearMap.smul_apply,MultilinearMap.map_update_smul]
+    rw [← Finset.smul_sum,hD v a,smul_zero]
 
 end AWZReview.Tensor
 
@@ -137,7 +106,8 @@ def weights (K : Type*) [Field K] (S : Set (Fin p → Fin n)) : Submodule K (Vec
     simp only [Pi.add_apply,Finset.sum_add_distrib,hw j hj,hz j hj,add_zero]
   smul_mem' := by
     intro c w hw j hj
-    simp only [Pi.smul_apply,← Finset.smul_sum,hw j hj,smul_zero]
+    simp only [Pi.smul_apply]
+    rw [← Finset.smul_sum,hw j hj,smul_zero]
 
 /-- Multi-indices at which at least one member of the family has a nonzero coefficient. -/
 def support (B : Form p K V) (e : Basis (Fin n) K (Dual K V)) :
@@ -204,6 +174,58 @@ def entries : ArrayOf p n V K := fun v j => B v (fun i => e (j i))
 
 end AWZReview.First
 
+namespace AWZReview.Characters
+open AddMonoidAlgebra PrimeSpectrum
+variable {R : Type*} [CommRing R] {M N : Type*} [AddCommGroup M] [AddCommGroup N]
+
+/-- The diagonal map on the character group. -/
+def dup : M →+ M × M := AddMonoidHom.id M |>.prod (AddMonoidHom.id M)
+
+/-- Inclusion into the first factor. -/
+def inl : M →+ M × M := (AddMonoidHom.id M).prod 0
+
+/-- Inclusion into the second factor. -/
+def inr : M →+ M × M := (0 : M →+ M).prod (AddMonoidHom.id M)
+
+/-- The algebra map induced by an additive map on character groups. -/
+def push (f : M →+ N) : AddMonoidAlgebra R M →ₐ[R] AddMonoidAlgebra R N :=
+  mapDomainAlgHom R R f
+
+end AWZReview.Characters
+
+namespace AWZReview.Tensor
+open Function Module
+variable {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {p : ℕ}
+    {B : Form p K V} [CharP K p] {D : End K (Dual K V)} [Fact p.Prime]
+
+/-- Every scalar shift has the same kernel as its square, even over a nonclosed field. -/
+lemma no_jordan (hd : Diagonal B) (hD : D ∈ space B) (c : K) (a : Dual K V)
+    (h : (D - c • 1) ((D - c • 1) a) = 0) : (D - c • 1) a = 0 := by sorry
+
+end AWZReview.Tensor
+
+namespace AWZReview.Tensor
+variable {K V : Type*} [Field K] [AddCommGroup V] [Module K V]
+variable {p : ℕ} {B : Form p K V} {D E : End K (Dual K V)}
+    [IsAlgClosed K] [FiniteDimensional K V] [CharP K p] [Fact p.Prime]
+
+/-- The infinitesimal stabilizers commute in pairs. -/
+theorem commute_dual (hd : Diagonal B) (hD : D ∈ space B) (hE : E ∈ space B) :
+    D * E = E * D := by sorry
+
+end AWZReview.Tensor
+
+namespace AWZReview.Tensor
+variable {K V : Type*} [Field K] [AddCommGroup V] [Module K V] [FiniteDimensional K V]
+variable [IsAlgClosed K] {p : ℕ} [Fact p.Prime] [CharP K p] {B : Form p K V}
+
+/-- A single basis of the dual diagonalizes every infinitesimal stabilizer. -/
+theorem simultaneous (hd : Diagonal B) :
+    ∃ e : Basis (Fin (finrank K (Dual K V))) K (Dual K V),
+    ∀ D ∈ space B, ∃ w : Fin (finrank K (Dual K V)) → K, ∀ i, D (e i) = w i • e i := by sorry
+
+end AWZReview.Tensor
+
 namespace AWZReview.First
 open Module Matrix Cyclic Tensor Mu
 variable {b n p : ℕ} [Fact p.Prime] {V K : Type*} [Field K] [CharP K p]
@@ -226,19 +248,6 @@ end AWZReview.First
 namespace AWZReview.Characters
 open AddMonoidAlgebra PrimeSpectrum
 variable {R : Type*} [CommRing R] {M N : Type*} [AddCommGroup M] [AddCommGroup N]
-
-/-- The diagonal map on the character group. -/
-def dup : M →+ M × M := AddMonoidHom.id M |>.prod (AddMonoidHom.id M)
-
-/-- Inclusion into the first factor. -/
-def inl : M →+ M × M := (AddMonoidHom.id M).prod 0
-
-/-- Inclusion into the second factor. -/
-def inr : M →+ M × M := (0 : M →+ M).prod (AddMonoidHom.id M)
-
-/-- The algebra map induced by an additive map on character groups. -/
-def push (f : M →+ N) : AddMonoidAlgebra R M →ₐ[R] AddMonoidAlgebra R N :=
-  mapDomainAlgHom R R f
 
 /-- Over a connected base, a group-like family matching a prescribed character
 map at a field-valued point is constant. Testing one coefficient per character suffices. -/

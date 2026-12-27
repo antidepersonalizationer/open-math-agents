@@ -41,7 +41,7 @@ lake exe cache get
 lake build
 ```
 
-The first command downloads cached dependencies. The four files under [Stabilizers](Stabilizers) supply the proofs. [Solution.lean](Solution.lean) imports them. The five placeholders in [Challenge.lean](Challenge.lean) are solely the comparison targets for [Comparator](comparator-tensor.json). The solution imports no challenge file. Its five proved declarations use only `propext`, `Classical.choice` and `Quot.sound`. There are no extra mathematical axioms or admitted steps in the proof modules.
+The first command downloads cached dependencies. The five files under [Stabilizers](Stabilizers) supply the definitions and proofs. The definition block in the statement file matches the one in [Definitions.lean](Stabilizers/Definitions.lean) so that elaboration introduces the same auxiliary declarations. [Solution.lean](Solution.lean) imports them. The five placeholders in [Challenge.lean](Challenge.lean) are solely the comparison targets for [Comparator](comparator-tensor.json). The solution imports no challenge file. Its five proved declarations use only `propext`, `Classical.choice` and `Quot.sound`. There are no extra mathematical axioms or admitted steps in the proof modules.
 
 ## Origin and responsibility
 

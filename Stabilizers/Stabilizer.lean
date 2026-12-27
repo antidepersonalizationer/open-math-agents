@@ -24,12 +24,6 @@ open Matrix Cyclic
 variable {p n : ℕ} {K R T ι : Type*} [Field K] [CommRing R] [Algebra K R]
     [CommRing T] [Algebra K T]
 
-abbrev ArrayOf (p n : ℕ) (ι K : Type*) := ι → (Fin p → Fin n) → K
-abbrev Poly (n : ℕ) (K : Type*) [Field K] := MvPolynomial (Fin n × Fin n) K
-
-def trans (a : (Fin p → Fin n) → K) (g : Mat n R) (j : Fin p → Fin n) : R :=
-  ∑ u, algebraMap K R (a u) * ∏ i, g (u i) (j i)
-
 def fixes (a : ArrayOf p n ι K) (g : Mat n R) : Prop :=
   (∀ i j, (g i j)^p = (1 : Mat n R) i j) ∧
     ∀ v j, trans (a v) g j = algebraMap K R (a v j)
@@ -57,17 +51,6 @@ lemma identity (hp : 0 < p) (a : ArrayOf p n ι K) : fixes a (1 : Mat n K) := by
     have he : (1 : Mat n K) = Matrix.diagonal (fun _ => (1 : K)) := rfl
     rw [he,diagonal]
     simp
-
-def X (K : Type*) [Field K] (n : ℕ) : Mat n (Poly n K) :=
-  Matrix.of fun i j => MvPolynomial.X (i,j)
-
-def rel (a : ArrayOf p n ι K) : Ideal (Poly n K) :=
-  Ideal.span ({f | ∃ i j, f = (X K n i j)^p - (1 : Mat n (Poly n K)) i j} ∪
-    {f | ∃ v j, f = trans (a v) (X K n) j - algebraMap K (Poly n K) (a v j)})
-
-abbrev Coord (a : ArrayOf p n ι K) := Poly n K ⧸ rel a
-abbrev proj (a : ArrayOf p n ι K) := Ideal.Quotient.mkₐ K (rel a)
-def universal (a : ArrayOf p n ι K) : Mat n (Coord a) := (X K n).map (proj a)
 
 lemma criterion (a : ArrayOf p n ι K) (f : Poly n K →ₐ[K] R) :
     (∀ y ∈ rel a, f y = 0) ↔ fixes a ((X K n).map f) := by
@@ -273,8 +256,6 @@ namespace AWZReview.First
 open Module Matrix Function Cyclic Tensor
 variable {n p : ℕ} {V K : Type*} [Field K] [AddCommGroup V] [Module K V]
     (B : Form p K V) (e : Basis (Fin n) K (Dual K V))
-
-def entries : ArrayOf p n V K := fun v j => B v (fun i => e (j i))
 
 def endOf (D : Mat n K) : End K (Dual K V) :=
   e.constr K (fun j => ∑ i, D i j • e i)
@@ -495,13 +476,6 @@ lemma connected [PreconnectedSpace (PrimeSpectrum R)] (x : R) (h : IsIdempotentE
   unfold C at ha
   rw [isIdempotentElemEquivClopens_symm_top] at ha
   exact congrArg Subtype.val ha.symm
-
-def dup : M →+ M × M := AddMonoidHom.id M |>.prod (AddMonoidHom.id M)
-def inl : M →+ M × M := (AddMonoidHom.id M).prod 0
-def inr : M →+ M × M := (0 : M →+ M).prod (AddMonoidHom.id M)
-
-def push (f : M →+ N) : AddMonoidAlgebra R M →ₐ[R] AddMonoidAlgebra R N :=
-  mapDomainAlgHom R R f
 
 lemma push_one (f : M →+ N) (m : M) :
     push f (single m (1:R)) = single (f m) 1 := by

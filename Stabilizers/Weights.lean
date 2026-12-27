@@ -12,12 +12,6 @@ set_option autoImplicit false
 noncomputable section
 open Module
 
-namespace AWZReview
-abbrev Cyclic.Vec (n : ℕ) (K : Type*) := Fin n → K
-abbrev Cyclic.Mat (n : ℕ) (K : Type*) := Matrix (Fin n) (Fin n) K
-abbrev Minors.Rect (n b : ℕ) (R : Type*) := Matrix (Fin n) (Fin b) R
-end AWZReview
-
 section
 /-
 An invariant subspace for coordinate-wise Frobenius is generated
@@ -128,19 +122,6 @@ lemma variation_apply (B : Form p K V) (D : End K (Dual K V)) (v : V)
   by_cases h : j = i
   · subst j;simp [slot]
   · simp [slot,h]
-
-def weights (K : Type*) [Field K] (S : Set (Fin p → Fin n)) : Submodule K (Vec n K) where
-  carrier := {w | ∀ j ∈ S, ∑ i, w (j i) = 0}
-  zero_mem' := by intro j _;simp
-  add_mem' := by
-    intro w z hw hz j hj
-    simp only [Pi.add_apply,Finset.sum_add_distrib,hw j hj,hz j hj,add_zero]
-  smul_mem' := by
-    intro c w hw j hj
-    simp only [Pi.smul_apply,← Finset.smul_sum,hw j hj,smul_zero]
-
-def support (B : Form p K V) (e : Basis (Fin n) K (Dual K V)) :
-    Set (Fin p → Fin n) := {j | ∃ v, B v (fun i => e (j i)) ≠ 0}
 
 lemma on_entry (B : Form p K V) (D : End K (Dual K V))
     (e : Basis (Fin n) K (Dual K V)) (w : Vec n K)
@@ -267,10 +248,7 @@ elements avoids replacing the group scheme by its geometric points.
 
 namespace AWZReview.Mu
 open Module Matrix Cyclic Minors
-abbrev RingOf (K : Type*) [Field K] (p b : ℕ) := AddMonoidAlgebra K (Vec b (ZMod p))
 variable {n b p : ℕ} [Fact p.Prime] (K : Type*) [Field K]
-
-def chi (x : Vec b (ZMod p)) : RingOf K p b := AddMonoidAlgebra.of' _ _ x
 
 lemma chi_zero : chi K (0 : Vec b (ZMod p)) = 1 := rfl
 

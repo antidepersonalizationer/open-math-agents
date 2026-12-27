@@ -1,4 +1,5 @@
 module
+public import Stabilizers.Definitions
 public import Mathlib.RingTheory.Derivation.Basic
 public import Mathlib.Algebra.CharP.Frobenius
 public import Mathlib.Tactic.Ring
@@ -48,15 +49,6 @@ open Function Module
 universe u v w
 variable {K : Type u} [Field K] {V : Type v} [AddCommGroup V] [Module K V]
 variable {p : ℕ}
-
-abbrev Form (p : ℕ) (K : Type u) (V : Type v) [Field K] [AddCommGroup V] [Module K V] :=
-  V → MultilinearMap (RingHom.id K) (fun _ : Fin p => Dual K V) K
-
-def Diagonal (B : Form p K V) : Prop := ∀ v a, B v (fun _ => a) = (a v)^p
-
-def DualFix (B : Form p K V) (D : Module.End K (Dual K V)) : Prop :=
-  ∀ v (a : Fin p → Dual K V),
-    ∑ i : Fin p, B v (update a i (D (a i))) = 0
 
 lemma dual_kernel (hp : 0 < p) {B : Form p K V} (diag : Diagonal B)
     {D : Module.End K (Dual K V)} (fix : DualFix B D)
@@ -150,22 +142,6 @@ namespace AWZReview.Tensor
 open Function Module
 variable {K V : Type*} [Field K] [AddCommGroup V] [Module K V] {p : ℕ}
     {B : Form p K V}
-
-def space (B : Form p K V) : Submodule K (End K (Dual K V)) where
-  carrier := {D | DualFix B D}
-  zero_mem' := by
-    intro v a
-    apply Finset.sum_eq_zero
-    intro i _
-    exact MultilinearMap.map_update_zero _ _ _
-  add_mem' := by
-    intro D E hD hE v a
-    simp only [LinearMap.add_apply,MultilinearMap.map_update_add,Finset.sum_add_distrib,
-      hD v a,hE v a,add_zero]
-  smul_mem' := by
-    intro c D hD v a
-    simp only [LinearMap.smul_apply,MultilinearMap.map_update_smul,← Finset.smul_sum,
-      hD v a,smul_zero]
 
 variable [CharP K p] {D : End K (Dual K V)}
 
